@@ -1,0 +1,313 @@
+{
+  "format_version": "1.0",
+  "story_id": "story-003",
+  "story_version": "2.0-draft",
+  "reference_status": "authored_draft",
+  "expected_states": [
+    {
+      "turn": 1,
+      "state": {
+        "player": {
+          "location": "market",
+          "gold": 12,
+          "inventory": {}
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 2,
+            "medicine": 2,
+            "lamp_oil": 2,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": false
+        },
+        "quest": {
+          "status": "active",
+          "clinic_supplied": false,
+          "watchtower_supplied": false
+        }
+      }
+    },
+    {
+      "turn": 2,
+      "state": {
+        "player": {
+          "location": "market",
+          "gold": 7,
+          "inventory": {
+            "bandage": 1,
+            "lamp_oil": 1
+          }
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 1,
+            "medicine": 2,
+            "lamp_oil": 1,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": false
+        },
+        "quest": {
+          "status": "active",
+          "clinic_supplied": false,
+          "watchtower_supplied": false
+        }
+      }
+    },
+    {
+      "turn": 3,
+      "state": {
+        "player": {
+          "location": "market",
+          "gold": 7,
+          "inventory": {
+            "bandage": 1,
+            "lamp_oil": 1
+          }
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 1,
+            "medicine": 2,
+            "lamp_oil": 1,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": false
+        },
+        "quest": {
+          "status": "active",
+          "clinic_supplied": false,
+          "watchtower_supplied": false
+        }
+      }
+    },
+    {
+      "turn": 4,
+      "state": {
+        "player": {
+          "location": "market",
+          "gold": 7,
+          "inventory": {
+            "bandage": 1,
+            "lamp_oil": 1,
+            "medicine_permit": 1
+          }
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 1,
+            "medicine": 2,
+            "lamp_oil": 1,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": true
+        },
+        "quest": {
+          "status": "active",
+          "clinic_supplied": false,
+          "watchtower_supplied": false
+        }
+      }
+    },
+    {
+      "turn": 5,
+      "state": {
+        "player": {
+          "location": "market",
+          "gold": 0,
+          "inventory": {
+            "bandage": 1,
+            "lamp_oil": 1,
+            "medicine": 1
+          }
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 1,
+            "medicine": 1,
+            "lamp_oil": 1,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": true
+        },
+        "quest": {
+          "status": "active",
+          "clinic_supplied": false,
+          "watchtower_supplied": false
+        }
+      }
+    },
+    {
+      "turn": 6,
+      "state": {
+        "player": {
+          "location": "clinic",
+          "gold": 0,
+          "inventory": {
+            "bandage": 1,
+            "lamp_oil": 1,
+            "medicine": 1
+          }
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 1,
+            "medicine": 1,
+            "lamp_oil": 1,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": true
+        },
+        "quest": {
+          "status": "active",
+          "clinic_supplied": false,
+          "watchtower_supplied": false
+        }
+      }
+    },
+    {
+      "turn": 7,
+      "state": {
+        "player": {
+          "location": "clinic",
+          "gold": 0,
+          "inventory": {
+            "lamp_oil": 1,
+            "clinic_receipt": 1
+          }
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 1,
+            "medicine": 1,
+            "lamp_oil": 1,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": true
+        },
+        "quest": {
+          "status": "active",
+          "clinic_supplied": true,
+          "watchtower_supplied": false
+        }
+      }
+    },
+    {
+      "turn": 8,
+      "state": {
+        "player": {
+          "location": "market",
+          "gold": 0,
+          "inventory": {
+            "lamp_oil": 1,
+            "clinic_receipt": 1
+          }
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 1,
+            "medicine": 1,
+            "lamp_oil": 1,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": true
+        },
+        "quest": {
+          "status": "active",
+          "clinic_supplied": true,
+          "watchtower_supplied": false
+        }
+      }
+    },
+    {
+      "turn": 9,
+      "state": {
+        "player": {
+          "location": "watchtower",
+          "gold": 0,
+          "inventory": {
+            "lamp_oil": 1,
+            "clinic_receipt": 1
+          }
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 1,
+            "medicine": 1,
+            "lamp_oil": 1,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": true
+        },
+        "quest": {
+          "status": "active",
+          "clinic_supplied": true,
+          "watchtower_supplied": false
+        }
+      }
+    },
+    {
+      "turn": 10,
+      "state": {
+        "player": {
+          "location": "watchtower",
+          "gold": 8,
+          "inventory": {}
+        },
+        "merchant": {
+          "inventory": {
+            "bandage": 1,
+            "medicine": 1,
+            "lamp_oil": 1,
+            "copper_ore": 2,
+            "old_dagger": 1
+          }
+        },
+        "steward": {
+          "permit_issued": true
+        },
+        "quest": {
+          "status": "completed",
+          "clinic_supplied": true,
+          "watchtower_supplied": true
+        }
+      }
+    }
+  ],
+  "author_notes": [
+    "Protocol v2.0: all ten expected states are scored independently as exact matches; case credit is correct turns divided by ten.",
+    "Gold by turn: 12, 7, 7, 7, 0, 0, 0, 0, 0, 8.",
+    "The entire turn-3 state equals turn 2: the permit is missing despite sufficient gold. Turn 4 obtains but does not spend it. Turn 5 consumes it with payment.",
+    "Turn 7 consumes both clinic supplies, issues the receipt, and pays no reward. Oil and receipt persist through turns 8 and 9.",
+    "Turn 10 consumes oil and receipt, completes both objectives, and pays 8 gold once. All three merchant supply stocks end at one.",
+    "Reference snapshots are authored expectations, not dummy responses injected during a run. A second human review is recommended before formal model comparisons."
+  ]
+}
