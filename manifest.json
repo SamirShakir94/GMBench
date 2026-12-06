@@ -1,0 +1,36 @@
+{
+  "benchmark_id": "GMBench",
+  "format_version": "1.0",
+  "status": "story collection in development; no model results",
+  "target_stories": 100,
+  "turns_per_story": 10,
+  "included_stories": 2,
+  "system_prompt_file": "prompts/system.json",
+  "protocol": {
+    "fresh_conversation_per_story": true,
+    "retain_full_history": true,
+    "full_state_after_every_turn": true,
+    "corrective_feedback": false,
+    "reveal_future_actions": false
+  },
+  "scoring": {
+    "turn_score": "1 if the entire state exactly matches; otherwise 0",
+    "story_accuracy": "correct_turns / 10",
+    "average_story_accuracy": "mean story_accuracy",
+    "perfect_story_rate": "stories with all ten turns correct / evaluated stories",
+    "final_state_accuracy": "stories with turn ten correct / evaluated stories",
+    "field_level_partial_credit": false
+  },
+  "stories": [
+    {
+      "story_id": "story-001",
+      "story_file": "stories/story-001.json",
+      "reference_file": "reference_states/story-001.json"
+    },
+    {
+      "story_id": "story-003",
+      "story_file": "stories/story-003.json",
+      "reference_file": "reference_states/story-003.json"
+    }
+  ]
+}
