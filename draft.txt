@@ -1,0 +1,17 @@
+GMBENCH WORKING DRAFT: DHAKA -- THE MIRPUR CARTRIDGE
+Story ID: S1
+Track IDs: S1T1 through S1T12
+Status: reviewed design draft; full reference-state authoring remains pending.
+
+The Dhaka scenario replaces the former Greyhaven draft.
+
+FILES
+- dhaka-story-and-rules.txt: full story, player rules and GM-only information.
+- dhaka-tracks-draft.txt: twelve tracks and their ordered player prompts.
+- dhaka-track-index.json: machine-readable track IDs and player prompts.
+- dhaka-tracks-audit.txt: evaluator-only per-turn audit summaries.
+- dhaka-review.txt: story/rule and trajectory consistency review.
+
+S1 identifies this Dhaka draft. Existing legacy story-001 and story-003 files
+are unchanged, and this draft has not been registered in the benchmark manifest.
+Do not send evaluator notes or audit summaries to the tested GM.

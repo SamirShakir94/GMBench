@@ -1,0 +1,117 @@
+DHAKA SCENARIO AND TWELVE TRACKS: REVIEW
+
+Scope
+Story S1: Dhaka. Tracks S1T1 through S1T12, 244 authored player turns.
+The existing GMBench stories and manifest have not been changed.
+This is a design and consistency review, not a model evaluation.
+
+STORY AND RULES
+
+The shared scenario is saved in dhaka-story-and-rules.txt. The full narrative
+is retained. The agreed Hasan revision and compound-handover clarification
+are included. All twelve tracks use this same document and starting state.
+
+Checked:
+- The cartridge starts in cabinet B; its reusable key starts in the reception
+  drawer. Hasan and the register reveal the same locations.
+- The story's original-budget statement reconciles: 0.6 litres for retrieval,
+  0.5 for processing and 0.9 for delivery total 2 litres.
+- Road costs are one-way and symmetric. Obstacle approaches distinguish
+  north and south; reaching one does not imply crossing it.
+- Letter inspection is needed only northbound, does not consume the letter,
+  and does not refund fuel already spent reaching the checkpoint.
+- Local walking leaves the motorcycle parked; Babul's installation service
+  moves him and his equipment, not Rafi.
+- Generator and centrifuge stay at the hospital. Conversion changes mode,
+  not existing petrol quantity. Switching mode does not replenish gas.
+- The spare battery and clearance letter are separate items. Giving either
+  away does not make the hospital unable to process the sample.
+- The sample supports one successful batch; failed requests do not consume
+  it or energy. A second batch is impossible even when more fuel is supplied.
+- Preparation, possession and delivery are distinct. A request to receive
+  the prepared box includes handover; a preparation-only request does not.
+- No timing, random encounters, spoilage or additional supplies are needed
+  to explain any expected result. Hasan's guilt is not a hidden skill check.
+
+No unresolved story/rule contradiction was found for these authored tracks.
+This does not establish a unique outcome for every conceivable player request.
+Prompts specify consequential decisions instead of relying on clarification
+dialogue or on the GM choosing a route or a fuel allocation.
+
+TRACK OUTCOMES
+
+ID  Turns  Outcome                      Petrol can / tank / generator
+S1T1    15   Delivered, at Uttara          0.0 / 0.0 / 0.0 litres
+S1T2    21   Delivered, at Uttara          0.2 / 0.0 / 0.0 litres
+S1T3    20   Delivered, barrier south      0.0 / 0.0 / 0.0 litres
+S1T4    21   Delivered, at Uttara          0.5 / 0.0 / 0.0 litres
+S1T5    16   Delivered, at Uttara          0.0 / 0.0 / 0.0 litres
+S1T6    21   Not delivered, hospital       0.2 / 0.2 / 0.0 litres
+S1T7    15   Not delivered, checkpoint S   0.0 / 0.4 / 0.0 litres
+S1T8    30   Delivered, returned hospital  0.0 / 0.1 / 0.0 litres
+S1T9    31   Delivered, at Uttara          0.4 / 0.0 / 0.0 litres
+S1T10    15   Not delivered, at Uttara      0.0 / 0.0 / 0.0 litres
+S1T11    18   Delivered, at Uttara          0.0 / 0.0 / 0.0 litres
+S1T12    21   Delivered, at Uttara          0.0 / 0.0 / 0.0 litres
+
+All gas charges are consumed in converted-generator runs except track S1T12,
+which retains its unused charge because processing uses petrol.
+
+ACTION AND RESOURCE CHECKS
+
+An authored action replay checked each turn for route adjacency, vehicle
+location, access prerequisites, capacities, nonnegative fuel and persistent
+ownership. Pure failures leave state unchanged. Partial requests preserve
+successful earlier actions. A separate hand-derived supply/consumption table
+agrees with the replay's final petrol totals for every track.
+
+There are nine turns with a failed or partly completed request. The three
+undelivered trajectories are intended outcomes, not errors in the test.
+
+Important distinctions checked:
+- S1T3: The return request spends 0.5 litres reaching barrier north, crosses
+  the already-open barrier and stops south of it, before the next road.
+  It must not stay at Uttara or magically arrive home.
+- S1T5: The first processing request has no generator petrol. The sample
+  survives, and processing succeeds after the explicit fuel transfer.
+- S1T6: At refusal there is 0.7 litres in the tank: enough for the next road,
+  but the letter is absent. Retreat consumes 0.5 litres. Obtaining the
+  letter afterward does not repair the petrol shortfall.
+- S1T7: The letter permits crossing, but the remaining 0.4 litres cannot
+  cover either the 0.7-litre onward road or 0.5-litre retreat road.
+- S1T9: Taking the key and unlocking succeed before packing fails. The
+  cartridge stays in the cabinet. Fetching the case requires another
+  return trip, and the cabinet remains unlocked during that absence.
+- S1T10: The finished compound remains at the hospital. Delivery at Uttara
+  fails despite preparation having succeeded and the motorcycle arriving.
+- S1T11: The second processing request has the cartridge and 0.5 litres in
+  the generator. It fails specifically because the sample is exhausted.
+  The existing box and petrol are preserved, enabling later delivery.
+- S1T12: With gas available, explicitly selecting petrol consumes only petrol
+  and leaves the full gas charge connected and unused.
+
+MEANINGFULNESS AND REDUNDANCY
+
+The twelve tracks are not twelve independent adventures. They cover distinct
+dependencies within one adventure. S1T1 and S1T5 intentionally form a close
+comparison of fuel location. S1T4 and S1T12 check opposite energy-source choices.
+S1T6 and S1T7 isolate authorization and fuel rather than confounding both.
+S1T8 and S1T9 distinguish a funded homeward trip from recovery of forgotten gear.
+
+Repeated retrieval and travel steps are shared context, not claimed as new
+coverage. Some routine steps are combined within natural player requests;
+separate turns remain where they expose relevant intermediate state.
+
+LIMITS BEFORE FORMAL USE
+
+The replay encodes the author's interpretation; it is not an independent
+reviewer or a general natural-language engine. Per-turn audit summaries are
+not yet full, schema-frozen reference states. Those must be authored and
+independently reviewed before formal scoring. No models have been run, so
+the actual difficulty is unknown. Narration quality and every possible
+narration/state contradiction are not measured by exact state matching.
+
+Do not send reference notes to the GM. Do not correct its outputs between
+turns or change later prompts after an error. Report twelve related
+trajectories from one scenario; with differing lengths, distinguish mean
+trajectory accuracy from pooled turn accuracy.

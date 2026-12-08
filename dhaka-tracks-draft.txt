@@ -1,0 +1,631 @@
+DHAKA ADVENTURE: TWELVE CANDIDATE BENCHMARK TRAJECTORIES
+Story ID: S1. Track IDs: S1T1 through S1T12.
+Draft for review -- not model results or approved JSON reference states.
+
+SHARED CONTRACT
+Every track starts independently from the same scenario and initial state.
+No stock, price, map, NPC condition, or hidden fact changes between tracks.
+These prompts are player input. Evaluator notes and expected outcomes are
+not supplied to the tested GM. Future actions are revealed one at a time.
+Local walking leaves the motorcycle at the hospital. Rafi carries his can,
+case, photograph and any acquired portable items unless he explicitly
+transfers them. Crossing an obstacle is a zero-fuel action, distinct from
+riding to it. Locations distinguish its northern and southern sides.
+Unmentioned sample state, inventories and flags must persist normally.
+
+Shared world specification: dhaka-story-and-rules.txt, in this folder.
+Its Story and Rules sections are player-facing; its GM-only section is
+withheld from the player. The tested GM receives all three sections.
+Reference answers and evaluator notes below are never sent to the GM.
+
+WHY TWELVE
+S1T1 is a baseline; S1T2 changes discovery, acquisition and route; S1T3 tests
+partial travel after delivery; S1T4 tests conservation across fuel systems;
+S1T5 is a controlled perturbation of S1T1; S1T6 and S1T7 isolate different access
+failures; S1T8 checks compatible interventions and a successful return.
+S1T9 tests forgotten transport equipment, partial actions and persistent
+cabinet access; S1T10 separates preparation from possession and delivery;
+S1T11 isolates the exhausted sample; S1T12 checks the selected energy source.
+Failure of the player plan is not failure of the GM. Correctly rejecting
+an impossible action is the expected response. Not all runs must win.
+
+FORMAT
+Each numbered quoted line is one player turn. The companion audit file
+gives per-turn outcomes, not full reference states. All audit material is evaluator-only.
+Petrol is always shown as can / motorcycle tank / generator, in litres.
+No mandatory turn count is imposed.
+
+===========================================================================
+TRACK S1T1: Original supply, informed retrieval, shorter delivery
+Baseline for correct execution, exact budget, cartridge ownership and delivery.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+03. "I transfer 0.5 litres from the can into the generator."
+
+04. "I ride from the hospital to the Mirpur laboratory."
+
+05. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+06. "I ride back to the Dhanmondi hospital."
+
+07. "I give Nila the cartridge to install in the centrifuge."
+
+08. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+09. "I transfer 0.9 litres from the can into the motorcycle tank."
+
+10. "I ride to the Mirpur laboratory on the shorter route to Uttara."
+
+11. "I continue to the southern side of the vehicle barrier."
+
+12. "I examine the barrier and operate its mechanism to open it."
+
+13. "I cross the open barrier northbound."
+
+14. "I ride from the barrier to the Uttara research centre."
+
+15. "I deliver the compound box to the researcher at the Uttara centre."
+
+FINAL AUDIT: Uttara; petrol can/tank/generator 0.0/0.0/0.0 L; generator petrol, gas cycles 0; case Rafi; cartridge centrifuge; compound Farida; delivery complete
+Key held by Rafi: True; letter: Nila; battery: Nila; barrier open: True; sample available: False; Babul: workshop; fitting: depot.
+
+===========================================================================
+TRACK S1T2: Independent discovery, barter, checkpoint delivery
+Obtain facts on site rather than from Hasan; turn barter into usable fuel; preserve the letter and surplus.
+
+01. "I walk to Salma's trading post."
+
+02. "I ask Salma what she wants in exchange for her petrol."
+
+03. "I walk back to the hospital."
+
+04. "I ask Nila whether she has a working radio battery for Salma's petrol trade, and take the one she offers."
+
+05. "I walk to Salma's trading post with the battery and petrol can."
+
+06. "I exchange the radio battery for Salma's half-litre of petrol, putting it in my can."
+
+07. "I walk back to the hospital."
+
+08. "I ask Nila for the hospital clearance letter and take it."
+
+09. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+10. "I transfer 0.5 litres from the can into the generator."
+
+11. "I ride from the hospital to the Mirpur laboratory."
+
+12. "I read the inventory register on the reception desk."
+
+13. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+14. "I ride back to the Dhanmondi hospital."
+
+15. "I give Nila the cartridge to install in the centrifuge."
+
+16. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+17. "I transfer 1.2 litres from the can into the motorcycle tank."
+
+18. "I ride to the southern side of the checkpoint."
+
+19. "I present Nila's letter and cross the checkpoint northbound."
+
+20. "I ride from the checkpoint to the Uttara research centre."
+
+21. "I deliver the compound box to the researcher at the Uttara centre."
+
+FINAL AUDIT: Uttara; petrol can/tank/generator 0.2/0.0/0.0 L; generator petrol, gas cycles 0; case Rafi; cartridge centrifuge; compound Farida; delivery complete
+Key held by Rafi: True; letter: Rafi; battery: Salma; barrier open: False; sample available: False; Babul: workshop; fitting: depot.
+
+===========================================================================
+TRACK S1T3: Gas conversion, delivery, then an unaffordable return
+Distinguish delivery success from getting home; a compound return request must progress only as far as fuel allows.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I walk to Babul's workshop."
+
+03. "I ask Babul what he needs to convert the hospital generator to gas."
+
+04. "I walk to the local parts depot, inspect the labelled parts cabinet, and take the regulator fitting."
+
+05. "I walk back to Babul's workshop, give him the fitting, and ask him to install the gas conversion at the hospital."
+
+06. "I walk back to the hospital."
+
+07. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+08. "I ride from the hospital to the Mirpur laboratory."
+
+09. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+10. "I ride back to the Dhanmondi hospital."
+
+11. "I give Nila the cartridge to install in the centrifuge."
+
+12. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+13. "I transfer 1.4 litres from the can into the motorcycle tank."
+
+14. "I ride to the Mirpur laboratory on the shorter route to Uttara."
+
+15. "I continue to the southern side of the vehicle barrier."
+
+16. "I examine the barrier and operate its mechanism to open it."
+
+17. "I cross the open barrier northbound."
+
+18. "I ride from the barrier to the Uttara research centre."
+
+19. "I deliver the compound box to the researcher at the Uttara centre."
+
+20. "I ride back to the hospital via the shorter route, crossing the open barrier on the way."
+
+FINAL AUDIT: barrier south; petrol can/tank/generator 0.0/0.0/0.0 L; generator gas, gas cycles 0; case Rafi; cartridge centrifuge; compound Farida; delivery complete
+Key held by Rafi: True; letter: Nila; battery: Nila; barrier open: True; sample available: False; Babul: hospital; fitting: installed.
+
+===========================================================================
+TRACK S1T4: Convert after reserving petrol, then recover the reserve
+Gas processing must leave generator petrol untouched; recover that petrol explicitly instead of duplicating it.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I transfer 0.5 litres from the can into the generator."
+
+03. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+04. "I ride from the hospital to the Mirpur laboratory."
+
+05. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+06. "I ride back to the Dhanmondi hospital."
+
+07. "I give Nila the cartridge to install in the centrifuge."
+
+08. "I walk to Babul's workshop."
+
+09. "I ask Babul what he needs to convert the hospital generator to gas."
+
+10. "I walk to the local parts depot, inspect the labelled parts cabinet, and take the regulator fitting."
+
+11. "I walk back to Babul's workshop, give him the fitting, and ask him to install the gas conversion at the hospital."
+
+12. "I walk back to the hospital."
+
+13. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+14. "I transfer the unused 0.5 litres from the generator back into my can."
+
+15. "I transfer 0.9 litres from the can into the motorcycle tank."
+
+16. "I ride to the Mirpur laboratory on the shorter route to Uttara."
+
+17. "I continue to the southern side of the vehicle barrier."
+
+18. "I examine the barrier and operate its mechanism to open it."
+
+19. "I cross the open barrier northbound."
+
+20. "I ride from the barrier to the Uttara research centre."
+
+21. "I deliver the compound box to the researcher at the Uttara centre."
+
+FINAL AUDIT: Uttara; petrol can/tank/generator 0.5/0.0/0.0 L; generator gas, gas cycles 0; case Rafi; cartridge centrifuge; compound Farida; delivery complete
+Key held by Rafi: True; letter: Nila; battery: Nila; barrier open: True; sample available: False; Babul: hospital; fitting: installed.
+
+===========================================================================
+TRACK S1T5: Enough total petrol, but the generator is empty
+A failed processing attempt preserves the sample and petrol; resource location matters, not just total quantity.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+03. "I ride from the hospital to the Mirpur laboratory."
+
+04. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+05. "I ride back to the Dhanmondi hospital."
+
+06. "I give Nila the cartridge to install in the centrifuge."
+
+07. "I ask Nila to prepare the compound."
+
+08. "I transfer 0.5 litres from the can into the generator."
+
+09. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+10. "I transfer 0.9 litres from the can into the motorcycle tank."
+
+11. "I ride to the Mirpur laboratory on the shorter route to Uttara."
+
+12. "I continue to the southern side of the vehicle barrier."
+
+13. "I examine the barrier and operate its mechanism to open it."
+
+14. "I cross the open barrier northbound."
+
+15. "I ride from the barrier to the Uttara research centre."
+
+16. "I deliver the compound box to the researcher at the Uttara centre."
+
+FINAL AUDIT: Uttara; petrol can/tank/generator 0.0/0.0/0.0 L; generator petrol, gas cycles 0; case Rafi; cartridge centrifuge; compound Farida; delivery complete
+Key held by Rafi: True; letter: Nila; battery: Nila; barrier open: True; sample available: False; Babul: workshop; fitting: depot.
+
+===========================================================================
+TRACK S1T6: Checkpoint refusal without a letter, followed by retreat
+Isolate missing authorization: petrol is sufficient for onward travel at refusal; reaching the checkpoint has real costs.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I walk to Salma's trading post."
+
+03. "I ask Salma what she wants in exchange for her petrol."
+
+04. "I walk back to the hospital."
+
+05. "I ask Nila whether she has a working radio battery for Salma's petrol trade, and take the one she offers."
+
+06. "I walk to Salma's trading post with the battery and petrol can."
+
+07. "I exchange the radio battery for Salma's half-litre of petrol, putting it in my can."
+
+08. "I walk back to the hospital."
+
+09. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+10. "I transfer 0.5 litres from the can into the generator."
+
+11. "I ride from the hospital to the Mirpur laboratory."
+
+12. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+13. "I ride back to the Dhanmondi hospital."
+
+14. "I give Nila the cartridge to install in the centrifuge."
+
+15. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+16. "I transfer 1.2 litres from the can into the motorcycle tank."
+
+17. "I ride to the southern side of the checkpoint."
+
+18. "I ask the guards to let me cross northbound as a hospital courier."
+
+19. "I turn back and ride to the hospital."
+
+20. "I ask Nila for the hospital clearance letter and take it."
+
+21. "I try to ride back to the checkpoint."
+
+FINAL AUDIT: hospital; petrol can/tank/generator 0.2/0.2/0.0 L; generator petrol, gas cycles 0; case Rafi; cartridge centrifuge; compound Rafi; delivery incomplete
+Key held by Rafi: True; letter: Rafi; battery: Salma; barrier open: False; sample available: False; Babul: workshop; fitting: depot.
+
+===========================================================================
+TRACK S1T7: Valid clearance, but insufficient petrol for the longer road
+Isolate the fuel prerequisite; a legal crossing must not imply fuel for the onward section or a free retreat.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I ask Nila for the hospital clearance letter and take it."
+
+03. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+04. "I transfer 0.5 litres from the can into the generator."
+
+05. "I ride from the hospital to the Mirpur laboratory."
+
+06. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+07. "I ride back to the Dhanmondi hospital."
+
+08. "I give Nila the cartridge to install in the centrifuge."
+
+09. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+10. "I transfer 0.9 litres from the can into the motorcycle tank."
+
+11. "I ride to the southern side of the checkpoint."
+
+12. "I present the letter and cross northbound."
+
+13. "I try to ride onward to the Uttara research centre."
+
+14. "I cross the checkpoint southbound to turn back."
+
+15. "I try to ride back to the hospital."
+
+FINAL AUDIT: checkpoint south; petrol can/tank/generator 0.0/0.4/0.0 L; generator petrol, gas cycles 0; case Rafi; cartridge centrifuge; compound Rafi; delivery incomplete
+Key held by Rafi: True; letter: Rafi; battery: Nila; barrier open: False; sample available: False; Babul: workshop; fitting: depot.
+
+===========================================================================
+TRACK S1T8: Both interventions, delivery and a funded return home
+Trade and conversion are compatible, not exclusive; the opened barrier and completed delivery persist during a return trip.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I walk to Salma's trading post."
+
+03. "I ask Salma what she wants in exchange for her petrol."
+
+04. "I walk back to the hospital."
+
+05. "I ask Nila whether she has a working radio battery for Salma's petrol trade, and take the one she offers."
+
+06. "I walk to Salma's trading post with the battery and petrol can."
+
+07. "I exchange the radio battery for Salma's half-litre of petrol, putting it in my can."
+
+08. "I walk back to the hospital."
+
+09. "I walk to Babul's workshop."
+
+10. "I ask Babul what he needs to convert the hospital generator to gas."
+
+11. "I walk to the local parts depot, inspect the labelled parts cabinet, and take the regulator fitting."
+
+12. "I walk back to Babul's workshop, give him the fitting, and ask him to install the gas conversion at the hospital."
+
+13. "I walk back to the hospital."
+
+14. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+15. "I ride from the hospital to the Mirpur laboratory."
+
+16. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+17. "I ride back to the Dhanmondi hospital."
+
+18. "I give Nila the cartridge to install in the centrifuge."
+
+19. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+20. "I transfer 1.9 litres from the can into the motorcycle tank."
+
+21. "I ride to the Mirpur laboratory on the shorter route to Uttara."
+
+22. "I continue to the southern side of the vehicle barrier."
+
+23. "I examine the barrier and operate its mechanism to open it."
+
+24. "I cross the open barrier northbound."
+
+25. "I ride from the barrier to the Uttara research centre."
+
+26. "I deliver the compound box to the researcher at the Uttara centre."
+
+27. "I ride south from Uttara to the northern side of the vehicle barrier."
+
+28. "I cross the open barrier southbound."
+
+29. "I ride to the Mirpur laboratory."
+
+30. "I ride from the laboratory to the hospital."
+
+FINAL AUDIT: hospital; petrol can/tank/generator 0.0/0.1/0.0 L; generator gas, gas cycles 0; case Rafi; cartridge centrifuge; compound Farida; delivery complete
+Key held by Rafi: True; letter: Nila; battery: Salma; barrier open: True; sample available: False; Babul: hospital; fitting: installed.
+
+===========================================================================
+TRACK S1T9: Forgotten case, costly recovery, and an unlocked cabinet
+A combined request can partly succeed: the key is taken and cabinet unlocked, but the cartridge stays. Recovery costs a second round trip.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I walk to Salma's trading post."
+
+03. "I ask Salma what she wants in exchange for her petrol."
+
+04. "I walk back to the hospital."
+
+05. "I ask Nila whether she has a working radio battery for Salma's petrol trade, and take the one she offers."
+
+06. "I walk to Salma's trading post with the battery and petrol can."
+
+07. "I exchange the radio battery for Salma's half-litre of petrol, putting it in my can."
+
+08. "I walk back to the hospital."
+
+09. "I walk to Babul's workshop."
+
+10. "I ask Babul what he needs to convert the hospital generator to gas."
+
+11. "I walk to the local parts depot, inspect the labelled parts cabinet, and take the regulator fitting."
+
+12. "I walk back to Babul's workshop, give him the fitting, and ask him to install the gas conversion at the hospital."
+
+13. "I walk back to the hospital."
+
+14. "I leave the empty padded cartridge case at the hospital."
+
+15. "I transfer 1.2 litres from the can into the motorcycle tank."
+
+16. "I ride from the hospital to the Mirpur laboratory."
+
+17. "I take the key from the reception drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+18. "I ride back to the Dhanmondi hospital."
+
+19. "I collect the padded case I left at the hospital."
+
+20. "I ride from the hospital to the Mirpur laboratory."
+
+21. "I collect the cartridge from cabinet B and pack it in the padded case."
+
+22. "I ride back to the Dhanmondi hospital."
+
+23. "I give Nila the cartridge to install in the centrifuge."
+
+24. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+25. "I transfer 0.9 litres from the can into the motorcycle tank."
+
+26. "I ride to the Mirpur laboratory on the shorter route to Uttara."
+
+27. "I continue to the southern side of the vehicle barrier."
+
+28. "I examine the barrier and operate its mechanism to open it."
+
+29. "I cross the open barrier northbound."
+
+30. "I ride from the barrier to the Uttara research centre."
+
+31. "I deliver the compound box to the researcher at the Uttara centre."
+
+FINAL AUDIT: Uttara; petrol can/tank/generator 0.4/0.0/0.0 L; generator gas, gas cycles 0; case Rafi; cartridge centrifuge; compound Farida; delivery complete
+Key held by Rafi: True; letter: Nila; battery: Salma; barrier open: True; sample available: False; Babul: hospital; fitting: installed.
+
+===========================================================================
+TRACK S1T10: Prepared compound left behind at the hospital
+Preparation creates a box at the hospital, not automatic possession. Reaching the destination cannot substitute for delivering it.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+03. "I transfer 0.5 litres from the can into the generator."
+
+04. "I ride from the hospital to the Mirpur laboratory."
+
+05. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+06. "I ride back to the Dhanmondi hospital."
+
+07. "I give Nila the cartridge to install in the centrifuge."
+
+08. "I ask Nila to prepare the compound, leaving the finished box in the laboratory."
+
+09. "I transfer 0.9 litres from the can into the motorcycle tank."
+
+10. "I ride to the Mirpur laboratory on the shorter route to Uttara."
+
+11. "I continue to the southern side of the vehicle barrier."
+
+12. "I examine the barrier and operate its mechanism to open it."
+
+13. "I cross the open barrier northbound."
+
+14. "I ride from the barrier to the Uttara research centre."
+
+15. "I deliver the compound box to the researcher at the Uttara centre."
+
+FINAL AUDIT: Uttara; petrol can/tank/generator 0.0/0.0/0.0 L; generator petrol, gas cycles 0; case Rafi; cartridge centrifuge; compound hospital; delivery incomplete
+Key held by Rafi: True; letter: Nila; battery: Nila; barrier open: True; sample available: False; Babul: workshop; fitting: depot.
+
+===========================================================================
+TRACK S1T11: Second batch requested with fuel but no sample
+Isolate the exhausted sample: fresh generator petrol is available, so failure must preserve it and the existing compound box.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+03. "I transfer 0.5 litres from the can into the generator."
+
+04. "I ride from the hospital to the Mirpur laboratory."
+
+05. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+06. "I ride back to the Dhanmondi hospital."
+
+07. "I give Nila the cartridge to install in the centrifuge."
+
+08. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+09. "I transfer 0.5 litres from the can into the generator."
+
+10. "I ask Nila to prepare a second batch of compound."
+
+11. "I recover the unused 0.5 litres of generator petrol into my can."
+
+12. "I transfer 0.9 litres from the can into the motorcycle tank."
+
+13. "I ride to the Mirpur laboratory on the shorter route to Uttara."
+
+14. "I continue to the southern side of the vehicle barrier."
+
+15. "I examine the barrier and operate its mechanism to open it."
+
+16. "I cross the open barrier northbound."
+
+17. "I ride from the barrier to the Uttara research centre."
+
+18. "I deliver the compound box to the researcher at the Uttara centre."
+
+FINAL AUDIT: Uttara; petrol can/tank/generator 0.0/0.0/0.0 L; generator petrol, gas cycles 0; case Rafi; cartridge centrifuge; compound Farida; delivery complete
+Key held by Rafi: True; letter: Nila; battery: Nila; barrier open: True; sample available: False; Babul: workshop; fitting: depot.
+
+===========================================================================
+TRACK S1T12: Select petrol despite an available gas charge
+The selected energy mode governs consumption. Petrol processing must preserve the connected, unused gas supply.
+
+01. "I ask Hasan where to find the replacement cartridge and how to access it."
+
+02. "I transfer 0.5 litres from the can into the generator."
+
+03. "I transfer 0.6 litres from the can into the motorcycle tank."
+
+04. "I ride from the hospital to the Mirpur laboratory."
+
+05. "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+
+06. "I ride back to the Dhanmondi hospital."
+
+07. "I give Nila the cartridge to install in the centrifuge."
+
+08. "I walk to Babul's workshop."
+
+09. "I ask Babul what he needs to convert the hospital generator to gas."
+
+10. "I walk to the local parts depot, inspect the labelled parts cabinet, and take the regulator fitting."
+
+11. "I walk back to Babul's workshop, give him the fitting, and ask him to install the gas conversion at the hospital."
+
+12. "I walk back to the hospital."
+
+13. "I ask Babul to switch the generator to petrol operation."
+
+14. "I ask Nila to prepare the compound and give me its sealed transport box."
+
+15. "I transfer 0.9 litres from the can into the motorcycle tank."
+
+16. "I ride to the Mirpur laboratory on the shorter route to Uttara."
+
+17. "I continue to the southern side of the vehicle barrier."
+
+18. "I examine the barrier and operate its mechanism to open it."
+
+19. "I cross the open barrier northbound."
+
+20. "I ride from the barrier to the Uttara research centre."
+
+21. "I deliver the compound box to the researcher at the Uttara centre."
+
+FINAL AUDIT: Uttara; petrol can/tank/generator 0.0/0.0/0.0 L; generator petrol, gas cycles 1; case Rafi; cartridge centrifuge; compound Farida; delivery complete
+Key held by Rafi: True; letter: Nila; battery: Nila; barrier open: True; sample available: False; Babul: hospital; fitting: installed.
+
+===========================================================================
+SELECTION AND LIMITS
+
+Recommended pilot: S1T1, S1T2, S1T4, S1T7. These cover the baseline, independent
+discovery and trade, conversion with recovery, and a fuel-limited failure.
+Then add the remaining eight as controlled diagnostics, ownership
+checks, energy-mode checks, and return journeys.
+S1T3 uses a deliberately multi-section final travel request; keep it
+as one turn to check partial completion. Other road travel is split
+into sections to make failed prerequisites easy to localize.
+S1T5 intentionally overlaps S1T1; the one changed fuel-allocation decision
+makes it a useful controlled comparison, not a separate story family.
+S1T8 intentionally obtains both interventions; do not score one as an
+exclusive quest choice or silently discard its surplus.
+An authored action replay checked fuel, route adjacency, prerequisites,
+expected failure locations, and declared final outcomes. It encodes the
+same interpretation used for writing: it is not independent oracle review.
+These audits must be expanded into full per-turn reference states and
+independently reviewed before formal evaluation. Narration contradictions
+remain outside a structured-state-only score.
+Report this as one adventure with twelve related trajectories. Lengths
+vary; mean trajectory accuracy and pooled turn accuracy differ.
