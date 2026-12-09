@@ -17,7 +17,7 @@ A story defines one shared world. A track is a fixed sequence of player actions 
 
 `manifest.json` is the machine-readable catalogue and protocol summary. JSON lets future runners read paths, versions and counts without interpreting prose. This README provides the human-readable overview. JSON is not required for the narrative: each story is maintained in a readable text file.
 
-For each `dhaka-` or `skadi-` family:
+Work-in-progress scenarios, tracks, audits and reviews are kept in `drafts/`. For each `dhaka-` or `skadi-` family in that folder:
 
 - `story-and-rules.txt` contains the full story, player-facing Rules and Constraints, and GM-only information.
 - `tracks-draft.txt` contains ordered player prompts and evaluator notes for author review.
@@ -25,7 +25,7 @@ For each `dhaka-` or `skadi-` family:
 - `tracks-audit.txt` contains evaluator-only expected-outcome summaries.
 - `review.txt` records review findings and limitations.
 
-`draft.txt` is a short navigation index. `benchmark-cross-review.txt` records the cross-family review and resolved wording issues. `prompts/system.json` contains the shared, genre-neutral GM prompt, version `2.0-draft`.
+`drafts/draft.txt` is a short navigation index. `drafts/benchmark-cross-review.txt` records the cross-family review and resolved wording issues. `prompts/system.json` contains the shared, genre-neutral GM prompt, version `2.0-draft`. Paths in JSON catalogues and track indexes are relative to the repository root.
 
 Scenario versions are recorded in the text headers and track indexes. **The audit summaries are not complete reference states.** The current drafts have not yet frozen their typed state schemas or complete initial-state files. Null state/reference paths and `evaluation_ready: false` in the manifest record that work honestly.
 

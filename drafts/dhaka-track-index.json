@@ -3,7 +3,7 @@
   "story_id": "S1",
   "scenario_version": "0.2-draft",
   "title": "Dhaka: The Mirpur Cartridge",
-  "scenario_file": "dhaka-story-and-rules.txt",
+  "scenario_file": "drafts/dhaka-story-and-rules.txt",
   "status": "reviewed_draft",
   "reference_status": "audit_summaries_only_not_full_reference_states",
   "tracks": [

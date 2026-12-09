@@ -2,7 +2,7 @@
   "format_version": "2.0-draft",
   "story_id": "S2",
   "scenario_version": "0.2-draft",
-  "scenario_file": "skadi-story-and-rules.txt",
+  "scenario_file": "drafts/skadi-story-and-rules.txt",
   "status": "draft",
   "reference_status": "audit_summaries_only_not_full_reference_states",
   "tracks": [

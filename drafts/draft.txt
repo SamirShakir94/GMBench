@@ -3,7 +3,7 @@ GMBENCH WORKING STORY DRAFTS
 S1: Dhaka -- The Mirpur Cartridge. Player: Rafi. Candidates: S1T1-S1T12; 244 turns.
 S2: Skadi -- A Home at Ember. Player: Ilan. Candidates: S2T1-S2T12; 334 turns.
 
-Read README.md for the current design and manifest.json for the machine-readable
+Read ../README.md for the current design and ../manifest.json for the machine-readable
 catalogue. Each family has story-and-rules.txt, tracks-draft.txt, track-index.json,
 tracks-audit.txt and review.txt files under its dhaka- or skadi- prefix.
 
