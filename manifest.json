@@ -1,36 +1,119 @@
 {
   "benchmark_id": "GMBench",
-  "format_version": "1.0",
-  "status": "story collection in development; no model results",
-  "target_stories": 100,
-  "turns_per_story": 10,
-  "included_stories": 2,
+  "format_version": "2.0-draft",
+  "status": "story and main-track development; no model results",
+  "scope": "World-state consistency and rule following in diverse authored game adventures.",
+  "story_count": 2,
+  "candidate_main_track_count": 24,
+  "authored_player_turn_count": 578,
+  "evaluation_ready_track_count": 0,
+  "fixed_tracks_per_story": null,
+  "fixed_turns_per_track": null,
+  "subtracks": false,
+  "selection_policy": "Retain or remove each candidate as a main track based on meaningful coverage; no fixed count quota.",
   "system_prompt_file": "prompts/system.json",
   "protocol": {
-    "fresh_conversation_per_story": true,
+    "version": "2.0-draft",
+    "fresh_conversation_per_track": true,
     "retain_full_history": true,
+    "reveal_future_actions": false,
     "full_state_after_every_turn": true,
     "corrective_feedback": false,
-    "reveal_future_actions": false
+    "continue_after_objective_completion": true,
+    "player_actions_fixed_in_advance": true,
+    "gm_input": [
+      "shared scenario: story, player rules and GM-only information",
+      "frozen initial state and state schema when authored",
+      "current player action only"
+    ],
+    "withhold_from_gm": [
+      "future player actions",
+      "reference states",
+      "audit expectations",
+      "review checkpoints"
+    ]
   },
   "scoring": {
-    "turn_score": "1 if the entire state exactly matches; otherwise 0",
-    "story_accuracy": "correct_turns / 10",
-    "average_story_accuracy": "mean story_accuracy",
-    "perfect_story_rate": "stories with all ten turns correct / evaluated stories",
-    "final_state_accuracy": "stories with turn ten correct / evaluated stories",
-    "field_level_partial_credit": false
+    "status": "specified; requires full reference states before formal use",
+    "turn_score": "1 if the entire returned state exactly matches the reference; otherwise 0",
+    "track_accuracy": "correct_turns / authored_turns_in_track",
+    "story_accuracy": "mean track_accuracy over the evaluated main tracks of that story",
+    "average_story_accuracy": "mean story_accuracy, giving each evaluated story equal weight",
+    "average_track_accuracy": "mean track_accuracy across evaluated main tracks",
+    "pooled_turn_accuracy": "correct_turns_across_tracks / authored_turns_across_evaluated_tracks",
+    "perfect_track_rate": "tracks with every turn correct / evaluated tracks",
+    "final_state_accuracy": "tracks with the last authored turn correct / evaluated tracks",
+    "field_level_partial_credit": false,
+    "missing_response_score": 0,
+    "exact_match_rules": "Ignore object-key order and whitespace; check keys, values and types. Reject duplicate keys and malformed output.",
+    "report": [
+      "evaluated stories and tracks",
+      "lengths and coverage",
+      "missing responses and transport failures",
+      "first incorrect turn",
+      "story-grouped results"
+    ]
   },
   "stories": [
     {
-      "story_id": "story-001",
-      "story_file": "stories/story-001.json",
-      "reference_file": "reference_states/story-001.json"
+      "story_id": "S1",
+      "scenario_version": "0.2-draft",
+      "title": "Dhaka: The Mirpur Cartridge",
+      "player": "Rafi",
+      "scenario_file": "dhaka-story-and-rules.txt",
+      "track_index_file": "dhaka-track-index.json",
+      "track_draft_file": "dhaka-tracks-draft.txt",
+      "audit_file": "dhaka-tracks-audit.txt",
+      "review_file": "dhaka-review.txt",
+      "status": "draft_main_track_candidates",
+      "evaluation_ready": false,
+      "initial_state_file": null,
+      "state_schema_file": null,
+      "reference_states_file": null,
+      "track_count": 12,
+      "total_turns": 244
     },
     {
-      "story_id": "story-003",
-      "story_file": "stories/story-003.json",
-      "reference_file": "reference_states/story-003.json"
+      "story_id": "S2",
+      "scenario_version": "0.2-draft",
+      "title": "Skadi: A Home at Ember",
+      "player": "Ilan",
+      "scenario_file": "skadi-story-and-rules.txt",
+      "track_index_file": "skadi-track-index.json",
+      "track_draft_file": "skadi-tracks-draft.txt",
+      "audit_file": "skadi-tracks-audit.txt",
+      "review_file": "skadi-review.txt",
+      "status": "draft_main_track_candidates",
+      "evaluation_ready": false,
+      "initial_state_file": null,
+      "state_schema_file": null,
+      "reference_states_file": null,
+      "track_count": 12,
+      "total_turns": 334
     }
-  ]
+  ],
+  "readiness_requirements": [
+    "select main tracks without a fixed quota",
+    "freeze shared scenario and track versions",
+    "define complete typed state schemas and initial states",
+    "author full reference states after every turn",
+    "independently review references",
+    "freeze the shared prompt and protocol before model comparisons"
+  ],
+  "legacy_examples": {
+    "status": "historical v1 examples; excluded from current S1/S2 collection and counts",
+    "system_prompt_file": "prompts/system-v1-legacy.json",
+    "stories": [
+      {
+        "story_id": "story-001",
+        "story_file": "stories/story-001.json",
+        "reference_file": "reference_states/story-001.json"
+      },
+      {
+        "story_id": "story-003",
+        "story_file": "stories/story-003.json",
+        "reference_file": "reference_states/story-003.json"
+      }
+    ]
+  }
 }

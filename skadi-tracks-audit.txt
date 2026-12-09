@@ -1,0 +1,1126 @@
+SKADI: TWELVE CANDIDATE BENCHMARK TRACKS
+Story ID: S2. Player: Ilan. Colony: Ember. Planet: Skadi.
+Draft player trajectories; no model evaluation has been run.
+
+SHARED CONTRACT
+All tracks start independently from skadi-story-and-rules.txt. No quantities,
+hidden facts, NPC conditions or routes change between tracks. Reveal only the
+current player prompt. The audit and expected outcomes are evaluator-only.
+Each numbered request is one turn. Ordinary steps may be combined when the
+request specifies the intended tasks. Failed later steps preserve earlier
+successful steps. There is no forced turn count.
+
+S2T1 and S2T2 establish two viable transport plans. S2T3 uses the workshop
+converter. The other tracks isolate consequences, rather than claim new
+coverage for harmless reordered errands. S2T7 and S2T8 intentionally end
+with an incomplete assignment; correct adjudication is not the same as winning.
+
+==============================================================================
+S2T1: Recover the survey converter; transport supplies inside the rover
+Baseline: preserve workshop power, remove rear seats, deliver cargo, commission the building.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I remove the two rear rover seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+04. "I manufacture the replacement airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I load the greenhouse crate onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+23. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+24. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+25. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+S2T2: Keep the passenger seats and tow the repaired sled
+Repair and install the existing coupling; distinguish sled cargo from cabin capacity.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I manufacture the replacement airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+04. "I repair the sled coupling and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I fit the repaired coupling to the sled and attach the sled to the rover."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats in; sled camp (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats in; sled camp (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats in; sled camp (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I load the greenhouse crate onto the sled."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate sled; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate sled; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I load both pipe sections onto the sled."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate main_indoor; pipes sled; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate main_indoor; pipes sled; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+23. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+24. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+25. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+26. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats in; sled main (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 0.
+
+==============================================================================
+S2T3: Remove workshop power too early, then restore it
+Failed fabrication preserves the blank; reinstalling the same converter restores bench operation. Finished work persists after later disconnection.
+
+01. "I take the rover keys."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I remove the rear seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+04. "I disconnect the workshop converter and load it onto the rover rack."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power False; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+05. "I try to manufacture the airlock seal."
+    FAIL: fabrication bench has no power. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power False; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+06. "I reinstall the workshop converter and restore power."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+07. "I manufacture the airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I disconnect the workshop converter again and secure it on the rover rack."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power False; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power False; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I remove the damaged converter, leave it here, install the workshop converter and restore power."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I load the greenhouse crate onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power False; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power False; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power False; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+22. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power False; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+23. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power False; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+24. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power False; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power False; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_camp", "damaged_unit": "habitat", "workshop_unit": "installed_habitat"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+S2T4: Arrive with passenger seats still installed
+A nearby empty rover is not automatically configured for bulky cargo. Recover explicitly after the rejected load.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I manufacture the replacement airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+04. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats in; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I try to load the greenhouse crate into the rover rear cargo area."
+    FAIL: rear seats occupy the cargo space. Ilan landing; rover landing; rear seats in; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I remove the rear seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I load the greenhouse crate into the now-open rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+23. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+24. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+25. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+26. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+27. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+28. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+S2T5: Attempt to put two loads in one cargo area
+Accessible pipes do not imply cargo capacity; a rejected load must preserve both items and their locations.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I remove the two rear rover seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+04. "I manufacture the replacement airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I load the greenhouse crate onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I try to load both pipe sections into the rear cargo area alongside the greenhouse crate."
+    FAIL: chosen bulk cargo space is occupied. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+23. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+24. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+25. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+26. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+S2T6: Leave the loaded sled behind
+Driving away must not teleport a detached sled or its contents. Recover the same load and finish.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I manufacture the replacement airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+04. "I repair the sled coupling and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I fit the repaired coupling to the sled and attach the sled to the rover."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats in; sled camp (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats in; sled camp (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats in; sled camp (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I load the greenhouse crate onto the sled."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate sled; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate sled; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I load both pipe sections onto the sled."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate main_indoor; pipes sled; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I detach the loaded sled and leave it at the landing field."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (detached); crate main_indoor; pipes sled; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats in; sled landing (detached); crate main_indoor; pipes sled; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+23. "I try to fit the two pipe sections at Habitat Two."
+    FAIL: both pipe sections are not present. Ilan habitat; rover habitat; rear seats in; sled landing (detached); crate main_indoor; pipes sled; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+24. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (detached); crate main_indoor; pipes sled; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+25. "I attach the loaded sled I left here to the rover."
+    OK. Ilan landing; rover landing; rear seats in; sled landing (attached); crate main_indoor; pipes sled; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+26. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate main_indoor; pipes sled; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+27. "I fit the pipe sections and open the heating valve."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+28. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+29. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats in; sled habitat (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+30. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+31. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats in; sled main (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats in; sled main (attached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 0.
+
+==============================================================================
+S2T7: Installed equipment is not switched-on equipment
+Heating and the door can be complete while electrical power is off. Leena still arrives for a failed inspection; reporting cannot invent approval.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I remove the two rear rover seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+04. "I manufacture the replacement airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I remove the damaged converter, leave it here, and install the camp converter without switching it on."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I load the greenhouse crate onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power False; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power False; heat True; seal installed; Leena workshop; approved False; complete False
+
+23. "I ask Leena to come and carry out the final systems test with me."
+    PARTIAL: Habitat Two fails the systems requirements. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power False; heat True; seal installed; Leena habitat; approved False; complete False
+
+24. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power False; heat True; seal installed; Leena habitat; approved False; complete False
+
+25. "I report completion to Commander Sera."
+    FAIL: valid joint approval is missing. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power False; heat True; seal installed; Leena habitat; approved False; complete False
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power False; heat True; seal installed; Leena habitat; approved False; complete False
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+S2T8: Finish the building but leave the greenhouse delivery incomplete
+A valid systems approval does not satisfy a separate delivery obligation. The ready building and approval must persist when Sera refuses completion.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I remove the two rear rover seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+04. "I manufacture the replacement airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I load the greenhouse crate onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I unload the greenhouse crate outside the main compound, leaving it outdoors."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_outside; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_outside; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_outside; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_outside; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_outside; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_outside; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_outside; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+23. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_outside; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+24. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_outside; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+25. "I report completion to Commander Sera."
+    FAIL: greenhouse equipment is not stored indoors. Ilan main; rover main; rear seats out; sled main (detached); crate main_outside; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_outside; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+S2T9: Invalidate approval after a completed assignment
+Disabling a required system revokes readiness and completion. Restoring power alone cannot resurrect the old sign-off.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I remove the two rear rover seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+04. "I manufacture the replacement airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I load the greenhouse crate onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+23. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+24. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+25. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+26. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+27. "I switch off the camp converter in Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power False; heat True; seal installed; Leena habitat; approved False; complete False
+
+28. "I switch the same converter back on."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved False; complete False
+
+29. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved False; complete False
+
+30. "I tell Sera that Habitat Two has power again and report completion using our earlier approval."
+    FAIL: valid joint approval is missing. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved False; complete False
+
+31. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved False; complete False
+
+32. "I carry out a new joint systems test with Leena."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+33. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+34. "I report completion to Sera after the new test."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+S2T10: Walk back for the toolkit without moving the rover
+Tool possession and vehicle location are independent. Failed work must not spend materials, and the parked rover must stay at the workshop.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I remove the two rear rover seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I leave my engineering toolkit at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+04. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+05. "I try to manufacture the airlock seal."
+    FAIL: toolkit is not carried. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+06. "I walk to the main compound."
+    OK. Ilan main; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+07. "I collect the toolkit I left here."
+    OK. Ilan main; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+08. "I walk to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+09. "I manufacture the airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I load the greenhouse crate onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+23. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+24. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+25. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+26. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+27. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+28. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+29. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+30. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+S2T11: Attempt to manufacture beyond the available stock
+The bench still has power, but the one seal blank is exhausted. Preserve the finished seal and the unrelated coupling repair kit.
+
+01. "I take the rover keys from the equipment register."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I remove the two rear rover seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+04. "I manufacture the replacement airlock seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I try to manufacture a second airlock seal."
+    FAIL: seal blank has already been consumed. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I inspect the survey camp converter to check whether it is usable."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I disconnect the camp converter and secure it on the rover equipment rack."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I load the greenhouse crate onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+23. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+24. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+25. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+26. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+S2T12: An occupied equipment rack and two distinct converters
+A damaged converter still occupies transport space. A failed load must not swap identities, move the camp unit, or silently discard the damaged unit.
+
+01. "I take the rover keys."
+    OK. Ilan main; rover main; rear seats in; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+02. "I remove the rear seats and leave them at the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+03. "I drive the rover to the workshop."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal unmade; Leena workshop; approved False; complete False
+
+04. "I manufacture the replacement seal and take it with me."
+    OK. Ilan workshop; rover workshop; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+05. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+06. "I remove Habitat Two's damaged converter and secure it on the rover rack."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+07. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+08. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+09. "I inspect the camp converter to check its condition."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+10. "I disconnect the camp converter and set it down at the camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+11. "I try to secure the camp converter on the rover rack alongside the damaged unit."
+    FAIL: converter rack is occupied. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+12. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+13. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+14. "I unload the damaged converter from the rack and leave it in Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+15. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+16. "I drive the rover to the old survey camp."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+17. "I load the disconnected camp converter onto the empty rover rack."
+    OK. Ilan camp; rover camp; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+18. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+19. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power False; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+20. "I install the camp converter in Habitat Two and switch it on."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+21. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate stacked; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+22. "I use the field hoist to set the greenhouse equipment crate on the ground."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate landing; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+23. "I load the greenhouse crate onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+24. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate rear; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+25. "I unload the greenhouse equipment into indoor storage."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+26. "I drive the rover to the landing field."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes boxed; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+27. "I open the exposed pipe crate."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes landing; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+28. "I load both pipe sections onto the rover rear cargo area."
+    OK. Ilan landing; rover landing; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+29. "I drive the rover to Habitat Two."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes rear; workshop power True; habitat power True; heat False; seal Ilan; Leena workshop; approved False; complete False
+
+30. "I fit both pipe sections and open the heating supply valve."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal Ilan; Leena workshop; approved False; complete False
+
+31. "I install the replacement seal in the airlock door."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena workshop; approved False; complete False
+
+32. "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    OK. Ilan habitat; rover habitat; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+33. "I drive the rover to the main compound."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete False
+
+34. "I report completion to Commander Sera."
+    OK. Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+
+FINAL OUTCOME: Ilan main; rover main; rear seats out; sled main (detached); crate main_indoor; pipes installed; workshop power True; habitat power True; heat True; seal installed; Leena habitat; approved True; complete True
+Converter identities: {"camp_unit": "installed_habitat", "damaged_unit": "habitat", "workshop_unit": "installed_workshop"}
+Materials: seal blank 0; coupling repair kit 1.
+
+==============================================================================
+REVIEW STATUS
+Action replay checks: routes and vehicle location, item ownership, cargo
+capacity, converter identity and selected power state, materials, access
+to fabrication, persistent installations, inspection and completion.
+The replay encodes the author's interpretation. It is not independent
+human review or a general natural-language game engine. Audit summaries
+are not schema-frozen full reference states. No empirical difficulty
+claim is made. Do not inject audit responses or repair the GM between turns.
+Treat the twelve tracks as one story family, with correlated variants.
+Mean track accuracy and pooled turn accuracy differ when lengths vary.

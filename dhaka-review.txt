@@ -2,7 +2,8 @@ DHAKA SCENARIO AND TWELVE TRACKS: REVIEW
 
 Scope
 Story S1: Dhaka. Tracks S1T1 through S1T12, 244 authored player turns.
-The existing GMBench stories and manifest have not been changed.
+The legacy examples are preserved. The current manifest catalogues S1 and S2
+as draft story families with variable-length main tracks.
 This is a design and consistency review, not a model evaluation.
 
 STORY AND RULES

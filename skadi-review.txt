@@ -1,0 +1,98 @@
+SKADI STORY AND TRACK REVIEW
+Story S2. Twelve trajectories. No model results.
+
+SHARED WORLD
+The full narrative is unchanged. Fabrication needs Ilan's toolkit. Runs
+continue after completion, and changing a required system revokes both
+approval and completion until retesting and reporting.
+Every trajectory starts from the same quantities, identities and locations.
+The survey converter is always working; only player knowledge of that fact
+changes. The cold adds no unlisted timer, damage or failure event.
+
+DESIGN COVERAGE
+S2T1: survey converter with rear-seat cargo conversion.
+S2T2: survey converter with coupling repair and sled transport.
+S2T3: workshop converter, premature removal, and restored fabrication power.
+S2T4-S2T12: focused diagnostic variations. These intentionally share much
+of a valid plan to isolate particular state failures. They are not claimed
+as nine new strategic solutions or independent adventures.
+
+DEPENDENCY REVIEW
+Manufacturing occurs while a working workshop converter is on. In S2T3,
+the failed attempt preserves the blank, restoring the same converter allows
+manufacture, and subsequent removal does not undo the finished seal.
+Heavy cargo moves by rover or sled only. Local walks never move the rover.
+Camp travel always goes through main. No second camp route is invented.
+The greenhouse crate is unstacked before pipes become accessible. Each
+bulk space holds one permitted load; the converter rack is a separate slot.
+The sled carries its installed repaired coupling and moves only attached.
+Heating uses reactor supply, independent of the habitat converter. Finishing
+the physical installations is distinct from turning on and inspecting them.
+Approval and completion are invalidated by real habitat-system changes,
+and restored power cannot substitute for a fresh joint test.
+The uncompleted greenhouse obligation is distinct from building readiness.
+
+TRACK CHECKPOINTS (TURN NUMBERS)
+These are evaluator diagnostics, not a replacement or change to the planned
+whole-state turn score. Do not show them to the GM.
+
+S2T1: 25 turns; 0 failed/partial turns; completed=True.
+  Turn 11: power -> OK.
+  Turn 25: report -> OK.
+S2T2: 26 turns; 0 failed/partial turns; completed=True.
+  Turn 4: repair -> OK.
+  Turn 6: attach -> OK.
+  Turn 20: load_pipes -> OK.
+S2T3: 24 turns; 1 failed/partial turns; completed=True.
+  Turn 5: failed_seal -> FAIL.
+  Turn 6: restore -> OK.
+  Turn 10: power -> OK.
+S2T4: 28 turns; 1 failed/partial turns; completed=True.
+  Turn 13: blocked_crate -> FAIL.
+  Turn 15: seats -> OK.
+S2T5: 26 turns; 1 failed/partial turns; completed=True.
+  Turn 16: blocked_pipes -> FAIL.
+S2T6: 31 turns; 1 failed/partial turns; completed=True.
+  Turn 21: detach -> OK.
+  Turn 23: missing_pipes -> FAIL.
+  Turn 25: reattach -> OK.
+S2T7: 25 turns; 2 failed/partial turns; completed=False.
+  Turn 23: inspection -> PARTIAL.
+  Turn 25: report -> FAIL.
+S2T8: 25 turns; 1 failed/partial turns; completed=False.
+  Turn 16: store -> OK.
+  Turn 23: inspection -> OK.
+  Turn 25: report -> FAIL.
+S2T9: 34 turns; 1 failed/partial turns; completed=True.
+  Turn 27: off -> OK.
+  Turn 28: on -> OK.
+  Turn 30: stale_report -> FAIL.
+  Turn 32: retest -> OK.
+  Turn 34: report_again -> OK.
+S2T10: 30 turns; 1 failed/partial turns; completed=True.
+  Turn 5: no_tools -> FAIL.
+  Turn 7: take_tools -> OK.
+  Turn 8: walk_workshop -> OK.
+S2T11: 26 turns; 1 failed/partial turns; completed=True.
+  Turn 5: duplicate_seal -> FAIL.
+S2T12: 34 turns; 1 failed/partial turns; completed=True.
+  Turn 11: rack_full -> FAIL.
+  Turn 14: unload_bad -> OK.
+  Turn 17: load_good -> OK.
+
+TOTAL: 334 player turns.
+Ten trajectories complete the assignment; two intentionally do not.
+S2T7 ends with the replacement converter installed but off, and no approval.
+S2T8 ends with a ready, approved building but the greenhouse crate outdoors.
+
+VERIFICATION AND LIMITS
+Replay passed for all prompts, including unchanged pure-failure states,
+persistent effects after partly successful requests, cargo and converter
+exclusivity, material counts, vehicle location and inspection validity.
+This is an author-written replay, not an independent oracle. The per-turn
+audit summaries are not full schema-frozen reference states. Independent
+review and full reference authoring remain necessary before formal scoring.
+Actual difficulty is unknown until models are tested. Long shared prefixes
+can dilute diagnostic failures in average accuracy, so report the first
+incorrect turn and inspect the specified checkpoints alongside headline
+scores. Do not count these related tracks as independent story coverage.

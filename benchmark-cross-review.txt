@@ -1,0 +1,30 @@
+GMBENCH CURRENT CROSS-REVIEW
+
+Two draft story families: S1 (Dhaka) and S2 (Skadi).
+24 candidate main tracks, 578 authored turns. No subtracks or fixed quotas.
+
+RESOLVED WORDING AND PROTOCOL CONFLICTS
+- Dhaka processing uses energy already supplied to the generator. Filling or
+  switching it is another task unless included in the request.
+- Both stories continue through all scheduled actions after objective completion.
+- Skadi completion requires joint approval, greenhouse delivery and reporting.
+- Changing required Skadi power, heating or seal configuration invalidates both
+  approval and reported completion; restoration alone does not reinstate them.
+- The shared prompt is genre-neutral and versions the track-based protocol.
+- README and manifest catalogue S1/S2 with variable lengths, instead of the old
+  two ten-turn examples. Legacy examples/prompt are explicitly separate.
+
+VERIFICATION
+All 24 authored action replays pass. Track IDs and prompts are unchanged by the
+protocol update. Counts, paths, scenario versions and prompt version are checked
+against the actual files. Local scenario/track files match the delivered copies.
+
+OPEN DESIGN WORK
+A valid track is not automatically worth retaining as a whole benchmark item.
+Selection remains pending, with no optional/subtrack hierarchy. S2T11 and S1T11
+need consistent scrutiny as exhausted-resource tests; related cargo tracks need
+review for distinct coverage. Twelve is not a required or proven optimum.
+
+Initial-state schemas and full reference states remain unauthored. Null paths and
+zero evaluation-ready tracks are intentional. The author-written replay is not
+an independent oracle or model evaluation. No model difficulty claim is made.

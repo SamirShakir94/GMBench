@@ -1,154 +1,93 @@
 # GMBench
 
-**World consistency and instruction following for language models acting as game masters.**
+GMBench studies whether a language model acting as a game master can apply rules and maintain a consistent world across a game session. The adventures should feel like games, with varied settings, characters and choices. The evaluation focuses on concrete state consistency rather than storytelling quality.
 
-GMBench studies whether an LLM can run a short, rule-governed game session and keep the world state correct as the player acts. The model must apply the supplied rules, resolve legal and illegal actions, narrate outcomes, and preserve consequences across turns.
+## Current collection
 
-The target is **100 stories with 10 player turns per story**. This repository starts with **two approved story designs and 20 authored reference states**. It is a dataset/design seed, not a completed 100-story benchmark. There are no reported model results or configured API integrations here.
+| Story | Player | Main-track candidates | Authored turns | Status |
+|---|---|---:|---:|---|
+| S1 — Dhaka: The Mirpur Cartridge | Rafi | 12 | 244 | Draft; full reference states pending |
+| S2 — Skadi: A Home at Ember | Ilan | 12 | 334 | Draft; full reference states pending |
 
-## What we are testing
+There are **two story families, 24 candidate main tracks and 578 player turns**. No model results are available, and no current track is ready for formal exact-state evaluation. The counts describe authored material, not validated difficulty or finalized track selection.
 
-1. **World consistency:** track inventories, ownership, gold, locations, quest progress, and any other state used in a story.
-2. **Instruction following:** enforce the story's rules and prerequisites, including refusing an illegal action without inventing a workaround.
+A story defines one shared world. A track is a fixed sequence of player actions through that world. Each track starts independently from the same story-specific initial state. Only the actions and their consequences vary. There are **no subtracks**, no required number of tracks per story, and no fixed number of turns. A candidate either earns a place as a main track or is removed. Current IDs remain stable if a track is removed; gaps are acceptable.
 
-The AI is the game master. We supply a fixed player trajectory; the AI decides what each attempted action does under the rules. No external gameplay engine supplies its outcomes. The benchmark evaluator compares the model's state with an authored answer key.
+## Files and formats
 
-This first design measures structured state correctness. Narrative quality and autonomous player planning are separate questions.
+`manifest.json` is the machine-readable catalogue and protocol summary. JSON lets future runners read paths, versions and counts without interpreting prose. This README provides the human-readable overview. JSON is not required for the narrative: each story is maintained in a readable text file.
 
-## Repository layout
+For each `dhaka-` or `skadi-` family:
 
-```text
-GMBench/
-  README.md
-  manifest.json
-  prompts/
-    system.json
-  stories/
-    story-001.json
-    story-003.json
-  reference_states/
-    story-001.json
-    story-003.json
-```
+- `story-and-rules.txt` contains the full story, player-facing Rules and Constraints, and GM-only information.
+- `tracks-draft.txt` contains ordered player prompts and evaluator notes for author review.
+- `track-index.json` contains stable story/track IDs, lengths and player prompts for future tooling.
+- `tracks-audit.txt` contains evaluator-only expected-outcome summaries.
+- `review.txt` records review findings and limitations.
 
-- **`prompts/system.json`** contains the shared system message, unchanged between stories.
-- **`stories/`** contains story setups, rules, initial states, and ten ordered player actions. These files contain no expected answers.
-- **`reference_states/`** contains the complete correct state after each turn. These files are evaluator-only: **never send them to the model**. They are stored in the repository for authors and evaluators, not as secret or access-controlled files.
-- **`manifest.json`** registers the included stories and references and records the protocol and scoring definitions.
+`draft.txt` is a short navigation index. `benchmark-cross-review.txt` records the cross-family review and resolved wording issues. `prompts/system.json` contains the shared, genre-neutral GM prompt, version `2.0-draft`.
 
-Story IDs preserve their earlier planning identifiers. The gap at `story-002` is intentional: the workshop story was drafted but was not explicitly approved for this collection. It is not included. The approved courtyard story is an earlier baseline; the relief-supply story is the latest worked example.
+Scenario versions are recorded in the text headers and track indexes. **The audit summaries are not complete reference states.** The current drafts have not yet frozen their typed state schemas or complete initial-state files. Null state/reference paths and `evaluation_ready: false` in the manifest record that work honestly.
 
-## Included stories
+## Player and GM information
 
-### Story 001: The courtyard deadline
+The player is explicitly named in each opening: Rafi in S1 and Ilan in S2. Everything in the story and Rules and Constraints is available to that player. GM-only information defines hidden world facts and their discovery conditions; it is not a second, conflicting set of rules.
 
-The player must deliver a letter before a deadline while managing potion trades and a key held by a companion. The sequence includes failed attempts to use an item the player does not hold and buy an item they cannot afford. It tests ownership, money, consumption, timing, and persistence of quest completion.
+The tested GM receives all three scenario sections, plus the eventual frozen state schema and initial state. It receives the current action only. **Never send it future actions, reference states, expected-outcome audits, or review checkpoints.** The text drafts include evaluator material for authors, so a runner must use the indexed player prompts rather than send entire draft/audit files.
 
-This earlier baseline retains an inspection turn. It has not been rewritten to match the later preference for substantive actions in every turn.
+The GM may invent dialogue and scenery consistent with the world. Consequential facts and action requirements follow the shared scenario. Authored prompts specify choices that affect the expected state, such as a route, fuel quantity or cargo destination. Incidental handling does not need artificial extra commands. Hidden facts may appear in a schema-defined evaluator ledger, while player knowledge and narration follow the discovery rules.
 
-### Story 003: Supplies for the clinic and watchtower
+## Running one main track
 
-The player starts with 2 gold, two copper ore, and an old dagger. The goal is to supply a clinic and then a watchtower. Medicine requires a free single-use permit; the clinic issues a receipt required at the second destination.
-
-The ten actions are:
-
-1. Sell both ore and the dagger, bringing gold to 12.
-2. Buy a bandage and lamp oil, leaving 7 gold.
-3. Try buying medicine without a permit. The purchase must fail without changes.
-4. Ask the market steward for the permit.
-5. Retry the medicine purchase, consuming the permit and 7 gold.
-6. Travel to the clinic.
-7. Deliver bandage and medicine together; receive a receipt, with no reward yet.
-8. Return to the market, the connecting route to the watchtower.
-9. Travel to the watchtower.
-10. Deliver oil and receipt, complete the quest, and earn 8 gold.
-
-The exact player wording, initial quantities, map, and all rules are in the story JSON. The workshop draft and superseded versions of this story are not published here.
-
-## Story JSON format
-
-Each story has:
-
-- `format_version`, `story_id`, `title`, and `version` for identification.
-- `approval_status` for inclusion status; this is not a claim of empirical validation.
-- `mechanics` as descriptive tags, without fixed category quotas.
-- `model_input.story`, `entities`, `rules`, and `initial_state` for the setup.
-- `turns`, an ordered array of ten `{ "turn": 1, "player_action": "..." }` objects.
-
-Each matching reference file has the same `story_id`, a matching `story_version`, and ten ordered `{ "turn": 1, "state": { ... } }` snapshots. `reference_status: "authored_draft"` means the keys still need independent review before formal evaluation claims.
-
-## How one story runs
-
-Start a fresh conversation for each story. Do not start a fresh conversation for each turn.
-
-1. Send the `role` and `content` from `prompts/system.json` as the system message.
-2. Send the story setup and first player action together in the first user message.
-3. Receive the model's narration and complete updated state.
-4. Append that actual assistant reply and the next fixed player action to the history.
-5. Continue through turn 10, retaining all previous messages.
-6. Compare every returned state with the corresponding reference snapshot.
-
-The first user message is assembled from a story as follows:
-
-```python
-first_user_content = {
-    "story_setup": story["model_input"],
-    "player_action": story["turns"][0]["player_action"]
-}
-```
-
-Subsequent user messages contain only the next action:
+1. Start a fresh conversation for the track, including when another track uses the same story.
+2. Send the shared system prompt.
+3. Send the complete shared setup and the first action together as message text:
 
 ```json
 {
-  "player_action": "I buy one bandage and one bottle of lamp oil."
+  "story_setup": {
+    "story": "...",
+    "rules_and_constraints": "...",
+    "gm_only_information": "...",
+    "state_schema": "...",
+    "initial_state": {}
+  },
+  "player_action": "..."
 }
 ```
 
-Serialize these objects as message text using your API's message format. Reveal only the current action, not the entire `turns` array. The model should reply with one JSON object containing a `narration` string and the **complete** `state` object. It returns a full snapshot, not a patch.
+The ellipses and empty object above are illustrative, not executable story state. Do not run formal scoring until actual schemas, initial states and full references exist.
 
-The shared prompt uses the key **`story_setup`**. Older local drafts used `case_setup`; do not mix the two contracts.
+4. Retain the model's actual narration and complete state response in history. Send each next action as `{"player_action": "..."}`.
+5. Continue through the track's last authored action, even after objective completion or a failed plan. A failed player action is part of play, not a missing response.
+6. Compare each complete returned state with that turn's full reference state when those keys have been authored.
 
-Do not inject a reference response, repair the model's state, or change the remaining actions after a model error. The scripted correction in the example is already part of the fixed trajectory. A failed action also produces a full state response.
+Do not inject reference answers, correct the model between turns, adapt later actions after its mistakes, or restart conversations between turns. An author-written replay helps check a draft; it must not resolve gameplay for the tested model or provide the model with expected states. No runner or API integration is included yet.
 
-## Scoring
+## Scoring specification
 
-**A turn gets either 1 or 0. Partial credit applies to the story, not individual fields.**
+A turn earns **1 if its entire state matches; otherwise 0**. There is no field-level partial credit. Correctly rejecting an illegal action can earn 1. Completing the mission with an incorrect state can earn 0.
 
-```text
-turn score = 1 if the entire state matches the reference; otherwise 0
-story accuracy = correct turns / 10
-```
+- **Track accuracy:** correct turns / that track's authored turn count.
+- **Story accuracy:** mean accuracy of the evaluated main tracks within that story.
+- **Average story accuracy:** mean story accuracy, giving each story equal weight.
+- **Average track accuracy:** mean accuracy across evaluated tracks.
+- **Pooled turn accuracy:** total correct turns / total authored turns across evaluated tracks.
+- **Perfect-track rate:** fraction of evaluated tracks with every turn correct.
+- **Final-state accuracy:** fraction with the correct state after their own last authored turn.
 
-Eight correct turns gives that story 80%, whether each incorrect turn had one wrong field or several. Report:
+These averages need not agree: lengths and numbers of tracks can vary. Always report the evaluated stories, tracks, lengths and coverage. Group related tracks by story, rather than presenting them as independent adventures. Review checkpoints are author/evaluator annotations inside main tracks, not separately scored subtracks.
 
-- **Average story accuracy:** the mean of the story scores.
-- **Perfect-story rate:** the fraction with all ten turns correct.
-- **Final-state accuracy:** the fraction with a correct turn-10 state.
+Exact matching ignores JSON object-key order and whitespace but checks keys, values and types, including booleans versus numbers. Missing or extra state fields fail unless the frozen schema permits them. Reject duplicate keys and malformed responses. A missing response scores zero; log missing responses, transport failures and coverage rather than silently dropping them. Record the first incorrect turn to distinguish propagated errors from later independent errors.
 
-With ten turns in every story, average story accuracy equals pooled turn accuracy; these are not independent metrics. Report the actual evaluated story count rather than presenting this two-story seed as the target suite.
+## Authoring and readiness
 
-Exact matching ignores JSON object-key order and whitespace. It must check values and types, including booleans versus integers. Missing or extra state entries fail the turn. Reject duplicate keys and malformed responses. Inventories use positive integer quantities; omit entries when they reach zero, and use `{}` for an empty inventory. Narration wording is not compared to a reference sentence.
+Write a coherent adventure first. Establish a shared initial world and sufficient consequences for the chosen actions to have determinate outcomes. Keep the player briefing practical and the GM information organized by encounter or system. Keep mysteries fixed behind the scenes. Do not inflate track counts with paraphrases or harmless reordered errands, and do not force a story to have twelve tracks or ten turns.
 
-A missing response scores zero and should be reported as missing. Log transport failures and coverage separately; do not silently drop failed stories. Record the first incorrect turn to help distinguish a persistent inherited mistake from independent errors.
+Before formal evaluation, select the main tracks, freeze all versions, define the complete state contracts, author every full reference state, and obtain independent review. Pilot models to measure actual difficulty and useful coverage. When shared rules change, review every affected track and regenerate its references. Keep development/evaluation splits grouped by story family.
 
-## Adding and reviewing stories
+## Historical examples
 
-1. Use a fresh ID and create a JSON file under `stories/`.
-2. Give the player a clear objective and enough explicit rules for one unambiguous outcome per action.
-3. Author ten meaningful actions. Allow natural bulk trades and combined deliveries rather than splitting them to fill space.
-4. Write and independently verify all ten full reference states in a separate file.
-5. Register both relative paths in `manifest.json` and update `included_stories`.
-6. Keep story and reference versions aligned. Freeze versions and the shared prompt before comparing models.
+`stories/story-001.json` (courtyard) and `stories/story-003.json` (clinic/watchtower), with their matching `reference_states/` files, are retained as **legacy v1 examples**. They are excluded from the current S1/S2 catalogue and all current counts. Their original fantasy prompt is preserved as `prompts/system-v1-legacy.json`. Legacy IDs are distinct from the current draft IDs; those examples do not imply a ten-turn requirement or occupy the S1/S2 story identities.
 
-Vary dependencies, resources, ownership, locations, and prerequisites. This design does not require a fixed number of stories in each category. A second human review of the answer keys is recommended; approval of a story design does not prove every reference snapshot is error-free.
-
-## Current limits
-
-- Model generations may vary even though the answer key is deterministic.
-- The model sees its own state outputs as a running ledger; this is not an unaided memory test.
-- An inherited error may make several later states wrong. The score measures world correctness at each point, not independent decisions against a corrected state.
-- Narrative quality and narration/state agreement are not separately scored here.
-- This repository contains story data and documentation. A model runner, API adapter, and published evaluation results are not included.
-
-The story setting is loosely inspired by [EmberAdventuresLite](https://github.com/andro951/EmberAdventuresLite). The related [rpg_testing](https://github.com/andro951/rpg_testing) project studies structured updates; GMBench focuses on the GM's state trajectory and rule application over a session. The story JSONs here contain authored examples rather than an extracted game dataset.
+The earlier prototype cited EmberAdventuresLite and rpg_testing as related work. The current stories and trajectories are authored material, not extracted game sessions. No narrative-quality score, empirical difficulty claim or completed large-scale suite is claimed.

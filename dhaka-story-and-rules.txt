@@ -1,10 +1,13 @@
 DHAKA: THE MIRPUR CARTRIDGE
 Story ID: S1
+Scenario version: 0.2-draft
 Track IDs: S1T1 through S1T12
 Shared scenario for all twelve candidate trajectories
 Status: reviewed design draft, not published benchmark results.
 
 STORY
+
+You play as Rafi, a scavenger and electronics repairer living in Elephant Road.
 
 Seventeen years after the outbreak, most of Dhaka's infected have died. The
 city has settled into islands of habitation: guarded apartment blocks, rooftop
@@ -131,12 +134,17 @@ petrol in the generator, or a suitable gas supply after conversion. Rafi
 must collect the prepared compound in its sealed transport box and deliver
 it to Uttara. The box can be carried securely on the motorcycle.
 
+Processing draws only on energy already supplied to the generator. Filling
+it or changing its operating mode is a separate task unless Rafi includes
+that task in his request.
+
 The shorter route requires opening the vehicle barrier. Northbound passage
 through the checkpoint requires a hospital clearance letter, available
 from Nila.
 
 Delivery completes the mission. Testing the compound and returning home
-are separate from that objective.
+are separate from that objective. Continue resolving the scheduled player
+actions after delivery; completion alone does not end the benchmark run.
 
 Resolving actions
 
