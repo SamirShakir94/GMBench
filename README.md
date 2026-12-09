@@ -88,6 +88,6 @@ Before formal evaluation, select the main tracks, freeze all versions, define th
 
 ## Historical examples
 
-`stories/story-001.json` (courtyard) and `stories/story-003.json` (clinic/watchtower), with their matching `reference_states/` files, are retained as **legacy v1 examples**. They are excluded from the current S1/S2 catalogue and all current counts. Their original fantasy prompt is preserved as `prompts/system-v1-legacy.json`. Legacy IDs are distinct from the current draft IDs; those examples do not imply a ten-turn requirement or occupy the S1/S2 story identities.
+`Legacy/stories/story-001.json` (courtyard) and `Legacy/stories/story-003.json` (clinic/watchtower), with their matching `Legacy/reference_states/` files, are retained as **legacy v1 examples**. They are excluded from the current S1/S2 catalogue and all current counts. Their original fantasy prompt is preserved as `Legacy/prompts/system-v1-legacy.json`. Legacy IDs are distinct from the current draft IDs; those examples do not imply a ten-turn requirement or occupy the S1/S2 story identities.
 
 The earlier prototype cited EmberAdventuresLite and rpg_testing as related work. The current stories and trajectories are authored material, not extracted game sessions. No narrative-quality score, empirical difficulty claim or completed large-scale suite is claimed.

@@ -102,17 +102,17 @@
   ],
   "legacy_examples": {
     "status": "historical v1 examples; excluded from current S1/S2 collection and counts",
-    "system_prompt_file": "prompts/system-v1-legacy.json",
+    "system_prompt_file": "Legacy/prompts/system-v1-legacy.json",
     "stories": [
       {
         "story_id": "story-001",
-        "story_file": "stories/story-001.json",
-        "reference_file": "reference_states/story-001.json"
+        "story_file": "Legacy/stories/story-001.json",
+        "reference_file": "Legacy/reference_states/story-001.json"
       },
       {
         "story_id": "story-003",
-        "story_file": "stories/story-003.json",
-        "reference_file": "reference_states/story-003.json"
+        "story_file": "Legacy/stories/story-003.json",
+        "reference_file": "Legacy/reference_states/story-003.json"
       }
     ]
   }
