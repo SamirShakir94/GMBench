@@ -1,0 +1,21 @@
+# Keep current benchmark data byte-stable across Windows and Linux checkouts.
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/README.md text eol=lf
+/FORMAT.md text eol=lf
+/RESEARCH_PLAN.md text eol=lf
+/manifest.json text eol=lf
+/prompts/system.json text eol=lf
+/stories/*.json text eol=lf
+/initial_states/*.json text eol=lf
+/state_schemas/*.json text eol=lf
+/tracks/**/*.json text eol=lf
+/reference_states/**/*.json text eol=lf
+/validation/*.json text eol=lf
+/validation/*.py text eol=lf
+/gmbench/*.py text eol=lf
+/tests/*.py text eol=lf
+/pyproject.toml text eol=lf
+
+# Raw run records and their frozen source snapshots must retain exact bytes.
+/runs/** -text

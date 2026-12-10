@@ -1,0 +1,52 @@
+{
+  "dataset_version": "1.3.0",
+  "previous_dataset_version": "1.2.0",
+  "scenario_version": "1.2.0",
+  "status": "passed_local_editorial_and_structural_review",
+  "independent_review_complete": false,
+  "new_model_runs_performed": false,
+  "location_mapping": {
+    "main": "main_compound",
+    "landing": "landing_field",
+    "habitat": "habitat_two",
+    "camp": "survey_camp",
+    "main_indoor": "main_compound_indoor",
+    "main_outdoor": "main_compound_outdoor",
+    "stacked_landing": "stacked_landing_field",
+    "boxed_landing": "boxed_landing_field",
+    "installed_camp": "installed_survey_camp",
+    "installed_habitat": "installed_habitat_two"
+  },
+  "removed_state_field": "items.work_order",
+  "changes": [
+    "Narrative names one pipe crate with both sections and one greenhouse crate above it.",
+    "Workshop converter explicitly powers the bench; indoor delivery is part of Sera's assignment.",
+    "Driving requires Ilan at the rover with its keys; inspections, handling and work require his presence.",
+    "Sera, Tomas and Nadi remain at their specified sites; Leena travels for inspection.",
+    "Work-order document remains narrative context but is no longer an inert scored item.",
+    "All quantities, engineering dependencies, cargo capacities, knowledge rules and inspection/reporting outcomes retained."
+  ],
+  "serialized_model_input_characters_before": {
+    "story": 4220,
+    "rules_and_constraints": 2866,
+    "gm_only_information": 4196,
+    "state_contract": 1532
+  },
+  "serialized_model_input_characters_after": {
+    "story": 4198,
+    "rules_and_constraints": 2899,
+    "gm_only_information": 3921,
+    "state_contract": 1395
+  },
+  "checks": {
+    "all_334_expected_states_equal_under_documented_projection": true,
+    "initial_state_equal_under_documented_projection": true,
+    "all_334_player_actions_and_hashes_unchanged": true,
+    "all_dataset_schemas_versions_hashes_and_state_values_valid": true,
+    "dhaka_shared_system_prompt_runner_and_tests_byte_unchanged": true,
+    "offline_runner_tests_passed": 12,
+    "skadi_capacity_power_sled_and_completion_invariants_checked": 334,
+    "all_five_historical_dataset_snapshots_still_valid": true
+  },
+  "limitation": "Local editorial and structural checks are not independent peer review or a new model evaluation. Prior model results apply to their frozen inputs."
+}

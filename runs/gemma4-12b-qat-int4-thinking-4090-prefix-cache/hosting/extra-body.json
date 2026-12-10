@@ -1,0 +1,14 @@
+{
+  "seed": 123,
+  "top_p": 0.95,
+  "top_k": 64,
+  "presence_penalty": 0.0,
+  "chat_template_kwargs": {
+    "enable_thinking": true
+  },
+  "min_p": 0.0,
+  "repetition_penalty": 1.0,
+  "cache_salt": "gmbench-gemma12-4090-formal-v1",
+  "return_token_ids": true,
+  "return_prompt_text": true
+}

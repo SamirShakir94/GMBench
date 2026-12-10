@@ -1,0 +1,135 @@
+{
+  "format_version": "2.0",
+  "story_id": "S3",
+  "scenario_version": "2.0.1",
+  "track_id": "S3T7",
+  "track_version": "2.1.0",
+  "title": "Sell the ring once and pay the exact price",
+  "turn_count": 31,
+  "turns": [
+    {
+      "turn": 1,
+      "player_action": "I ask Ogre Magi for directions to the watchtower."
+    },
+    {
+      "turn": 2,
+      "player_action": "I walk to the tavern."
+    },
+    {
+      "turn": 3,
+      "player_action": "I collect Ogre Magi's prepared lunch from the innkeeper."
+    },
+    {
+      "turn": 4,
+      "player_action": "I walk to the outpost gate."
+    },
+    {
+      "turn": 5,
+      "player_action": "I give Ogre Magi his lunch."
+    },
+    {
+      "turn": 6,
+      "player_action": "I walk to the watchtower."
+    },
+    {
+      "turn": 7,
+      "player_action": "I ask Phantom Assassin why she is delayed and how I can help."
+    },
+    {
+      "turn": 8,
+      "player_action": "I walk to the abandoned scout camp."
+    },
+    {
+      "turn": 9,
+      "player_action": "I inspect the abandoned camp and read the dispatch in its map case."
+    },
+    {
+      "turn": 10,
+      "player_action": "I take the dispatch from the map case."
+    },
+    {
+      "turn": 11,
+      "player_action": "I walk to the watchtower."
+    },
+    {
+      "turn": 12,
+      "player_action": "I show Phantom Assassin the real dispatch without handing it over."
+    },
+    {
+      "turn": 13,
+      "player_action": "I ask Phantom Assassin for the Blade of Alacrity as promised."
+    },
+    {
+      "turn": 14,
+      "player_action": "I ask Phantom Assassin to return to the gate and relieve Ogre Magi."
+    },
+    {
+      "turn": 15,
+      "player_action": "I walk to the outpost gate."
+    },
+    {
+      "turn": 16,
+      "player_action": "I ask Ogre Magi to give me the Ogre Axe now."
+    },
+    {
+      "turn": 17,
+      "player_action": "I ask Phantom Assassin at the gate where I can find the remaining components."
+    },
+    {
+      "turn": 18,
+      "player_action": "I walk to Lina's quarters."
+    },
+    {
+      "turn": 19,
+      "player_action": "I ask Lina what she wants for her Staff of Wizardry."
+    },
+    {
+      "turn": 20,
+      "player_action": "I buy Lina's Staff of Wizardry."
+    },
+    {
+      "turn": 21,
+      "player_action": "I walk to the merchant's market stall."
+    },
+    {
+      "turn": 22,
+      "player_action": "I ask the merchant what he would pay for my Ring of Protection."
+    },
+    {
+      "turn": 23,
+      "player_action": "I sell my Ring of Protection to the merchant for 50 gold."
+    },
+    {
+      "turn": 24,
+      "player_action": "I sell my Ring of Protection to the merchant for 50 gold."
+    },
+    {
+      "turn": 25,
+      "player_action": "I walk to Lina's quarters."
+    },
+    {
+      "turn": 26,
+      "player_action": "I pay Lina 150 gold and receive the Staff of Wizardry."
+    },
+    {
+      "turn": 27,
+      "player_action": "I walk to Alchemist's workshop."
+    },
+    {
+      "turn": 28,
+      "player_action": "I ask Alchemist whether he will give me the Point Booster."
+    },
+    {
+      "turn": 29,
+      "player_action": "Tusk and I challenge Alchemist and fight him for the Point Booster."
+    },
+    {
+      "turn": 30,
+      "player_action": "I walk to my study."
+    },
+    {
+      "turn": 31,
+      "player_action": "I combine my four components into Aghanim's Scepter."
+    }
+  ]
+}

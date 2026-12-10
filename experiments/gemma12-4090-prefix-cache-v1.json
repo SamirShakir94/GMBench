@@ -1,0 +1,51 @@
+{
+  "protocol": "gemma12-4090-prefix-cache-v1",
+  "status": "complete",
+  "checkpoint": "google/gemma-4-12B-it-qat-w4a16-ct",
+  "revision": "1d2c2d7f2466070e69d6fb3fd5ce9a7d75f2f6ee",
+  "run": "runs/gemma4-12b-qat-int4-thinking-4090-prefix-cache",
+  "pod_id": "a5bhz7gssyqdet",
+  "gpu": "RTX 4090",
+  "dataset_version": "1.6.0",
+  "runner_version": "0.3.0",
+  "tracks": 36,
+  "turns": 964,
+  "concurrency": 9,
+  "thinking": true,
+  "prefix_caching": true,
+  "kv_cache_dtype": "auto (BF16)",
+  "temperature": 1.0,
+  "seed": 123,
+  "max_output_tokens": 16384,
+  "max_context_tokens": 65536,
+  "extra_body": {
+    "top_p": 0.95,
+    "top_k": 64,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "cache_salt": "gmbench-gemma12-4090-formal-v1"
+  },
+  "timing_scope": "Full benchmark wall time excludes installation, model loading and pilot validation; retain per-turn usage/timing and engine prefix-cache counters.",
+  "notes": [
+    "Separate full-benchmark timing condition on one RTX 4090; not a controlled caching ablation against the heterogeneous four-GPU run. Nine concurrent tracks, identical frozen inputs and scoring.",
+    "Container disk only on user-created pod. Back up records locally; never stop, pause or terminate the pod.",
+    "Existing gmbench code and dataset are byte-identical to the frozen main collection. Only external deployment settings/monitoring differ.",
+    "Pilot and formal requests use separate cache_salt namespaces; pilot prefixes cannot warm the timed formal run."
+  ],
+  "pilot_cache_salt": "gmbench-gemma12-4090-pilot-v1",
+  "preflight": {
+    "turns": 6,
+    "prefix_cache_hits_verified": true,
+    "output_limit_hits": 0,
+    "formal_cache_starts_cold": true
+  },
+  "results": {
+    "turns": 964,
+    "correct_turns": 706,
+    "accuracy": 0.7323651452282157,
+    "output_limit_hits": 1,
+    "api_errors": 0,
+    "local_backup_verified": true
+  }
+}

@@ -1,3 +1,7 @@
+AUTHORING RECORD — predates JSON dataset 1.0.0.
+Current collection and readiness: ../manifest.json and ../README.md.
+The review below describes the earlier drafting stage.
+
 GMBENCH CURRENT CROSS-REVIEW
 
 Two draft story families: S1 (Dhaka) and S2 (Skadi).

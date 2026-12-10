@@ -1,3 +1,7 @@
+AUTHORING RECORD — predates JSON dataset 1.0.0.
+Current scenario: ../stories/S2.json; full expected states: ../reference_states/S2/.
+The audit/review below is retained for provenance; draft-era readiness statements are historical.
+
 SKADI STORY AND TRACK REVIEW
 Story S2. Twelve trajectories. No model results.
 

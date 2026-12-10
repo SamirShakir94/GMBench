@@ -1,0 +1,112 @@
+{
+  "study": "GMBench five-model thinking/4-bit comparison",
+  "protocol": "recommended-thinking-int4-v2",
+  "status": "collecting",
+  "dataset_version": "1.6.0",
+  "runner_version": "0.3.0",
+  "tracks_per_model": 36,
+  "turns_per_model": 964,
+  "planned_turn_count": 4820,
+  "max_output_tokens": 16384,
+  "max_context_tokens": 65536,
+  "seed": 123,
+  "prefix_caching": false,
+  "structured_output": false,
+  "models": [
+    {
+      "label": "qwen35-2b-int4-thinking-recommended",
+      "checkpoint": "axteam/Qwen3.5-2B-AWQ-4bit",
+      "revision": "23ee5ebd7bbca7e7f32bf7332ea70ad4255e954c",
+      "run": "runs/qwen35-2b-int4-thinking-recommended",
+      "pod_id": "xgbp3e2om4ng1u",
+      "temperature": 1.0,
+      "extra_body": {
+        "top_p": 0.95,
+        "top_k": 20,
+        "presence_penalty": 1.5,
+        "min_p": 0.0,
+        "repetition_penalty": 1.0
+      },
+      "thinking": true,
+      "weight_bits": 4,
+      "sampling_source": "https://huggingface.co/Qwen/Qwen3.5-2B"
+    },
+    {
+      "label": "qwen35-4b-int4-thinking-recommended",
+      "checkpoint": "axteam/Qwen3.5-4B-AWQ-4bit",
+      "revision": "ba968c07f40fa0bce733c2264d860d2fa671cfcf",
+      "run": "runs/qwen35-4b-int4-thinking-recommended",
+      "pod_id": "wxxda1a69y47vr",
+      "temperature": 1.0,
+      "extra_body": {
+        "top_p": 0.95,
+        "top_k": 20,
+        "presence_penalty": 1.5,
+        "min_p": 0.0,
+        "repetition_penalty": 1.0
+      },
+      "thinking": true,
+      "weight_bits": 4,
+      "sampling_source": "https://huggingface.co/Qwen/Qwen3.5-4B"
+    },
+    {
+      "label": "qwen35-9b-int4-thinking-recommended",
+      "checkpoint": "axteam/Qwen3.5-9B-AWQ-4bit",
+      "revision": "5577b5b71e6f06b9f6a1f3743ef6ba6dc4ecd2df",
+      "run": "runs/qwen35-9b-int4-thinking-recommended",
+      "pod_id": "3pco35fvdgbqai",
+      "temperature": 1.0,
+      "extra_body": {
+        "top_p": 0.95,
+        "top_k": 20,
+        "presence_penalty": 1.5,
+        "min_p": 0.0,
+        "repetition_penalty": 1.0
+      },
+      "thinking": true,
+      "weight_bits": 4,
+      "sampling_source": "https://huggingface.co/Qwen/Qwen3.5-9B"
+    },
+    {
+      "label": "gemma4-e4b-int4-thinking-recommended",
+      "checkpoint": "axteam/gemma-4-E4B-it-AWQ-4bit",
+      "revision": "5eb627272ef8a9b5711ac977f59fda98ca5f6693",
+      "run": "runs/gemma4-e4b-int4-thinking-recommended",
+      "pod_id": "72hc4sfoksel6j",
+      "temperature": 1.0,
+      "extra_body": {
+        "top_p": 0.95,
+        "top_k": 64,
+        "presence_penalty": 0.0,
+        "min_p": 0.0,
+        "repetition_penalty": 1.0
+      },
+      "thinking": true,
+      "weight_bits": 4,
+      "sampling_source": "https://huggingface.co/google/gemma-4-E4B-it",
+      "hardware_note": "Moved from the shared GPU queue to a dedicated RTX PRO 4000 Blackwell 24 GB pod; generation settings unchanged."
+    },
+    {
+      "label": "deepseek-r1-llama8b-int4",
+      "checkpoint": "casperhansen/deepseek-r1-distill-llama-8b-awq",
+      "revision": "ce3b74e3161c5914c86d15418a90250207f95d6e",
+      "run": "runs/deepseek-r1-llama8b-int4",
+      "pod_id": "3pco35fvdgbqai",
+      "temperature": 0.6,
+      "extra_body": {
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": -1,
+        "presence_penalty": 0,
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        }
+      },
+      "thinking": true,
+      "weight_bits": 4,
+      "reused_run_reason": "The existing condition already uses the selected DeepSeek sampling preset; no duplicate inference."
+    }
+  ],
+  "amendment_reason": "The generic preset exhausted the output budget on all 36 first turns of 2B. Three matched published-preset checks terminated after 4369, 7085 and 8160 tokens. Select published text-thinking sampling presets before the corrected full comparison; retain generic-preset data separately. No changes to benchmark inputs or scoring.",
+  "performance_note": "Decode CUDA graphs are attempted with an automatic eager fallback. Exact per-session launch settings are retained. Hardware and concurrency vary; this is not an architecture-only causal experiment."
+}

@@ -1,0 +1,9 @@
+{
+  "validated_at": 1796885837.2735834,
+  "pilot_turns": 6,
+  "cached_prompt_tokens_in_pilot": 11968,
+  "output_limit_hits": 0,
+  "formal_cache_starts_cold": true,
+  "pilot_cache_isolation": "Distinct cache_salt",
+  "criteria": "Infrastructure and demonstrated cache hits; model correctness failures retained unchanged."
+}

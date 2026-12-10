@@ -1,0 +1,105 @@
+{
+  "study": "Five completed model conditions with thinking enabled and 4-bit weights",
+  "status": "complete",
+  "dataset_version": "1.6.0",
+  "runner_version": "0.3.0",
+  "response_parser": "json-extract-v1",
+  "tracks_per_model": 36,
+  "turns_per_model": 964,
+  "total_primary_turns": 4820,
+  "thinking": true,
+  "prefix_caching": false,
+  "max_output_tokens": 16384,
+  "context_limit": 65536,
+  "seed": 123,
+  "models": [
+    {
+      "name": "Qwen3.5 2B",
+      "label": "qwen35-2b-int4-thinking-recommended",
+      "checkpoint": "axteam/Qwen3.5-2B-AWQ-4bit",
+      "revision": "23ee5ebd7bbca7e7f32bf7332ea70ad4255e954c",
+      "quantization": "AWQ W4A16",
+      "runs": [
+        "runs/qwen35-2b-int4-thinking-recommended"
+      ],
+      "turns": 964,
+      "correct_turns": 32,
+      "pooled_turn_accuracy": 0.03319502074688797,
+      "output_limit_hits": 73
+    },
+    {
+      "name": "Qwen3.5 4B",
+      "label": "qwen35-4b-int4-thinking-recommended",
+      "checkpoint": "axteam/Qwen3.5-4B-AWQ-4bit",
+      "revision": "ba968c07f40fa0bce733c2264d860d2fa671cfcf",
+      "quantization": "AWQ W4A16",
+      "runs": [
+        "runs/qwen35-4b-int4-thinking-recommended"
+      ],
+      "turns": 964,
+      "correct_turns": 279,
+      "pooled_turn_accuracy": 0.2894190871369295,
+      "output_limit_hits": 0
+    },
+    {
+      "name": "Qwen3.5 9B",
+      "label": "qwen35-9b-int4-thinking-recommended",
+      "checkpoint": "axteam/Qwen3.5-9B-AWQ-4bit",
+      "revision": "5577b5b71e6f06b9f6a1f3743ef6ba6dc4ecd2df",
+      "quantization": "AWQ W4A16",
+      "runs": [
+        "runs/qwen35-9b-int4-thinking-recommended"
+      ],
+      "turns": 964,
+      "correct_turns": 533,
+      "pooled_turn_accuracy": 0.5529045643153527,
+      "output_limit_hits": 0
+    },
+    {
+      "name": "Gemma 4 E4B",
+      "label": "gemma4-e4b-int4-thinking-recommended",
+      "checkpoint": "axteam/gemma-4-E4B-it-AWQ-4bit",
+      "revision": "5eb627272ef8a9b5711ac977f59fda98ca5f6693",
+      "quantization": "AWQ W4A16",
+      "runs": [
+        "runs/gemma4-e4b-int4-thinking-recommended"
+      ],
+      "turns": 964,
+      "correct_turns": 526,
+      "pooled_turn_accuracy": 0.5456431535269709,
+      "output_limit_hits": 0
+    },
+    {
+      "name": "Gemma 4 12B",
+      "label": "gemma4-12b-qat-int4-thinking",
+      "checkpoint": "google/gemma-4-12B-it-qat-w4a16-ct",
+      "revision": "1d2c2d7f2466070e69d6fb3fd5ce9a7d75f2f6ee",
+      "quantization": "QAT W4A16",
+      "runs": [
+        "runs/gemma4-12b-qat-int4-thinking-shard1",
+        "runs/gemma4-12b-qat-int4-thinking-shard2",
+        "runs/gemma4-12b-qat-int4-thinking-shard3",
+        "runs/gemma4-12b-qat-int4-thinking-shard4"
+      ],
+      "turns": 964,
+      "correct_turns": 720,
+      "pooled_turn_accuracy": 0.7468879668049793,
+      "output_limit_hits": 1
+    }
+  ],
+  "separate_experiments": [
+    {
+      "name": "Gemma 4 12B on one RTX 4090 with prefix caching",
+      "manifest": "experiments/gemma12-4090-prefix-cache-v1.json",
+      "run": "runs/gemma4-12b-qat-int4-thinking-4090-prefix-cache"
+    }
+  ],
+  "notes": [
+    "Primary analysis selection: use these five conditions, not the historical main-thinking manifests in isolation.",
+    "Gemma 12B is one condition split into four disjoint complete-track shards. Sum correct/authored turns; do not average shard percentages.",
+    "Model-specific sampling, exact checkpoints and heterogeneous GPU/concurrency settings are frozen in each run.json and hosting/ records.",
+    "Earlier generic-preset pilots, DeepSeek compatibility-condition data and Nemotron probes remain local and are excluded from this data release.",
+    "Weights use 4-bit quantization with documented higher-precision exclusions; KV cache remains separately configured.",
+    "A zero API reasoning-token count is interpreted as zero generated reasoning tokens for these five conditions."
+  ]
+}

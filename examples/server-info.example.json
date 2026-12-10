@@ -1,0 +1,37 @@
+{
+  "experiment": {
+    "study": null,
+    "condition": null,
+    "replicate": null
+  },
+  "model": {
+    "repository": null,
+    "revision": null,
+    "tokenizer_revision": null,
+    "quantization": null,
+    "weight_dtype": null,
+    "thinking_mode": null
+  },
+  "server": {
+    "engine": null,
+    "version": null,
+    "launch_command": null,
+    "max_model_len": null,
+    "max_num_seqs": null,
+    "prefix_caching": null,
+    "chat_template_sha256": null
+  },
+  "hardware": {
+    "gpu_name": null,
+    "gpu_count": null,
+    "total_vram_mib": null,
+    "model_loaded_used_vram_mib": null,
+    "gpu_memory_utilization": null
+  },
+  "hosting": {
+    "pod_id": null,
+    "hourly_rate_usd": null,
+    "persistent_storage": null
+  },
+  "notes": null
+}

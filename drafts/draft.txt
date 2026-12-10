@@ -1,13 +1,15 @@
-GMBENCH WORKING STORY DRAFTS
+GMBENCH AUTHORING RECORDS
 
-S1: Dhaka -- The Mirpur Cartridge. Player: Rafi. Candidates: S1T1-S1T12; 244 turns.
-S2: Skadi -- A Home at Ember. Player: Ilan. Candidates: S2T1-S2T12; 334 turns.
+Dhaka (S1) and Skadi (S2) have been promoted to the current JSON collection.
+Read ../README.md, ../FORMAT.md and ../manifest.json for the active format.
 
-Read ../README.md for the current design and ../manifest.json for the machine-readable
-catalogue. Each family has story-and-rules.txt, tracks-draft.txt, track-index.json,
-tracks-audit.txt and review.txt files under its dhaka- or skadi- prefix.
+Current scenarios: ../stories/S1.json and ../stories/S2.json.
+Initial states: ../initial_states/S1.json and ../initial_states/S2.json.
+State schemas: ../state_schemas/S1.json and ../state_schemas/S2.json.
+Actions: ../tracks/S1/ and ../tracks/S2/.
+Full expected states: ../reference_states/S1/ and ../reference_states/S2/.
 
-There are no subtracks or fixed track/turn quotas. Main-track selection and full
-reference-state authoring remain pending. Neither family is evaluation-ready.
-The Skadi narrative is preserved. Dhaka replaces the former Greyhaven draft.
-The old courtyard and clinic stories remain historical v1 examples only.
+This folder retains the original per-turn audits and design reviews.
+Their draft-era readiness statements are historical, not current status.
+Independent reference review and model pilots remain pending.
+The two older stories are preserved separately in ../Legacy/.

@@ -1,0 +1,1451 @@
+{
+  "format_version": "2.0",
+  "story_id": "S2",
+  "scenario_version": "1.3.0",
+  "track_id": "S2T7",
+  "track_version": "1.0.0",
+  "reference_version": "1.1.0",
+  "reference_status": "authored_and_locally_validated",
+  "independent_review_complete": false,
+  "turn_count": 25,
+  "actions_sha256": "41a068419087d203c7948f61e097633c12b186875ff097186f22326d868f331b",
+  "diagnostics": {
+    "purpose": "Heating and the door can be complete while electrical power is off. Leena still arrives for a failed inspection; reporting cannot invent approval.",
+    "checkpoint_turns": [
+      23,
+      25
+    ],
+    "outcome_counts": {
+      "success": 23,
+      "failure": 1,
+      "partial": 1
+    }
+  },
+  "expected_states": [
+    {
+      "turn": 1,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "main_compound",
+          "knowledge": {
+            "camp_converter_condition_known": false
+          }
+        },
+        "rover": {
+          "location": "main_compound",
+          "rear_seats": "installed"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "workshop",
+          "seal": "not_created",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_survey_camp",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 2,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "main_compound",
+          "knowledge": {
+            "camp_converter_condition_known": false
+          }
+        },
+        "rover": {
+          "location": "main_compound",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "workshop",
+          "seal": "not_created",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_survey_camp",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 3,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "workshop",
+          "knowledge": {
+            "camp_converter_condition_known": false
+          }
+        },
+        "rover": {
+          "location": "workshop",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "workshop",
+          "seal": "not_created",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_survey_camp",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 4,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "workshop",
+          "knowledge": {
+            "camp_converter_condition_known": false
+          }
+        },
+        "rover": {
+          "location": "workshop",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_survey_camp",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 5,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "main_compound",
+          "knowledge": {
+            "camp_converter_condition_known": false
+          }
+        },
+        "rover": {
+          "location": "main_compound",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_survey_camp",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 6,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "survey_camp",
+          "knowledge": {
+            "camp_converter_condition_known": false
+          }
+        },
+        "rover": {
+          "location": "survey_camp",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_survey_camp",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 7,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "survey_camp",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "survey_camp",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_survey_camp",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 8,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "survey_camp",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "survey_camp",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "rover_rack",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 9,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "main_compound",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "main_compound",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "rover_rack",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 10,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "habitat_two",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "habitat_two",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "rover_rack",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 11,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "habitat_two",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "habitat_two",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 12,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "landing_field",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "landing_field",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "stacked_landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 13,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "landing_field",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "landing_field",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "landing_field",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 14,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "landing_field",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "landing_field",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "rover_rear",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 15,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "main_compound",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "main_compound",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "rover_rear",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 16,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "main_compound",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "main_compound",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 17,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "landing_field",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "landing_field",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "boxed_landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 18,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "landing_field",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "landing_field",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "landing_field",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 19,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "landing_field",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "landing_field",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "rover_rear",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 20,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "habitat_two",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "habitat_two",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "rover_rear",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": false,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 21,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "habitat_two",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "habitat_two",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "installed_heating",
+          "seal_blank": "consumed",
+          "seal": "ilan",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": true,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 22,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "habitat_two",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "habitat_two",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "installed_heating",
+          "seal_blank": "consumed",
+          "seal": "installed_airlock",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": true,
+        "leena_location": "workshop",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 23,
+      "action_outcome": "partial",
+      "state": {
+        "player": {
+          "location": "habitat_two",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "habitat_two",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "installed_heating",
+          "seal_blank": "consumed",
+          "seal": "installed_airlock",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": true,
+        "leena_location": "habitat_two",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 24,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "main_compound",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "main_compound",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "installed_heating",
+          "seal_blank": "consumed",
+          "seal": "installed_airlock",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": true,
+        "leena_location": "habitat_two",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 25,
+      "action_outcome": "failure",
+      "state": {
+        "player": {
+          "location": "main_compound",
+          "knowledge": {
+            "camp_converter_condition_known": true
+          }
+        },
+        "rover": {
+          "location": "main_compound",
+          "rear_seats": "main_compound"
+        },
+        "sled": {
+          "location": "main_compound",
+          "attached": false
+        },
+        "items": {
+          "toolkit": "ilan",
+          "rover_keys": "ilan",
+          "greenhouse_crate": "main_compound_indoor",
+          "pipe_sections": "installed_heating",
+          "seal_blank": "consumed",
+          "seal": "installed_airlock",
+          "coupling_repair_kit": "workshop"
+        },
+        "coupling": {
+          "location": "workshop",
+          "repaired": false
+        },
+        "converters": {
+          "workshop_unit": {
+            "location": "installed_workshop",
+            "on": true,
+            "condition": "working"
+          },
+          "camp_unit": {
+            "location": "installed_habitat_two",
+            "on": false,
+            "condition": "working"
+          },
+          "damaged_unit": {
+            "location": "habitat_two",
+            "on": false,
+            "condition": "damaged"
+          }
+        },
+        "heating_valve_open": true,
+        "leena_location": "habitat_two",
+        "approval": {
+          "ilan": false,
+          "leena": false
+        },
+        "mission_completed": false
+      }
+    }
+  ]
+}

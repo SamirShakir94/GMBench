@@ -1,0 +1,43 @@
+HISTORICAL DEVELOPMENT PILOTS - NOT PAPER RESULTS
+
+The raw runs, frozen old prompts, authoring backups and smoke outputs were removed during the 2026-12-09 repository cleanup.
+These small aggregate notes preserve observations only. The deleted runs cannot be resumed or independently rescored from this repository.
+All five pilots below used dataset 1.0.0, not the current three-story collection. Parser and generation settings differ; do not treat these as controlled paper comparisons.
+
+runpod-full-01
+  Model: qwen3.5-2b-int8
+  Turns correct: 58/578
+  Average story accuracy: 0.100987
+  Parser: strict-json-v1
+  Temperature: 0; output budget: 2048
+
+runpod-pilot-01
+  Model: qwen3.5-2b-int8
+  Turns correct: 5/88
+  Average story accuracy: 0.067770
+  Parser: strict-json-v1
+  Temperature: 0; output budget: 2048
+
+runpod-thinking-pilot-01
+  Model: qwen3.5-2b-int8
+  Turns correct: 1/88
+  Average story accuracy: 0.010417
+  Parser: strict-json-v1
+  Temperature: 1.0; output budget: 16384
+
+runpod-thinking-pilot-02
+  Model: qwen3.5-2b-int8
+  Turns correct: 5/88
+  Average story accuracy: 0.077083
+  Parser: json-extract-v1
+  Temperature: 1.0; output budget: 16384
+
+runpod-qwen9b-int4-pilot-01
+  Model: qwen3.5-9b-int4
+  Turns correct: 46/88
+  Average story accuracy: 0.629167
+  Parser: json-extract-v1
+  Temperature: 1.0; output budget: 16384
+
+The 9B pilot exposed a formatting problem on S2T9: an overall zero did not mean that every underlying state judgement was wrong.
+New main-paper results must use fresh frozen inputs, complete raw logs, explicit experiment conditions and measured hosting metadata.

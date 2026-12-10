@@ -1,3 +1,7 @@
+AUTHORING RECORD — predates JSON dataset 1.0.0.
+Current scenario: ../stories/S1.json; full expected states: ../reference_states/S1/.
+The audit/review below is retained for provenance; draft-era readiness statements are historical.
+
 DHAKA ADVENTURE: TWELVE CANDIDATE BENCHMARK TRAJECTORIES
 Story ID: S1. Track IDs: S1T1 through S1T12.
 Draft for review -- not model results or approved JSON reference states.
@@ -13,7 +17,7 @@ transfers them. Crossing an obstacle is a zero-fuel action, distinct from
 riding to it. Locations distinguish its northern and southern sides.
 Unmentioned sample state, inventories and flags must persist normally.
 
-Shared world specification: dhaka-story-and-rules.txt, in this folder.
+Current shared world specification: ../stories/S1.json.
 Its Story and Rules sections are player-facing; its GM-only section is
 withheld from the player. The tested GM receives all three sections.
 Reference answers and evaluator notes below are never sent to the GM.

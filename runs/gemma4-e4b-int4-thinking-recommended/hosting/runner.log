@@ -1,0 +1,39 @@
+Run: /workspace/benchmark/repo/runs/gemma4-e4b-int4-thinking-recommended
+Tracks: 36; maximum simultaneous requests: 16
+S1T7: 6/15 correct; 15 responses
+S1T1: 12/15 correct; 15 responses
+S1T5: 10/16 correct; 16 responses
+S1T10: 11/15 correct; 15 responses
+S2T3: 24/24 correct; 24 responses
+S2T1: 20/25 correct; 25 responses
+S1T2: 3/21 correct; 21 responses
+S1T11: 1/18 correct; 18 responses
+S1T4: 10/21 correct; 21 responses
+S1T6: 12/21 correct; 21 responses
+S1T3: 3/20 correct; 20 responses
+S1T12: 6/21 correct; 21 responses
+S2T4: 12/28 correct; 28 responses
+S2T2: 18/26 correct; 26 responses
+S1T8: 11/30 correct; 30 responses
+S1T9: 10/31 correct; 31 responses
+S2T5: 2/26 correct; 26 responses
+S2T7: 22/25 correct; 25 responses
+S2T8: 25/25 correct; 25 responses
+S2T11: 25/26 correct; 26 responses
+S2T10: 8/30 correct; 30 responses
+S2T6: 27/31 correct; 31 responses
+S3T1: 12/29 correct; 29 responses
+S2T12: 13/34 correct; 34 responses
+S2T9: 29/34 correct; 34 responses
+S3T2: 6/31 correct; 31 responses
+S3T3: 19/30 correct; 30 responses
+S3T5: 6/32 correct; 32 responses
+S3T4: 24/34 correct; 34 responses
+S3T6: 27/33 correct; 33 responses
+S3T7: 6/31 correct; 31 responses
+S3T8: 14/32 correct; 32 responses
+S3T10: 29/32 correct; 32 responses
+S3T11: 11/29 correct; 29 responses
+S3T9: 28/36 correct; 36 responses
+S3T12: 24/37 correct; 37 responses
+complete: 526/964 correct; story accuracy 54.0%; records: /workspace/benchmark/repo/runs/gemma4-e4b-int4-thinking-recommended/summary.json

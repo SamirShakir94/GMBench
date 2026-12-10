@@ -1,0 +1,5 @@
+{
+  "base_url": "https://YOUR-ENDPOINT/v1",
+  "model": "YOUR-MODEL",
+  "api_key": "SET_LOCALLY"
+}

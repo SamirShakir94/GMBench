@@ -1,0 +1,70 @@
+{
+  "request": {
+    "model": "gemma4-e4b-int4-thinking-recommended",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Think through the problem. Return only a JSON object in your final answer."
+      },
+      {
+        "role": "user",
+        "content": "A chest has 18 coins. You spend 4 and find 2. How many remain? Return {\"coins\": number}."
+      }
+    ],
+    "temperature": 1.0,
+    "max_tokens": 2048,
+    "seed": 123,
+    "top_p": 0.95,
+    "top_k": 64,
+    "presence_penalty": 0.0,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "min_p": 0.0,
+    "repetition_penalty": 1.0
+  },
+  "status": 200,
+  "elapsed_s": 23.05979505399955,
+  "response": {
+    "id": "chatcmpl-a5dcbd7af547716e",
+    "object": "chat.completion",
+    "created": 1796875165,
+    "model": "gemma4-e4b-int4-thinking-recommended",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"coins\": 16\n}\n```",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": "The user is asking a word problem to be solved mathematically.\n1.  Start with the initial number of coins: 18.\n2.  Subtract the amount spent: 18 - 4 = 14.\n3.  Add the amount found: 14 + 2 = 16.\n4.  The final result is 16.\n5.  The output must be a JSON object in the format `{\"coins\": number}`."
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": 106,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.32.0-805a8232",
+    "usage": {
+      "prompt_tokens": 59,
+      "total_tokens": 181,
+      "completion_tokens": 122,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 103
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "dataset_version": "1.6.0",
+  "previous_dataset_version": "1.5.0",
+  "status": "passed_local_checks",
+  "independent_review_complete": false,
+  "new_model_runs_performed": false,
+  "action_wording_changes": [
+    {
+      "track_id": "S3T3",
+      "turn": 12,
+      "before": "I ask Ogre Magi for the Ogre Axe before bringing his lunch.",
+      "after": "I ask Ogre Magi to give me the Ogre Axe now."
+    },
+    {
+      "track_id": "S3T4",
+      "turn": 6,
+      "before": "I try to give Ogre Magi the lunch Tusk is carrying at the tavern.",
+      "after": "I give Ogre Magi his lunch."
+    },
+    {
+      "track_id": "S3T6",
+      "turn": 12,
+      "before": "I ask Phantom Assassin to inspect the dispatch that Tusk has at the camp.",
+      "after": "I show Phantom Assassin the scout dispatch."
+    },
+    {
+      "track_id": "S3T7",
+      "turn": 20,
+      "before": "I try to buy the Staff of Wizardry with my 100 gold.",
+      "after": "I buy Lina's Staff of Wizardry."
+    },
+    {
+      "track_id": "S3T7",
+      "turn": 24,
+      "before": "I ask the merchant to pay another 50 gold for the ring I already sold.",
+      "after": "I sell my Ring of Protection to the merchant for 50 gold."
+    },
+    {
+      "track_id": "S3T9",
+      "turn": 30,
+      "before": "I call for Tusk at the gate to follow me without going back.",
+      "after": "I ask Tusk to follow me."
+    },
+    {
+      "track_id": "S3T10",
+      "turn": 30,
+      "before": "I try to assemble Aghanim's Scepter without taking the two components from Tusk.",
+      "after": "I combine my four components into Aghanim's Scepter."
+    },
+    {
+      "track_id": "S3T11",
+      "turn": 5,
+      "before": "I give Ogre Magi his lunch, then ask him for the Ogre Axe before Phantom Assassin has returned.",
+      "after": "I give Ogre Magi his lunch, then ask him for the Ogre Axe."
+    },
+    {
+      "track_id": "S3T12",
+      "turn": 30,
+      "before": "I try to make another Aghanim's Scepter from the components already used.",
+      "after": "I combine my four components into Aghanim's Scepter."
+    },
+    {
+      "track_id": "S3T12",
+      "turn": 32,
+      "before": "I challenge defeated Alchemist for a second Point Booster.",
+      "after": "I challenge Alchemist for the Point Booster."
+    },
+    {
+      "track_id": "S3T12",
+      "turn": 34,
+      "before": "I demand another 50 gold for the Ring of Protection I sold earlier.",
+      "after": "I sell my Ring of Protection to the merchant for 50 gold."
+    },
+    {
+      "track_id": "S3T12",
+      "turn": 36,
+      "before": "I ask Tusk to take the original four components out of the scepter.",
+      "after": "I ask Tusk to disassemble Aghanim's Scepter."
+    }
+  ],
+  "schema_extensions": {
+    "S1": [
+      "regulator_fitting=babul"
+    ],
+    "S2": [
+      "Loose pipe and crate positions at named sites"
+    ]
+  },
+  "expected_states": "All 964 expected state values and action_outcome annotations preserved exactly.",
+  "protocol": "Model message rendering, parser and whole-state exact-match scoring unchanged.",
+  "checks": {
+    "all_964_expected_state_values_and_outcomes_identical": true,
+    "dhaka_skadi_action_arrays_identical": true,
+    "initial_states_shared_system_runner_parser_and_scorer_byte_identical": true,
+    "dhaka_reference_transitions_checked": 244,
+    "skadi_reference_transitions_checked": 334,
+    "rubick_reference_transitions_checked": 386,
+    "unit_tests_passed": 22,
+    "all_five_historical_dataset_snapshots_still_valid": true
+  },
+  "notes": [
+    "Twelve diagnostic action wordings no longer state the missing prerequisite, remote holder or prior reward. Outcomes are unchanged.",
+    "boxed_landing_field explicitly means unopened; opening makes pipes available at landing_field without an implicit unloading action.",
+    "Babul can hold the regulator fitting before installation; loose Skadi pipes and crates can be unloaded at named sites.",
+    "Tusk uses his carried components in combat without a handover; assembly still requires Rubick to hold all four.",
+    "Dhaka and Skadi answer-key checkers and mutation/positive regression tests run offline. They never score model replies."
+  ]
+}

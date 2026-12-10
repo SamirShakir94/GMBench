@@ -1,0 +1,176 @@
+{
+  "purpose": "Integration pilot; excluded from formal scores",
+  "results": [
+    [
+      {
+        "track": "S1T9",
+        "turn": 1,
+        "status": "correct",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 3886,
+          "total_tokens": 5022,
+          "completion_tokens": 1136,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 577
+          }
+        },
+        "has_reasoning": true,
+        "elapsed_s": 87.48473956900125
+      }
+    ],
+    [
+      {
+        "track": "S1T11",
+        "turn": 1,
+        "status": "invalid_response",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 3886,
+          "total_tokens": 4966,
+          "completion_tokens": 1080,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 565
+          }
+        },
+        "has_reasoning": true,
+        "elapsed_s": 84.14876418100175
+      }
+    ],
+    [
+      {
+        "track": "S1T10",
+        "turn": 1,
+        "status": "correct",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 3886,
+          "total_tokens": 4819,
+          "completion_tokens": 933,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 257
+          }
+        },
+        "has_reasoning": true,
+        "elapsed_s": 74.67541478299972
+      }
+    ],
+    [
+      {
+        "track": "S2T6",
+        "turn": 1,
+        "status": "correct",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 4145,
+          "total_tokens": 4809,
+          "completion_tokens": 664,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 243
+          }
+        },
+        "has_reasoning": true,
+        "elapsed_s": 57.89542119499674
+      }
+    ],
+    [
+      {
+        "track": "S2T2",
+        "turn": 1,
+        "status": "correct",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 4145,
+          "total_tokens": 5226,
+          "completion_tokens": 1081,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 631
+          }
+        },
+        "has_reasoning": true,
+        "elapsed_s": 84.08371576899663
+      }
+    ],
+    [
+      {
+        "track": "S2T8",
+        "turn": 1,
+        "status": "correct",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 4145,
+          "total_tokens": 5215,
+          "completion_tokens": 1070,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 622
+          }
+        },
+        "has_reasoning": true,
+        "elapsed_s": 83.39399200500338
+      }
+    ],
+    [
+      {
+        "track": "S3T6",
+        "turn": 1,
+        "status": "correct",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 3814,
+          "total_tokens": 4618,
+          "completion_tokens": 804,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 398
+          }
+        },
+        "has_reasoning": true,
+        "elapsed_s": 66.82696330900217
+      }
+    ],
+    [
+      {
+        "track": "S3T10",
+        "turn": 1,
+        "status": "correct",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 3814,
+          "total_tokens": 4618,
+          "completion_tokens": 804,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 398
+          }
+        },
+        "has_reasoning": true,
+        "elapsed_s": 66.6529588379999
+      }
+    ],
+    [
+      {
+        "track": "S3T7",
+        "turn": 1,
+        "status": "correct",
+        "finish": "stop",
+        "usage": {
+          "prompt_tokens": 3814,
+          "total_tokens": 4604,
+          "completion_tokens": 790,
+          "prompt_tokens_details": null,
+          "completion_tokens_details": {
+            "reasoning_tokens": 382
+          }
+        },
+        "has_reasoning": true,
+        "elapsed_s": 65.9160844240032
+      }
+    ]
+  ]
+}

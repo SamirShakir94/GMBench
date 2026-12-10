@@ -6,10 +6,25 @@
 venv/
 __pycache__/
 *.pyc
+*.egg-info/
+.ruff_cache/
+connection*.json
 
-# Local evaluation outputs (not part of the story collection)
-runs/
+# Preserve the five completed primary 4-bit models and separate caching experiment.
+# Other pilots and historical conditions remain local.
+/runs/*
+!/runs/README.md
+!/runs/qwen35-2b-int4-thinking-recommended/
+!/runs/qwen35-4b-int4-thinking-recommended/
+!/runs/qwen35-9b-int4-thinking-recommended/
+!/runs/gemma4-e4b-int4-thinking-recommended/
+!/runs/gemma4-12b-qat-int4-thinking-shard1/
+!/runs/gemma4-12b-qat-int4-thinking-shard2/
+!/runs/gemma4-12b-qat-int4-thinking-shard3/
+!/runs/gemma4-12b-qat-int4-thinking-shard4/
+!/runs/gemma4-12b-qat-int4-thinking-4090-prefix-cache/
 results/
 *.log
+!/runs/**/*.log
 .DS_Store
 Thumbs.db

@@ -1,0 +1,8 @@
+{
+  "validated_at": 1796884291.888905,
+  "pilot_turns": 6,
+  "pilot_correct": 6,
+  "pilot_output_caps": 0,
+  "concurrency_test_turns": 9,
+  "criteria": "Working API, reasoning separation, usage and termination; model scoring errors are retained, not repaired."
+}

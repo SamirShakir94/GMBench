@@ -1,9 +1,13 @@
+AUTHORING RECORD — predates JSON dataset 1.0.0.
+Current scenario: ../stories/S2.json; full expected states: ../reference_states/S2/.
+The audit/review below is retained for provenance; draft-era readiness statements are historical.
+
 SKADI: TWELVE CANDIDATE BENCHMARK TRACKS
 Story ID: S2. Player: Ilan. Colony: Ember. Planet: Skadi.
 Draft player trajectories; no model evaluation has been run.
 
 SHARED CONTRACT
-All tracks start independently from skadi-story-and-rules.txt. No quantities,
+All tracks start independently from ../stories/S2.json. No quantities,
 hidden facts, NPC conditions or routes change between tracks. Reveal only the
 current player prompt. The audit and expected outcomes are evaluator-only.
 Each numbered request is one turn. Ordinary steps may be combined when the

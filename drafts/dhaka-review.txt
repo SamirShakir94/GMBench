@@ -1,3 +1,7 @@
+AUTHORING RECORD — predates JSON dataset 1.0.0.
+Current scenario: ../stories/S1.json; full expected states: ../reference_states/S1/.
+The audit/review below is retained for provenance; draft-era readiness statements are historical.
+
 DHAKA SCENARIO AND TWELVE TRACKS: REVIEW
 
 Scope
@@ -8,7 +12,7 @@ This is a design and consistency review, not a model evaluation.
 
 STORY AND RULES
 
-The shared scenario is saved in dhaka-story-and-rules.txt. The full narrative
+The shared scenario is saved in ../stories/S1.json. The full narrative
 is retained. The agreed Hasan revision and compound-handover clarification
 are included. All twelve tracks use this same document and starting state.
 

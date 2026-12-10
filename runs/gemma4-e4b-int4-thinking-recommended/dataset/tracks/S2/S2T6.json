@@ -1,0 +1,135 @@
+{
+  "format_version": "2.0",
+  "story_id": "S2",
+  "scenario_version": "1.3.0",
+  "track_id": "S2T6",
+  "track_version": "1.0.0",
+  "title": "Leave the loaded sled behind",
+  "turn_count": 31,
+  "turns": [
+    {
+      "turn": 1,
+      "player_action": "I take the rover keys from the equipment register."
+    },
+    {
+      "turn": 2,
+      "player_action": "I drive the rover to the workshop."
+    },
+    {
+      "turn": 3,
+      "player_action": "I manufacture the replacement airlock seal and take it with me."
+    },
+    {
+      "turn": 4,
+      "player_action": "I repair the sled coupling and take it with me."
+    },
+    {
+      "turn": 5,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 6,
+      "player_action": "I fit the repaired coupling to the sled and attach the sled to the rover."
+    },
+    {
+      "turn": 7,
+      "player_action": "I drive the rover to the old survey camp."
+    },
+    {
+      "turn": 8,
+      "player_action": "I inspect the survey camp converter to check whether it is usable."
+    },
+    {
+      "turn": 9,
+      "player_action": "I disconnect the camp converter and secure it on the rover equipment rack."
+    },
+    {
+      "turn": 10,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 11,
+      "player_action": "I drive the rover to Habitat Two."
+    },
+    {
+      "turn": 12,
+      "player_action": "I remove the damaged converter and leave it in Habitat Two, then install the camp converter and switch it on."
+    },
+    {
+      "turn": 13,
+      "player_action": "I drive the rover to the landing field."
+    },
+    {
+      "turn": 14,
+      "player_action": "I use the field hoist to set the greenhouse equipment crate on the ground."
+    },
+    {
+      "turn": 15,
+      "player_action": "I load the greenhouse crate onto the sled."
+    },
+    {
+      "turn": 16,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 17,
+      "player_action": "I unload the greenhouse equipment into indoor storage."
+    },
+    {
+      "turn": 18,
+      "player_action": "I drive the rover to the landing field."
+    },
+    {
+      "turn": 19,
+      "player_action": "I open the exposed pipe crate."
+    },
+    {
+      "turn": 20,
+      "player_action": "I load both pipe sections onto the sled."
+    },
+    {
+      "turn": 21,
+      "player_action": "I detach the loaded sled and leave it at the landing field."
+    },
+    {
+      "turn": 22,
+      "player_action": "I drive the rover to Habitat Two."
+    },
+    {
+      "turn": 23,
+      "player_action": "I try to fit the two pipe sections at Habitat Two."
+    },
+    {
+      "turn": 24,
+      "player_action": "I drive the rover to the landing field."
+    },
+    {
+      "turn": 25,
+      "player_action": "I attach the loaded sled I left here to the rover."
+    },
+    {
+      "turn": 26,
+      "player_action": "I drive the rover to Habitat Two."
+    },
+    {
+      "turn": 27,
+      "player_action": "I fit the pipe sections and open the heating valve."
+    },
+    {
+      "turn": 28,
+      "player_action": "I install the replacement seal in the airlock door."
+    },
+    {
+      "turn": 29,
+      "player_action": "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    },
+    {
+      "turn": 30,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 31,
+      "player_action": "I report completion to Commander Sera."
+    }
+  ]
+}

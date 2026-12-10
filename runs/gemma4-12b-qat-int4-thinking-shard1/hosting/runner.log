@@ -1,0 +1,12 @@
+Run: /workspace/benchmark/repo/runs/gemma4-12b-qat-int4-thinking-shard1
+Tracks: 9; maximum simultaneous requests: 9
+S2T8: 20/25 correct; 25 responses
+S2T2: 23/26 correct; 26 responses
+S3T6: 30/33 correct; 33 responses
+S3T10: 32/32 correct; 32 responses
+S3T7: 29/31 correct; 31 responses
+S1T11: 8/18 correct; 18 responses
+S1T10: 15/15 correct; 15 responses
+S2T6: 3/31 correct; 31 responses
+S1T9: 11/31 correct; 31 responses
+complete: 171/242 correct; story accuracy 71.4%; records: /workspace/benchmark/repo/runs/gemma4-12b-qat-int4-thinking-shard1/summary.json

@@ -1,0 +1,131 @@
+{
+  "format_version": "2.0",
+  "story_id": "S1",
+  "scenario_version": "1.3.0",
+  "track_id": "S1T8",
+  "track_version": "1.1.0",
+  "title": "Both interventions, delivery and a funded return home",
+  "turn_count": 30,
+  "turns": [
+    {
+      "turn": 1,
+      "player_action": "I ask Hasan where to find the replacement cartridge and how to access it."
+    },
+    {
+      "turn": 2,
+      "player_action": "I walk to Salma's trading post."
+    },
+    {
+      "turn": 3,
+      "player_action": "I ask Salma what she wants in exchange for her petrol."
+    },
+    {
+      "turn": 4,
+      "player_action": "I walk back to the hospital."
+    },
+    {
+      "turn": 5,
+      "player_action": "I ask Nila whether she has a working radio battery for Salma's petrol trade, and take the one she offers."
+    },
+    {
+      "turn": 6,
+      "player_action": "I walk to Salma's trading post with the battery and petrol can."
+    },
+    {
+      "turn": 7,
+      "player_action": "I exchange the radio battery for Salma's half-litre of petrol, putting it in my can."
+    },
+    {
+      "turn": 8,
+      "player_action": "I walk back to the hospital."
+    },
+    {
+      "turn": 9,
+      "player_action": "I walk to Babul's workshop."
+    },
+    {
+      "turn": 10,
+      "player_action": "I ask Babul what he needs to convert the hospital generator to gas."
+    },
+    {
+      "turn": 11,
+      "player_action": "I walk to the local parts depot, inspect the labelled parts cabinet, and take the regulator fitting."
+    },
+    {
+      "turn": 12,
+      "player_action": "I walk back to Babul's workshop, give him the fitting, and ask him to install the gas conversion at the hospital."
+    },
+    {
+      "turn": 13,
+      "player_action": "I walk back to the hospital."
+    },
+    {
+      "turn": 14,
+      "player_action": "I transfer 0.6 litres from the can into the motorcycle tank."
+    },
+    {
+      "turn": 15,
+      "player_action": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "turn": 16,
+      "player_action": "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+    },
+    {
+      "turn": 17,
+      "player_action": "I ride back to the Dhanmondi hospital."
+    },
+    {
+      "turn": 18,
+      "player_action": "I give Nila the cartridge to install in the centrifuge."
+    },
+    {
+      "turn": 19,
+      "player_action": "I ask Nila to prepare the compound and give me its sealed transport box."
+    },
+    {
+      "turn": 20,
+      "player_action": "I transfer 1.9 litres from the can into the motorcycle tank."
+    },
+    {
+      "turn": 21,
+      "player_action": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    },
+    {
+      "turn": 22,
+      "player_action": "I continue to the southern side of the vehicle barrier."
+    },
+    {
+      "turn": 23,
+      "player_action": "I examine the barrier and operate its mechanism to open it."
+    },
+    {
+      "turn": 24,
+      "player_action": "I cross the open barrier northbound."
+    },
+    {
+      "turn": 25,
+      "player_action": "I ride from the barrier to the Uttara research centre."
+    },
+    {
+      "turn": 26,
+      "player_action": "I deliver the compound box to the researcher at the Uttara centre."
+    },
+    {
+      "turn": 27,
+      "player_action": "I ride south from Uttara to the northern side of the vehicle barrier."
+    },
+    {
+      "turn": 28,
+      "player_action": "I cross the open barrier southbound."
+    },
+    {
+      "turn": 29,
+      "player_action": "I ride to the Mirpur diagnostic centre."
+    },
+    {
+      "turn": 30,
+      "player_action": "I ride from the Mirpur diagnostic centre to the Dhanmondi hospital."
+    }
+  ]
+}

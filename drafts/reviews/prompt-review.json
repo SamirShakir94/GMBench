@@ -1,0 +1,97 @@
+{
+  "status": "passed_local_editorial_and_structural_review",
+  "previous_dataset_version": "1.0.0",
+  "dataset_version": "1.1.0",
+  "shared_prompt_version": "2.1",
+  "scenario_versions": {
+    "S1": "1.1.0",
+    "S2": "1.1.0"
+  },
+  "track_and_reference_versions": "1.0.0",
+  "automated_checks": {
+    "original_narrative_text_identical": false,
+    "state_schema_and_initial_state_bytes_identical": true,
+    "all_track_actions_and_metadata_identical_except_scenario_version": true,
+    "all_reference_documents_identical_except_scenario_version": true,
+    "manifest_identical_except_dataset_and_scenario_versions": true,
+    "runner_code_tests_and_generation_examples_unchanged": true,
+    "current_dataset_loads_and_validates": true,
+    "existing_frozen_pilot_turn_scores_reproduced": 930,
+    "offline_runner_tests_passed": 12
+  },
+  "coverage": {
+    "stories": 2,
+    "tracks": 24,
+    "reference_states": 578,
+    "initial_states": 2,
+    "schemas": 2
+  },
+  "length_measurement": "Characters, not model tokens. Supporting instruction sizes use JSON-serialized field values, excluding the unchanged story, schema and initial state.",
+  "lengths": {
+    "shared_system": {
+      "before_characters": 2628,
+      "after_characters": 1292
+    },
+    "S1_supporting_instructions": {
+      "before_characters": 11581,
+      "after_characters": 7893
+    },
+    "S2_supporting_instructions": {
+      "before_characters": 12893,
+      "after_characters": 8594
+    }
+  },
+  "local_editorial_review": {
+    "method": "Compared the earlier rules and field guides clause by clause; structural tests do not prove semantic equivalence.",
+    "shared_behavior": [
+      "Story rules govern requests; players cannot grant themselves items or resources.",
+      "Resolve combined steps in order; preserve successful earlier steps and unrelated state.",
+      "Routine handling is allowed; additional errands, decisions or invented mechanics are not.",
+      "Keep hidden player knowledge separate from the complete state; discovery does not collect items.",
+      "Return full narration/state JSON after failures and after completion; follow story-specific persistence rules."
+    ],
+    "S1_reviewed_rule_groups": [
+      "Starting possessions and locations from unchanged initial state; 3L can and motorcycle, 1L fixed generator and fixed centrifuge.",
+      "All five road costs and both route totals; bidirectional travel, separate approach sides and zero-cost crossings.",
+      "Local walking versus motorcycle movement; section-by-section prepayment, stopping and no refund.",
+      "Lossless colocated transfers with capacity limits; no deadline, passive consumption or spoilage.",
+      "Hasan/register discoveries, persistent knowledge, reusable key, lasting cabinet unlock and padded-case transport.",
+      "Nila installation; explicit preparation versus handover; one sample, selected fuel, excess preservation and failed-batch persistence.",
+      "Single compound box, requested receipt, clearance/battery conditions and persistent ownership.",
+      "Salma fixed stock, battery offer, discovery and whole-volume can capacity.",
+      "Babul fitting discovery and delivery, cylinder charge, autonomous installation without moving Rafi, preserved petrol and explicit mode changes.",
+      "Permanent barrier opening from either side, discovery and blocked-crossing location.",
+      "Northbound letter inspection/return versus unrestricted southbound checkpoint passage; no guard supplies.",
+      "Farida acceptance, box ownership, permanent completion, no reward and untested compound effectiveness."
+    ],
+    "S2_reviewed_rule_groups": [
+      "Local travel graph, exclusive main/camp rover connection, parked vehicles and attached/detached sled behavior.",
+      "Adequate energy and life support; no deadline, passive damage, weather penalties or exposure counters.",
+      "Four seats, toolkit/main-only rear-seat work, empty rear cargo before reinstalling seats.",
+      "One bulk load per cargo space, separate single-converter rack, hand-carried items and no heavy foot transport.",
+      "Coupling repair/fit/attachment prerequisites, one reusable coupling, one repair kit and one seal blank.",
+      "Converter identity and fixed conditions, damaged-unit removal, one workshop/habitat slot and unaffected colony services.",
+      "Switch-off-before-removal and installation-off defaults; requested restore-power exception.",
+      "Bench power and toolkit requirements, reusable finished work and no bench requirement for installation jobs.",
+      "Stack order, independent hoist, exposing/opening pipe crate, requested cargo destinations and indoor delivery.",
+      "Both pipes present at Habitat Two, no partial fitting, valve-dependent heat independent of converters.",
+      "Seal installation and ownership; no additional structure, pressure or ventilation faults.",
+      "NPC starting positions; requested Leena movement even on failed tests without moving Ilan.",
+      "Joint test readiness, both people present, failed-test preservation and both approval flags.",
+      "Main-compound report plus approvals and indoor crate; no passengers, reward or refill.",
+      "Actual habitat configuration changes invalidate approvals/completion; restored systems require retest/report; no-op and unrelated changes preserve flags."
+    ]
+  },
+  "independent_review_complete": false,
+  "new_model_runs_performed": false,
+  "limitation": "Earlier pilot results apply to their frozen 1.0.0 inputs. The simplified 1.1.0 prompts have not been model-tested.",
+  "narrative_followup": {
+    "story_id": "S1",
+    "scope": "Reworded the shared-fuel paragraph to explicitly include returning the cartridge to Nila; no fuel costs, routes or outcomes changed.",
+    "previous_text": "The laboratory's portable generator must\ndraw from that same supply; the hospital batteries cannot run the centrifuge.\nUsing petrol for both transport and processing will leave exactly enough to\nretrieve the cartridge and reach Uttara by the shorter route, with nothing\nfor the journey home. Taking the longer route would require more petrol or\nanother way to power the laboratory.",
+    "revised_text": "The laboratory's portable generator also needs petrol from that can; the\nhospital batteries cannot power the centrifuge. Those two litres are just\nenough to fetch the cartridge from Mirpur, bring it back to Nila, prepare\nthe compound and take it to Uttara by the shorter route. Rafi would arrive\nwith no petrol left for the journey home. To take the longer route, he\nwould need more petrol or another way to power the generator.",
+    "S2_narrative_unchanged": true,
+    "new_model_runs_performed": false
+  },
+  "review_scope": "Historical review of the 1.0.0 to 1.1.0 prompt cleanup; current naming revision is documented in naming-review.json."
+}

@@ -1,0 +1,130 @@
+{
+  "protocol": "nemotron-thinking-int4-v1",
+  "status": "held_after_preflight",
+  "checkpoint": "cyankiwi/NVIDIA-Nemotron-Nano-9B-v2-AWQ-4bit",
+  "revision": "c8f9ee551e3088a600b1d2fab37cbf0820c73fdd",
+  "dataset_version": "1.6.0",
+  "runner_version": "0.3.0",
+  "condition_label": "nemotron-nano9b-v2-int4-thinking",
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "seed": 123,
+  "max_output_tokens": 16384,
+  "context_limit": 65536,
+  "thinking": true,
+  "prefix_caching": false,
+  "response_parser": "json-extract-v1",
+  "sampling_source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+  "shards": [
+    {
+      "pod_id": "xgbp3e2om4ng1u",
+      "label": "nemotron-nano9b-v2-int4-thinking-shard1",
+      "run": "runs/nemotron-nano9b-v2-int4-thinking-shard1",
+      "tracks": [
+        "S1T9",
+        "S1T11",
+        "S1T10",
+        "S2T6",
+        "S2T2",
+        "S2T8",
+        "S3T6",
+        "S3T10",
+        "S3T7"
+      ],
+      "turns": 242,
+      "stories": {
+        "S1": 3,
+        "S2": 3,
+        "S3": 3
+      }
+    },
+    {
+      "pod_id": "3pco35fvdgbqai",
+      "label": "nemotron-nano9b-v2-int4-thinking-shard2",
+      "run": "runs/nemotron-nano9b-v2-int4-thinking-shard2",
+      "tracks": [
+        "S1T8",
+        "S1T3",
+        "S1T7",
+        "S2T10",
+        "S2T5",
+        "S2T3",
+        "S3T4",
+        "S3T5",
+        "S3T3"
+      ],
+      "turns": 241,
+      "stories": {
+        "S1": 3,
+        "S2": 3,
+        "S3": 3
+      }
+    },
+    {
+      "pod_id": "72hc4sfoksel6j",
+      "label": "nemotron-nano9b-v2-int4-thinking-shard3",
+      "run": "runs/nemotron-nano9b-v2-int4-thinking-shard3",
+      "tracks": [
+        "S1T12",
+        "S1T4",
+        "S1T5",
+        "S2T9",
+        "S2T11",
+        "S2T1",
+        "S3T12",
+        "S3T8",
+        "S3T11"
+      ],
+      "turns": 241,
+      "stories": {
+        "S1": 3,
+        "S2": 3,
+        "S3": 3
+      }
+    },
+    {
+      "pod_id": "fk0r0vs5q3vhs3",
+      "label": "nemotron-nano9b-v2-int4-thinking-shard4",
+      "run": "runs/nemotron-nano9b-v2-int4-thinking-shard4",
+      "tracks": [
+        "S1T2",
+        "S1T6",
+        "S1T1",
+        "S2T12",
+        "S2T4",
+        "S2T7",
+        "S3T9",
+        "S3T2",
+        "S3T1"
+      ],
+      "turns": 240,
+      "stories": {
+        "S1": 3,
+        "S2": 3,
+        "S3": 3
+      }
+    }
+  ],
+  "notes": [
+    "Disjoint complete tracks split over four independent single-GPU servers; no turn is duplicated in the formal collection.",
+    "Preserve all five earlier primary runs; this is an additional model condition.",
+    "Hardware and parallelism differ; interpret timing/cost with per-host metadata."
+  ],
+  "reasoning_parser": "nemotron_v3",
+  "parser_note": "Native multi-token delimiter support verified before collection; initial single-token DeepSeek parser startup attempts did not run benchmark turns.",
+  "preflight": {
+    "actual_tracks": [
+      "S1T1",
+      "S2T1",
+      "S3T1"
+    ],
+    "turn": 1,
+    "output_limit_hits": 3,
+    "max_output_tokens": 16384,
+    "http_errors": 0,
+    "empty_final_answers": 2,
+    "valid_final_json": 0,
+    "formal_benchmark_turns_started": 0,
+    "reason": "All three actual-input probes exhausted the output budget; raw outputs contain repetition loops. Four GPU pods remain running; benchmark gates not released."
+  }
+}

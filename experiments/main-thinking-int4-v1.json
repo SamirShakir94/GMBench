@@ -1,0 +1,95 @@
+{
+  "study": "GMBench main comparison",
+  "status": "generic-sampling-baseline-superseded-by-v2",
+  "dataset_version": "1.6.0",
+  "runner_version": "0.3.0",
+  "track_count": 36,
+  "turn_count_per_model": 964,
+  "thinking": true,
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": -1,
+  "presence_penalty": 0,
+  "seed": 123,
+  "max_output_tokens": 16384,
+  "max_context_tokens": 65536,
+  "prefix_caching": false,
+  "structured_output": false,
+  "replicates": 1,
+  "models": [
+    {
+      "label": "deepseek-r1-llama8b-int4",
+      "checkpoint": "casperhansen/deepseek-r1-distill-llama-8b-awq",
+      "revision": "ce3b74e3161c5914c86d15418a90250207f95d6e",
+      "quantization_method": "awq",
+      "weight_bits": 4,
+      "weight_group_size": 128,
+      "reasoning_parser": "deepseek_r1",
+      "concurrency": 12,
+      "pod_id": "3pco35fvdgbqai",
+      "tokenizer_checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "tokenizer_revision": "6a6f4aa4197940add57724a7707d069478df56b1",
+      "tokenizer_note": "Official tokenizer.json unchanged. tokenizer_config.json class set to TokenizersBackend to prevent the serving stack from substituting a SentencePiece tokenizer. Original ByteLevel token IDs checked by roundtrip. Invalid preflight attempts retained separately.",
+      "tokenizer_compatibility_override": {
+        "tokenizer_class": "TokenizersBackend",
+        "tokenizer_json_changed": false,
+        "validated": "Roundtrip text and exact official token IDs; deployment smoke test required."
+      },
+      "usage_note": "Backend reports zero for prefilled thinking. Use reasoning_token_audit.csv derived from generated token IDs; preserve the original API usage."
+    },
+    {
+      "label": "qwen35-4b-int4-thinking",
+      "checkpoint": "axteam/Qwen3.5-4B-AWQ-4bit",
+      "revision": "ba968c07f40fa0bce733c2264d860d2fa671cfcf",
+      "quantization_method": "compressed-tensors",
+      "weight_bits": 4,
+      "weight_group_size": 32,
+      "reasoning_parser": "qwen3",
+      "concurrency": 36,
+      "pod_id": "wxxda1a69y47vr"
+    },
+    {
+      "label": "gemma4-e4b-int4-thinking",
+      "checkpoint": "axteam/gemma-4-E4B-it-AWQ-4bit",
+      "revision": "5eb627272ef8a9b5711ac977f59fda98ca5f6693",
+      "quantization_method": "compressed-tensors",
+      "weight_bits": 4,
+      "weight_group_size": 32,
+      "reasoning_parser": "gemma4",
+      "concurrency": 16,
+      "pod_id": "wxxda1a69y47vr"
+    },
+    {
+      "label": "qwen35-9b-int4-thinking",
+      "checkpoint": "axteam/Qwen3.5-9B-AWQ-4bit",
+      "revision": "5577b5b71e6f06b9f6a1f3743ef6ba6dc4ecd2df",
+      "quantization_method": "compressed-tensors",
+      "weight_bits": 4,
+      "weight_group_size": 32,
+      "reasoning_parser": "qwen3",
+      "concurrency": 36,
+      "pod_id": "xgbp3e2om4ng1u"
+    },
+    {
+      "label": "qwen35-2b-int4-thinking",
+      "checkpoint": "axteam/Qwen3.5-2B-AWQ-4bit",
+      "revision": "23ee5ebd7bbca7e7f32bf7332ea70ad4255e954c",
+      "quantization_method": "compressed-tensors",
+      "weight_bits": 4,
+      "weight_group_size": 32,
+      "reasoning_parser": "qwen3",
+      "concurrency": 36,
+      "pod_id": "xgbp3e2om4ng1u"
+    }
+  ],
+  "notes": [
+    "Same sampling policy for every model; model-specific native chat templates and reasoning parsers.",
+    "State scoring is exact whole-state match with json-extract-v1.",
+    "No reference answers are sent to the model or added to history.",
+    "GPU concurrency differs with memory capacity; latency and throughput are deployment-specific.",
+    "This is one stochastic realization, not a repeated-trial reliability estimate."
+  ],
+  "replacement_pending": false,
+  "planned_model_count": 5,
+  "planned_turn_count": 4820
+}

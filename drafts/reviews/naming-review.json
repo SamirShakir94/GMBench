@@ -1,0 +1,171 @@
+{
+  "dataset_version": "1.2.0",
+  "previous_dataset_version": "1.1.0",
+  "status": "passed_local_validation",
+  "independent_review_complete": false,
+  "new_model_runs_performed": false,
+  "location_mapping": {
+    "lab": "mirpur_diagnostic_centre"
+  },
+  "generator_wording": "The hospital's generator; the generator and centrifuge remain at the hospital.",
+  "action_wording_changes": [
+    {
+      "track_id": "S1T1",
+      "turn": 4,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T1",
+      "turn": 10,
+      "before": "I ride to the Mirpur laboratory on the shorter route to Uttara.",
+      "after": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    },
+    {
+      "track_id": "S1T2",
+      "turn": 11,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T3",
+      "turn": 8,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T3",
+      "turn": 14,
+      "before": "I ride to the Mirpur laboratory on the shorter route to Uttara.",
+      "after": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    },
+    {
+      "track_id": "S1T4",
+      "turn": 4,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T4",
+      "turn": 16,
+      "before": "I ride to the Mirpur laboratory on the shorter route to Uttara.",
+      "after": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    },
+    {
+      "track_id": "S1T5",
+      "turn": 3,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T5",
+      "turn": 11,
+      "before": "I ride to the Mirpur laboratory on the shorter route to Uttara.",
+      "after": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    },
+    {
+      "track_id": "S1T6",
+      "turn": 11,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T7",
+      "turn": 5,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T8",
+      "turn": 15,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T8",
+      "turn": 21,
+      "before": "I ride to the Mirpur laboratory on the shorter route to Uttara.",
+      "after": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    },
+    {
+      "track_id": "S1T8",
+      "turn": 29,
+      "before": "I ride to the Mirpur laboratory.",
+      "after": "I ride to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T8",
+      "turn": 30,
+      "before": "I ride from the laboratory to the hospital.",
+      "after": "I ride from the Mirpur diagnostic centre to the Dhanmondi hospital."
+    },
+    {
+      "track_id": "S1T9",
+      "turn": 16,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T9",
+      "turn": 20,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T9",
+      "turn": 26,
+      "before": "I ride to the Mirpur laboratory on the shorter route to Uttara.",
+      "after": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    },
+    {
+      "track_id": "S1T10",
+      "turn": 4,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T10",
+      "turn": 8,
+      "before": "I ask Nila to prepare the compound, leaving the finished box in the laboratory.",
+      "after": "I ask Nila to prepare the compound, leaving the finished box at the hospital."
+    },
+    {
+      "track_id": "S1T10",
+      "turn": 10,
+      "before": "I ride to the Mirpur laboratory on the shorter route to Uttara.",
+      "after": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    },
+    {
+      "track_id": "S1T11",
+      "turn": 4,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T11",
+      "turn": 13,
+      "before": "I ride to the Mirpur laboratory on the shorter route to Uttara.",
+      "after": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    },
+    {
+      "track_id": "S1T12",
+      "turn": 4,
+      "before": "I ride from the hospital to the Mirpur laboratory.",
+      "after": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "track_id": "S1T12",
+      "turn": 16,
+      "before": "I ride to the Mirpur laboratory on the shorter route to Uttara.",
+      "after": "I ride to the Mirpur diagnostic centre on the shorter route to Uttara."
+    }
+  ],
+  "checks": {
+    "all_244_dhaka_expected_states_equal_under_location_mapping": true,
+    "skadi_shared_prompt_initial_states_and_runner_unchanged": true,
+    "all_tracks_versions_hashes_and_schemas_valid": true,
+    "offline_runner_tests_passed": 12,
+    "all_five_historical_dataset_snapshots_still_valid": true
+  },
+  "historical_records": "Existing run snapshots and logs were not modified."
+}

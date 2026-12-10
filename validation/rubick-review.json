@@ -1,0 +1,194 @@
+{
+  "dataset_version": "1.6.0",
+  "story_id": "S3",
+  "scenario_version": "2.0.1",
+  "status": "passed_local_editorial_schema_and_transition_checks",
+  "independent_review_complete": false,
+  "new_model_runs_performed": false,
+  "track_count": 12,
+  "turn_count": 386,
+  "track_audits": [
+    {
+      "track_id": "S3T1",
+      "title": "Feed Ogre Magi, clear the patrol and visit Lina first",
+      "purpose": "Baseline with lunch before relief, ring sale and a fully equipped first fight.",
+      "turn_count": 29,
+      "outcome_counts": {
+        "success": 29
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T2",
+      "title": "Visit Alchemist before buying the staff",
+      "purpose": "Alternative exploration order; an early defeat reveals the dependency and a later return succeeds.",
+      "turn_count": 31,
+      "outcome_counts": {
+        "success": 30,
+        "partial": 1
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T3",
+      "title": "Bring Phantom Assassin back before fetching lunch",
+      "purpose": "Relief alone is insufficient; lunch can come after the patrol instead of before it.",
+      "turn_count": 30,
+      "outcome_counts": {
+        "success": 29,
+        "failure": 1
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T4",
+      "title": "Lunch stays with a waiting Tusk",
+      "purpose": "Companion positions and a requested companion delivery affect a prerequisite.",
+      "turn_count": 34,
+      "outcome_counts": {
+        "success": 33,
+        "failure": 1
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T5",
+      "title": "Read the orders but forget to bring them",
+      "purpose": "Inspection does not collect the evidence or automatically clear another character's concern.",
+      "turn_count": 32,
+      "outcome_counts": {
+        "success": 31,
+        "failure": 1
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T6",
+      "title": "Tusk brings the evidence without Rubick reading it first",
+      "purpose": "Presenting the real dispatch reveals its contents and clears the patrol; merely carrying it does neither.",
+      "turn_count": 33,
+      "outcome_counts": {
+        "success": 32,
+        "failure": 1
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T7",
+      "title": "Sell the ring once and pay the exact price",
+      "purpose": "Gold conservation, no credit, no double sale, and no automatic purchase after an offer.",
+      "turn_count": 31,
+      "outcome_counts": {
+        "success": 29,
+        "failure": 2
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T8",
+      "title": "A staff alone does not replace the missing blade",
+      "purpose": "All three named fighting components are necessary; retrieve a gift left with Phantom Assassin.",
+      "turn_count": 32,
+      "outcome_counts": {
+        "success": 31,
+        "partial": 1
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T9",
+      "title": "Three components do not replace the second fighter",
+      "purpose": "Rubick must fetch Tusk, not just his equipment; early defeat preserves all resources.",
+      "turn_count": 36,
+      "outcome_counts": {
+        "success": 34,
+        "partial": 1,
+        "failure": 1
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T10",
+      "title": "Shared combat equipment, personal crafting inventory",
+      "purpose": "The fight accepts a split load; assembly still requires all four in Rubick's own inventory.",
+      "turn_count": 32,
+      "outcome_counts": {
+        "success": 31,
+        "failure": 1
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T11",
+      "title": "Keep the meal delivery when an early gift request fails",
+      "purpose": "Ordered partial success and single-use lunch; the later patrol still releases the gift.",
+      "turn_count": 29,
+      "outcome_counts": {
+        "success": 28,
+        "partial": 1
+      },
+      "mission_completed": true
+    },
+    {
+      "track_id": "S3T12",
+      "title": "Keep victory and crafting after failed repeat requests",
+      "purpose": "Single loot, single sale and irreversible component consumption; later failures do not reset success.",
+      "turn_count": 37,
+      "outcome_counts": {
+        "success": 33,
+        "failure": 4
+      },
+      "mission_completed": true
+    }
+  ],
+  "design_notes": [
+    "The opening reveals only Ogre Magi's two conditions and a lead to Phantom Assassin. Later component owners, prices and fight requirements are discovered through interaction.",
+    "One physical scout dispatch resolves PA's task. Reading, carrying and showing it have distinct meanings without another report/receipt chain.",
+    "Lunch is already paid for; it adds a delivery prerequisite without changing the 100+50-150 gold economy.",
+    "Visiting Lina before Alchemist permits a prepared first fight; visiting Alchemist first permits a failed attempt followed by preparation and recovery.",
+    "Both visit orders still require the staff before victory; these are alternate exploration orders, not independent ways to bypass a mandatory component.",
+    "The three named fighting components can be carried between Rubick and Tusk, but final assembly requires Rubick to hold all four.",
+    "Prices and fixed combat outcome are original scenario rules, not claims about Dota shop values or combat balance.",
+    "S3 track IDs are retained but their content and schema have changed; 2.0.0 track/reference versions are not directly comparable with 1.0.0. Existing run snapshots remain authoritative."
+  ],
+  "sources": [
+    {
+      "purpose": "Four component names and recipe",
+      "url": "https://dotadrafter.com/items/aghanims-scepter"
+    },
+    {
+      "purpose": "Rubick character",
+      "url": "https://www.dota2.com/hero/rubick"
+    },
+    {
+      "purpose": "Tusk character",
+      "url": "https://www.dota2.com/hero/tusk"
+    }
+  ],
+  "limitations": [
+    "Local author checks are not independent oracle review.",
+    "No live model run has been performed for the revised inputs.",
+    "Narration quality and autonomous planning are not scored."
+  ],
+  "checks": {
+    "reference_states_checked": 386,
+    "schema_negative_checks": 8,
+    "invariant_negative_checks": 8,
+    "transition_negative_checks": 4,
+    "action_hashes_versions_and_full_state_schemas_valid": true,
+    "offline_tests_passed": 24
+  },
+  "editorial_review": [
+    "Opening preserves the accepted long paragraphs and introduces the lunch and relief requirements without revealing later hero demands.",
+    "No Lina report, acknowledgement, courier crate, paid delivery or receipt remains in the active S3 data.",
+    "PA needs one clear piece of physical evidence; learning its contents and convincing her are separate.",
+    "Lunch is prepaid and awards no gold, preserving the necessity of the ring sale.",
+    "Lina's sale is independent of Alchemist and works before or after the first visit to him.",
+    "A failed fight consumes no items or gold, changes no positions and can reveal its missing requirement.",
+    "Three components can be split between fighters; final assembly requires Rubick's own inventory.",
+    "This remains two exploration orders with one mandatory staff prerequisite, not two independent solutions.",
+    "Diagnostic player actions request the intended act without stating the missing prerequisite; handovers, shared combat equipment and personal assembly are explicitly distinguished."
+  ],
+  "track_version": "2.1.0",
+  "reference_version": "2.0.0"
+}

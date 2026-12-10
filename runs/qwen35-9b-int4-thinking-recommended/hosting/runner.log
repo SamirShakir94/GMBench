@@ -1,0 +1,39 @@
+Run: /workspace/benchmark/repo/runs/qwen35-9b-int4-thinking-recommended
+Tracks: 36; maximum simultaneous requests: 36
+S1T7: 11/15 correct; 15 responses
+S1T5: 6/16 correct; 16 responses
+S3T2: 23/31 correct; 31 responses
+S1T10: 9/15 correct; 15 responses
+S3T8: 11/32 correct; 32 responses
+S3T10: 28/32 correct; 32 responses
+S1T4: 6/21 correct; 21 responses
+S1T1: 5/15 correct; 15 responses
+S1T11: 15/18 correct; 18 responses
+S3T1: 11/29 correct; 29 responses
+S1T12: 10/21 correct; 21 responses
+S2T2: 16/26 correct; 26 responses
+S1T2: 11/21 correct; 21 responses
+S2T3: 21/24 correct; 24 responses
+S1T6: 19/21 correct; 21 responses
+S3T3: 2/30 correct; 30 responses
+S2T1: 24/25 correct; 25 responses
+S3T7: 21/31 correct; 31 responses
+S3T5: 18/32 correct; 32 responses
+S2T5: 23/26 correct; 26 responses
+S2T7: 21/25 correct; 25 responses
+S3T11: 9/29 correct; 29 responses
+S3T12: 26/37 correct; 37 responses
+S2T8: 18/25 correct; 25 responses
+S2T10: 21/30 correct; 30 responses
+S3T6: 5/33 correct; 33 responses
+S2T6: 19/31 correct; 31 responses
+S1T3: 0/20 correct; 20 responses
+S2T11: 23/26 correct; 26 responses
+S2T4: 21/28 correct; 28 responses
+S3T9: 25/36 correct; 36 responses
+S1T8: 7/30 correct; 30 responses
+S2T9: 9/34 correct; 34 responses
+S3T4: 8/34 correct; 34 responses
+S2T12: 17/34 correct; 34 responses
+S1T9: 14/31 correct; 31 responses
+complete: 533/964 correct; story accuracy 55.8%; records: /workspace/benchmark/repo/runs/qwen35-9b-int4-thinking-recommended/summary.json

@@ -1,0 +1,147 @@
+{
+  "format_version": "2.0",
+  "story_id": "S2",
+  "scenario_version": "1.3.0",
+  "track_id": "S2T12",
+  "track_version": "1.0.0",
+  "title": "An occupied equipment rack and two distinct converters",
+  "turn_count": 34,
+  "turns": [
+    {
+      "turn": 1,
+      "player_action": "I take the rover keys."
+    },
+    {
+      "turn": 2,
+      "player_action": "I remove the rear seats and leave them at the main compound."
+    },
+    {
+      "turn": 3,
+      "player_action": "I drive the rover to the workshop."
+    },
+    {
+      "turn": 4,
+      "player_action": "I manufacture the replacement seal and take it with me."
+    },
+    {
+      "turn": 5,
+      "player_action": "I drive the rover to Habitat Two."
+    },
+    {
+      "turn": 6,
+      "player_action": "I remove Habitat Two's damaged converter and secure it on the rover rack."
+    },
+    {
+      "turn": 7,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 8,
+      "player_action": "I drive the rover to the old survey camp."
+    },
+    {
+      "turn": 9,
+      "player_action": "I inspect the camp converter to check its condition."
+    },
+    {
+      "turn": 10,
+      "player_action": "I disconnect the camp converter and set it down at the camp."
+    },
+    {
+      "turn": 11,
+      "player_action": "I try to secure the camp converter on the rover rack alongside the damaged unit."
+    },
+    {
+      "turn": 12,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 13,
+      "player_action": "I drive the rover to Habitat Two."
+    },
+    {
+      "turn": 14,
+      "player_action": "I unload the damaged converter from the rack and leave it in Habitat Two."
+    },
+    {
+      "turn": 15,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 16,
+      "player_action": "I drive the rover to the old survey camp."
+    },
+    {
+      "turn": 17,
+      "player_action": "I load the disconnected camp converter onto the empty rover rack."
+    },
+    {
+      "turn": 18,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 19,
+      "player_action": "I drive the rover to Habitat Two."
+    },
+    {
+      "turn": 20,
+      "player_action": "I install the camp converter in Habitat Two and switch it on."
+    },
+    {
+      "turn": 21,
+      "player_action": "I drive the rover to the landing field."
+    },
+    {
+      "turn": 22,
+      "player_action": "I use the field hoist to set the greenhouse equipment crate on the ground."
+    },
+    {
+      "turn": 23,
+      "player_action": "I load the greenhouse crate onto the rover rear cargo area."
+    },
+    {
+      "turn": 24,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 25,
+      "player_action": "I unload the greenhouse equipment into indoor storage."
+    },
+    {
+      "turn": 26,
+      "player_action": "I drive the rover to the landing field."
+    },
+    {
+      "turn": 27,
+      "player_action": "I open the exposed pipe crate."
+    },
+    {
+      "turn": 28,
+      "player_action": "I load both pipe sections onto the rover rear cargo area."
+    },
+    {
+      "turn": 29,
+      "player_action": "I drive the rover to Habitat Two."
+    },
+    {
+      "turn": 30,
+      "player_action": "I fit both pipe sections and open the heating supply valve."
+    },
+    {
+      "turn": 31,
+      "player_action": "I install the replacement seal in the airlock door."
+    },
+    {
+      "turn": 32,
+      "player_action": "I ask Leena to come to Habitat Two and carry out the final systems test with me."
+    },
+    {
+      "turn": 33,
+      "player_action": "I drive the rover to the main compound."
+    },
+    {
+      "turn": 34,
+      "player_action": "I report completion to Commander Sera."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+Run: /workspace/benchmark/repo/runs/gemma4-12b-qat-int4-thinking-4090-prefix-cache
+Tracks: 36; maximum simultaneous requests: 9
+S1T7: 0/15 correct; 15 responses
+S1T5: 0/16 correct; 16 responses
+S1T1: 14/15 correct; 15 responses
+S1T2: 0/21 correct; 21 responses
+S1T3: 4/20 correct; 20 responses
+S1T6: 0/21 correct; 21 responses
+S1T4: 6/21 correct; 21 responses
+S1T8: 0/30 correct; 30 responses
+S1T10: 9/15 correct; 15 responses
+S1T9: 24/31 correct; 31 responses
+S1T12: 0/21 correct; 21 responses
+S1T11: 0/18 correct; 18 responses
+S2T2: 26/26 correct; 26 responses
+S2T1: 22/25 correct; 25 responses
+S2T3: 16/24 correct; 24 responses
+S2T4: 28/28 correct; 28 responses
+S2T5: 26/26 correct; 26 responses
+S2T8: 17/25 correct; 25 responses
+S2T7: 25/25 correct; 25 responses
+S2T11: 26/26 correct; 26 responses
+S2T10: 30/30 correct; 30 responses
+S3T1: 29/29 correct; 29 responses
+S2T9: 28/34 correct; 34 responses
+S3T2: 30/31 correct; 31 responses
+S2T6: 26/31 correct; 31 responses
+S2T12: 33/34 correct; 34 responses
+S3T3: 30/30 correct; 30 responses
+S3T5: 29/32 correct; 32 responses
+S3T4: 30/34 correct; 34 responses
+S3T7: 28/31 correct; 31 responses
+S3T6: 31/33 correct; 33 responses
+S3T8: 32/32 correct; 32 responses
+S3T9: 30/36 correct; 36 responses
+S3T11: 19/29 correct; 29 responses
+S3T10: 32/32 correct; 32 responses
+S3T12: 26/37 correct; 37 responses
+complete: 706/964 correct; story accuracy 67.9%; records: /workspace/benchmark/repo/runs/gemma4-12b-qat-int4-thinking-4090-prefix-cache/summary.json
