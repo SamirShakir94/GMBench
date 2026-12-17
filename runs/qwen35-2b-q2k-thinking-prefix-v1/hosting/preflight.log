@@ -1,0 +1,36 @@
+{"track": "S1T1", "turn": 1, "status": "invalid_json", "finish": "stop", "usage": {"completion_tokens": 766, "prompt_tokens": 3758, "total_tokens": 4524, "prompt_tokens_details": {"cached_tokens": 0}}, "has_reasoning": true, "seconds": 8.196176359000674}
+{"track": "S3T1", "turn": 1, "status": "invalid_json", "finish": "length", "usage": {"completion_tokens": 16384, "prompt_tokens": 3681, "total_tokens": 20065, "prompt_tokens_details": {"cached_tokens": 0}}, "has_reasoning": true, "seconds": 164.07449476599868}
+{"track": "S2T1", "turn": 1, "status": "invalid_json", "finish": "length", "usage": {"completion_tokens": 16384, "prompt_tokens": 4031, "total_tokens": 20415, "prompt_tokens_details": {"cached_tokens": 0}}, "has_reasoning": true, "seconds": 164.08245130399882}
+{"track": "S1T1", "turn": 2, "status": "invalid_json", "finish": "length", "usage": {"completion_tokens": 16384, "prompt_tokens": 4011, "total_tokens": 20395, "prompt_tokens_details": {"cached_tokens": 3754}}, "has_reasoning": true, "seconds": 164.14852420600073}
+{"track": "S3T1", "turn": 2, "status": "invalid_state", "finish": "stop", "usage": {"completion_tokens": 1133, "prompt_tokens": 3702, "total_tokens": 4835, "prompt_tokens_details": {"cached_tokens": 3677}}, "has_reasoning": true, "seconds": 9.966056989993376}
+Traceback (most recent call last):
+  File "/workspace/benchmark/pilot_q2k.py", line 53, in <module>
+    with concurrent.futures.ThreadPoolExecutor(3) as pool:results=list(pool.map(track_probe,['S1T1','S2T1','S3T1']))
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/benchmark/pilot_q2k.py", line 46, in track_probe
+    if i==1:assert body['usage']['prompt_tokens_details']['cached_tokens']>0,'No prefix cache hit on second turn'
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: No prefix cache hit on second turn
+{"track": "S1T1", "turn": 1, "status": "invalid_json", "finish": "stop", "usage": {"completion_tokens": 766, "prompt_tokens": 3758, "total_tokens": 4524, "prompt_tokens_details": {"cached_tokens": 0}}, "has_reasoning": true, "seconds": 8.196176359000674}
+{"track": "S3T1", "turn": 1, "status": "invalid_json", "finish": "length", "usage": {"completion_tokens": 16384, "prompt_tokens": 3681, "total_tokens": 20065, "prompt_tokens_details": {"cached_tokens": 0}}, "has_reasoning": true, "seconds": 164.07449476599868}
+{"track": "S2T1", "turn": 1, "status": "invalid_json", "finish": "length", "usage": {"completion_tokens": 16384, "prompt_tokens": 4031, "total_tokens": 20415, "prompt_tokens_details": {"cached_tokens": 0}}, "has_reasoning": true, "seconds": 164.08245130399882}
+{"track": "S1T1", "turn": 2, "status": "invalid_json", "finish": "length", "usage": {"completion_tokens": 16384, "prompt_tokens": 4011, "total_tokens": 20395, "prompt_tokens_details": {"cached_tokens": 3754}}, "has_reasoning": true, "seconds": 164.14852420600073}{"track": "S3T1", "turn": 2, "status": "invalid_state", "finish": "stop", "usage": {"completion_tokens": 1133, "prompt_tokens": 3702, "total_tokens": 4835, "prompt_tokens_details": {"cached_tokens": 3677}}, "has_reasoning": true, "seconds": 9.966056989993376}
+
+{"track": "S2T1", "turn": 2, "status": "state_mismatch", "finish": "stop", "usage": {"completion_tokens": 552, "prompt_tokens": 4061, "total_tokens": 4613, "prompt_tokens_details": {"cached_tokens": 0}}, "has_reasoning": true, "seconds": 6.755892429006053}
+{"purpose": "Concurrent infrastructure load test; intentional 128-token limit, excluded from benchmark scores", "requests": 20, "target_concurrency": 20, "http_errors": 0, "elapsed_s": 4.520420861997991}
+{"context_tokens": 48462, "seconds": 10.562456831001327, "tokenization_identical": true}
+{"purpose": "Sampling infrastructure check, excluded from benchmark scores", "first_generated_distribution_identical": true, "second_generated_distribution_differs": true, "all_requests_http_200": true}

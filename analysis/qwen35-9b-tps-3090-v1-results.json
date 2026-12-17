@@ -1,0 +1,173 @@
+{
+  "status": "complete",
+  "completed_at": "2026-12-10T18:47:18.946097+00:00",
+  "model": "Qwen3.5-9B",
+  "design": "Three RTX3090 cards, with each quant tested once per card. Replay15 identical actual-history inputs from S1T10 at512 generated tokens/request; thinking and prefix caching enabled, BF16 KV, concurrency1. New outputs never enter later replay inputs. This is a timing calibration, not a scored full-track run.",
+  "integrity_issues": 0,
+  "matched_inputs_verified": 135,
+  "output_tokens_verified": 69120,
+  "prompt_token_range": [
+    3758,
+    11345
+  ],
+  "results": [
+    {
+      "quantization": "Q2_K",
+      "requests": 45,
+      "generated_tokens": 23040,
+      "decode_tps_per_gpu": 120.03506461806892,
+      "end_to_end_tps_per_gpu": 109.64071965196915,
+      "min_card_decode_tps": 107.94577917245225,
+      "max_card_decode_tps": 127.35425238584843,
+      "relative_decode_time_per_token_q8_reference": 0.6078894756954016,
+      "per_card_relative_time": [
+        0.6398249447286674,
+        0.5857050954897771,
+        0.5994234149935959
+      ],
+      "weight_bytes": 4322832416,
+      "effective_stored_bits_per_parameter": 3.7601724793874367
+    },
+    {
+      "quantization": "Q4_K_M",
+      "requests": 45,
+      "generated_tokens": 23040,
+      "decode_tps_per_gpu": 98.87902981131937,
+      "end_to_end_tps_per_gpu": 92.33389312155037,
+      "min_card_decode_tps": 90.39091705928358,
+      "max_card_decode_tps": 103.75134746724791,
+      "relative_decode_time_per_token_q8_reference": 0.7386104117991191,
+      "per_card_relative_time": [
+        0.7167082471200261,
+        0.7358034731238483,
+        0.7640856453244019
+      ],
+      "weight_bytes": 6169341984,
+      "effective_stored_bits_per_parameter": 5.3663403323952235
+    },
+    {
+      "quantization": "Q8_0",
+      "requests": 45,
+      "generated_tokens": 23040,
+      "decode_tps_per_gpu": 73.1235511325286,
+      "end_to_end_tps_per_gpu": 69.61162694953263,
+      "min_card_decode_tps": 69.06640219270719,
+      "max_card_decode_tps": 76.33912087908156,
+      "relative_decode_time_per_token_q8_reference": 1.0,
+      "per_card_relative_time": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "weight_bytes": 9804541984,
+      "effective_stored_bits_per_parameter": 8.52838264208008
+    }
+  ],
+  "runs": [
+    {
+      "rotation": 1,
+      "quantization": "Q2_K",
+      "pod_id": "fk0r0vs5q3vhs3",
+      "gpu": "NVIDIA GeForce RTX 3090, GPU-275bd3c6-e166-8d99-c6e5-e3a3ab8ce716, 24576 MiB, 350.00 W, 2100 MHz",
+      "decode_tps": 107.94577917245225,
+      "end_to_end_tps": 99.08603808195336,
+      "weight_bytes": 4322832416,
+      "effective_stored_bits_per_parameter": 3.7601724793874367,
+      "run": "calibrations/qwen35-9b-tps-3090-v1/Q2_K"
+    },
+    {
+      "rotation": 1,
+      "quantization": "Q4_K_M",
+      "pod_id": "xgbp3e2om4ng1u",
+      "gpu": "NVIDIA GeForce RTX 3090, GPU-a2f61eb7-0d75-a029-823d-65ac624bb00e, 24576 MiB, 350.00 W, 2100 MHz",
+      "decode_tps": 103.75134746724791,
+      "end_to_end_tps": 96.86984018589712,
+      "weight_bytes": 6169341984,
+      "effective_stored_bits_per_parameter": 5.3663403323952235,
+      "run": "calibrations/qwen35-9b-tps-3090-v1/Q4_K_M"
+    },
+    {
+      "rotation": 1,
+      "quantization": "Q8_0",
+      "pod_id": "3pco35fvdgbqai",
+      "gpu": "NVIDIA GeForce RTX 3090, GPU-7a92fdb7-81c1-5621-beb6-257e1456cbc7, 24576 MiB, 350.00 W, 2100 MHz",
+      "decode_tps": 76.33912087908156,
+      "end_to_end_tps": 72.56900716304507,
+      "weight_bytes": 9804541984,
+      "effective_stored_bits_per_parameter": 8.52838264208008,
+      "run": "calibrations/qwen35-9b-tps-3090-v1/Q8_0"
+    },
+    {
+      "rotation": 2,
+      "quantization": "Q2_K",
+      "pod_id": "xgbp3e2om4ng1u",
+      "gpu": "NVIDIA GeForce RTX 3090, GPU-a2f61eb7-0d75-a029-823d-65ac624bb00e, 24576 MiB, 350.00 W, 2100 MHz",
+      "decode_tps": 126.95714439262528,
+      "end_to_end_tps": 115.9091524148704,
+      "weight_bytes": 4322832416,
+      "effective_stored_bits_per_parameter": 3.7601724793874367,
+      "run": "calibrations/qwen35-9b-tps-3090-v1-r2/Q2_K"
+    },
+    {
+      "rotation": 2,
+      "quantization": "Q4_K_M",
+      "pod_id": "3pco35fvdgbqai",
+      "gpu": "NVIDIA GeForce RTX 3090, GPU-7a92fdb7-81c1-5621-beb6-257e1456cbc7, 24576 MiB, 350.00 W, 2100 MHz",
+      "decode_tps": 103.74933479857656,
+      "end_to_end_tps": 96.94086769689203,
+      "weight_bytes": 6169341984,
+      "effective_stored_bits_per_parameter": 5.3663403323952235,
+      "run": "calibrations/qwen35-9b-tps-3090-v1-r2/Q4_K_M"
+    },
+    {
+      "rotation": 2,
+      "quantization": "Q8_0",
+      "pod_id": "fk0r0vs5q3vhs3",
+      "gpu": "NVIDIA GeForce RTX 3090, GPU-275bd3c6-e166-8d99-c6e5-e3a3ab8ce716, 24576 MiB, 350.00 W, 2100 MHz",
+      "decode_tps": 69.06640219270719,
+      "end_to_end_tps": 65.91840273741812,
+      "weight_bytes": 9804541984,
+      "effective_stored_bits_per_parameter": 8.52838264208008,
+      "run": "calibrations/qwen35-9b-tps-3090-v1-r2/Q8_0"
+    },
+    {
+      "rotation": 3,
+      "quantization": "Q2_K",
+      "pod_id": "3pco35fvdgbqai",
+      "gpu": "NVIDIA GeForce RTX 3090, GPU-7a92fdb7-81c1-5621-beb6-257e1456cbc7, 24576 MiB, 350.00 W, 2100 MHz",
+      "decode_tps": 127.35425238584843,
+      "end_to_end_tps": 115.70844794156757,
+      "weight_bytes": 4322832416,
+      "effective_stored_bits_per_parameter": 3.7601724793874367,
+      "run": "calibrations/qwen35-9b-tps-3090-v1-r3/Q2_K"
+    },
+    {
+      "rotation": 3,
+      "quantization": "Q4_K_M",
+      "pod_id": "fk0r0vs5q3vhs3",
+      "gpu": "NVIDIA GeForce RTX 3090, GPU-275bd3c6-e166-8d99-c6e5-e3a3ab8ce716, 24576 MiB, 350.00 W, 2100 MHz",
+      "decode_tps": 90.39091705928358,
+      "end_to_end_tps": 84.37337276199523,
+      "weight_bytes": 6169341984,
+      "effective_stored_bits_per_parameter": 5.3663403323952235,
+      "run": "calibrations/qwen35-9b-tps-3090-v1-r3/Q4_K_M"
+    },
+    {
+      "rotation": 3,
+      "quantization": "Q8_0",
+      "pod_id": "xgbp3e2om4ng1u",
+      "gpu": "NVIDIA GeForce RTX 3090, GPU-a2f61eb7-0d75-a029-823d-65ac624bb00e, 24576 MiB, 350.00 W, 2100 MHz",
+      "decode_tps": 74.35944637959201,
+      "end_to_end_tps": 70.69140625491866,
+      "weight_bytes": 9804541984,
+      "effective_stored_bits_per_parameter": 8.52838264208008,
+      "run": "calibrations/qwen35-9b-tps-3090-v1-r3/Q8_0"
+    }
+  ],
+  "caveats": [
+    "Q2_K/Q4_K_M/Q8_0 are mixed-precision GGUF formats with the same model revision and backend.4/8bit here differ from the AWQ checkpoints of the main study.",
+    "Relative time factors describe this model/backend/context/concurrency/referenceGPU setup only; they are not universal bit-width or energy multipliers.",
+    "Decode TPS excludes prefill and HTTP overhead. End-to-end TPS includes both; actual prefix-cache hit counts remain in per-turn data.",
+    "Three rotations remove fixed card assignment confounding, but this remains a small timing calibration rather than an accuracy or full-benchmark throughput result."
+  ]
+}

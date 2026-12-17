@@ -1,0 +1,3 @@
+Estimated model work = effective active parameters × mean total output tokens × relative time/token multiplier; excludes prefill, attention and serving overhead. Not measured FLOPs or energy.
+Multipliers: 0.608 / 0.739 / 1.000, shown rounded. Qwen 9B GGUF calibration on RTX 3090 is transferred to all models and main AWQ 4/8-bit runs.
+Gemma 12B 2-bit cost averages 808 returned replies; accuracy still uses all 964 authored turns. Treat cross-backend comparisons as descriptive.

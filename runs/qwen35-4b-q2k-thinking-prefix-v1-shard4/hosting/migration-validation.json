@@ -1,0 +1,19 @@
+{
+  "label": "qwen35-4b-q2k-thinking-prefix-v1-shard4",
+  "pod_id": "72hc4sfoksel6j",
+  "preserved_original_answers_verified": 13,
+  "checkpoint_and_template_identical": true,
+  "sampling_identical": true,
+  "prefix_cache_hits_verified": true,
+  "assigned_tracks": [
+    "S1T11",
+    "S2T2",
+    "S2T5",
+    "S2T6",
+    "S2T10",
+    "S3T9",
+    "S3T10"
+  ],
+  "expected_turns": 199,
+  "gpu_pod_lifecycle_changed": false
+}

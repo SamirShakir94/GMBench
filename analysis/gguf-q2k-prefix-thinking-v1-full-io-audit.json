@@ -1,0 +1,122 @@
+{
+  "conditions": [
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1",
+      "passed": true,
+      "report": {
+        "model": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1",
+        "audit_version": 2,
+        "http200_responses_verified": 157,
+        "terminal_context_requests_verified": 2,
+        "output_stops_at_context_capacity": 5,
+        "max_actual_input_tokens": 62005,
+        "integrity_issues": [],
+        "context_flag_definition": "Pinned server-context.cpp lines2187-2194 sets truncated=true when generation reaches capacity with context shifting disabled. Full actual prompt and independent token-count equality above verify input preservation; the flag here signals stopped output, not shortened history.",
+        "adapter_auxiliary_prompt_count_mismatches": 157,
+        "telemetry_note": "Transformers apply_chat_template(tokenize=True) returned a mapping; len(mapping) was2 in the auxiliary adapter field. This did not modify inputs or native usage. The65536 per-slot ceiling and9-slot shared KV allocation enforce capacity independently. Use raw native usage.prompt_tokens (independently verified here), not serving_adapter.rendered_prompt_tokens, for context analysis. No original record is edited.",
+        "seconds": 7.336196909003775
+      },
+      "provenance": {
+        "audit_source_sha256": "785f4d7b1f34b8922a4ac35a2c5f521e7f19b0140819e3684ccf2f630e298ad3",
+        "report_sha256": "c736eb2e38b39dcd09cf15ecd7bb31e1205c016ed69e7b95356de92a8907a87d",
+        "model_requests_rerun": 0,
+        "raw_record_bytes_changed": false
+      }
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2",
+      "passed": true,
+      "report": {
+        "model": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2",
+        "audit_version": 2,
+        "http200_responses_verified": 134,
+        "terminal_context_requests_verified": 3,
+        "output_stops_at_context_capacity": 5,
+        "max_actual_input_tokens": 62465,
+        "integrity_issues": [],
+        "context_flag_definition": "Pinned server-context.cpp lines2187-2194 sets truncated=true when generation reaches capacity with context shifting disabled. Full actual prompt and independent token-count equality above verify input preservation; the flag here signals stopped output, not shortened history.",
+        "adapter_auxiliary_prompt_count_mismatches": 134,
+        "telemetry_note": "Transformers apply_chat_template(tokenize=True) returned a mapping; len(mapping) was2 in the auxiliary adapter field. This did not modify inputs or native usage. The65536 per-slot ceiling and9-slot shared KV allocation enforce capacity independently. Use raw native usage.prompt_tokens (independently verified here), not serving_adapter.rendered_prompt_tokens, for context analysis. No original record is edited.",
+        "seconds": 4.953872088997741
+      },
+      "provenance": {
+        "audit_source_sha256": "785f4d7b1f34b8922a4ac35a2c5f521e7f19b0140819e3684ccf2f630e298ad3",
+        "report_sha256": "ab8d35681253513224b6c9b285db6183ca5e870f21390cfa258287ce451f6cd1",
+        "model_requests_rerun": 0,
+        "raw_record_bytes_changed": false
+      }
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3",
+      "passed": true,
+      "report": {
+        "model": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3",
+        "audit_version": 2,
+        "http200_responses_verified": 192,
+        "terminal_context_requests_verified": 0,
+        "output_stops_at_context_capacity": 0,
+        "max_actual_input_tokens": 30968,
+        "integrity_issues": [],
+        "context_flag_definition": "Pinned server-context.cpp lines2187-2194 sets truncated=true when generation reaches capacity with context shifting disabled. Full actual prompt and independent token-count equality above verify input preservation; the flag here signals stopped output, not shortened history.",
+        "adapter_auxiliary_prompt_count_mismatches": 192,
+        "telemetry_note": "Transformers apply_chat_template(tokenize=True) returned a mapping; len(mapping) was2 in the auxiliary adapter field. This did not modify inputs or native usage. The65536 per-slot ceiling and9-slot shared KV allocation enforce capacity independently. Use raw native usage.prompt_tokens (independently verified here), not serving_adapter.rendered_prompt_tokens, for context analysis. No original record is edited.",
+        "seconds": 28.587729078994016
+      },
+      "provenance": {
+        "audit_source_sha256": "785f4d7b1f34b8922a4ac35a2c5f521e7f19b0140819e3684ccf2f630e298ad3",
+        "report_sha256": "8272acea26fa341cbe4092027fd2e60f1f3839bed4e962217bd748bf463e07da",
+        "model_requests_rerun": 0,
+        "raw_record_bytes_changed": false
+      }
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4",
+      "passed": true,
+      "report": {
+        "model": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4",
+        "audit_version": 2,
+        "http200_responses_verified": 136,
+        "terminal_context_requests_verified": 4,
+        "output_stops_at_context_capacity": 12,
+        "max_actual_input_tokens": 65246,
+        "integrity_issues": [],
+        "context_flag_definition": "Pinned server-context.cpp lines2187-2194 sets truncated=true when generation reaches capacity with context shifting disabled. Full actual prompt and independent token-count equality above verify input preservation; the flag here signals stopped output, not shortened history.",
+        "adapter_auxiliary_prompt_count_mismatches": 136,
+        "telemetry_note": "Transformers apply_chat_template(tokenize=True) returned a mapping; len(mapping) was2 in the auxiliary adapter field. This did not modify inputs or native usage. The65536 per-slot ceiling and9-slot shared KV allocation enforce capacity independently. Use raw native usage.prompt_tokens (independently verified here), not serving_adapter.rendered_prompt_tokens, for context analysis. No original record is edited.",
+        "seconds": 5.425477098004194
+      },
+      "provenance": {
+        "audit_source_sha256": "785f4d7b1f34b8922a4ac35a2c5f521e7f19b0140819e3684ccf2f630e298ad3",
+        "report_sha256": "fe4bd3d0960cb2017d2869bf106c43054517fb213dd9c61ce21c5cb57235e410",
+        "model_requests_rerun": 0,
+        "raw_record_bytes_changed": false
+      }
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5",
+      "passed": true,
+      "report": {
+        "model": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5",
+        "audit_version": 2,
+        "http200_responses_verified": 189,
+        "terminal_context_requests_verified": 0,
+        "output_stops_at_context_capacity": 0,
+        "max_actual_input_tokens": 45591,
+        "integrity_issues": [],
+        "context_flag_definition": "Pinned server-context.cpp lines2187-2194 sets truncated=true when generation reaches capacity with context shifting disabled. Full actual prompt and independent token-count equality above verify input preservation; the flag here signals stopped output, not shortened history.",
+        "adapter_auxiliary_prompt_count_mismatches": 189,
+        "telemetry_note": "Transformers apply_chat_template(tokenize=True) returned a mapping; len(mapping) was2 in the auxiliary adapter field. This did not modify inputs or native usage. The65536 per-slot ceiling and9-slot shared KV allocation enforce capacity independently. Use raw native usage.prompt_tokens (independently verified here), not serving_adapter.rendered_prompt_tokens, for context analysis. No original record is edited.",
+        "seconds": 4.7232330050028395
+      },
+      "provenance": {
+        "audit_source_sha256": "785f4d7b1f34b8922a4ac35a2c5f521e7f19b0140819e3684ccf2f630e298ad3",
+        "report_sha256": "8abed9575c44c2db48fe87848093401eecc195c0bc01f907f500665b196efe05",
+        "model_requests_rerun": 0,
+        "raw_record_bytes_changed": false
+      }
+    }
+  ],
+  "integrity_issues": 0,
+  "actual_inputs_verified": 817,
+  "raw_outputs_verified": 808
+}

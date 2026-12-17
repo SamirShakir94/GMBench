@@ -11,7 +11,7 @@ __pycache__/
 connection*.json
 
 # Preserve the five completed primary 4-bit models and separate caching experiment.
-# Other pilots and historical conditions remain local.
+# Other pilots and historical conditions remain local unless listed below.
 /runs/*
 !/runs/README.md
 !/runs/qwen35-2b-int4-thinking-recommended/
@@ -28,3 +28,30 @@ results/
 !/runs/**/*.log
 .DS_Store
 Thumbs.db
+
+# Temporary report renders
+/tmp/
+
+# Archived throughput measurements
+!/calibrations/**/*.log
+
+# Audited INT8 and Q2_K collections
+!/runs/gemma4-12b-awq-int8-thinking-prefix-v1/
+!/runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1/
+!/runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2/
+!/runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3/
+!/runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4/
+!/runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5/
+!/runs/gemma4-12b-q2k-thinking-prefix-v1/
+!/runs/gemma4-e4b-int8-thinking-prefix-v1/
+!/runs/gemma4-e4b-q2k-thinking-prefix-v1/
+!/runs/qwen35-2b-int8-thinking-prefix-v1/
+!/runs/qwen35-2b-q2k-thinking-prefix-v1/
+!/runs/qwen35-4b-int8-thinking-prefix-v1/
+!/runs/qwen35-4b-q2k-thinking-prefix-v1/
+!/runs/qwen35-4b-q2k-thinking-prefix-v1-shard1/
+!/runs/qwen35-4b-q2k-thinking-prefix-v1-shard2/
+!/runs/qwen35-4b-q2k-thinking-prefix-v1-shard3/
+!/runs/qwen35-4b-q2k-thinking-prefix-v1-shard4/
+!/runs/qwen35-9b-int8-thinking-prefix-v1/
+!/runs/qwen35-9b-q2k-thinking-prefix-v1/

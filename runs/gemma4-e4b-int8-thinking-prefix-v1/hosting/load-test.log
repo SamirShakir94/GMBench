@@ -1,0 +1,1 @@
+{"purpose": "Concurrent infrastructure load test; intentional 128-token limit, excluded from benchmark scores", "requests": 16, "target_concurrency": 16, "http_errors": 0, "elapsed_s": 9.117663441997138}

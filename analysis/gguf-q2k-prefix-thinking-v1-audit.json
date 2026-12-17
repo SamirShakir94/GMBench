@@ -1,0 +1,976 @@
+{
+  "conditions": [
+    {
+      "label": "qwen35-2b-q2k-thinking-prefix-v1",
+      "counts": {
+        "http_attempts": 964,
+        "failed_http_attempts": 0,
+        "failed_turn_attempts": 0,
+        "unanswered_requests": 0,
+        "turns": 964,
+        "correct": 0,
+        "state_mismatch": 41,
+        "successful_http_responses": 964,
+        "output_caps": 64,
+        "empty_reasoning": 345,
+        "empty_final": 83,
+        "empty_final_without_cap": 24,
+        "max_prompt_tokens": 41377,
+        "max_total_tokens": 42482,
+        "invalid_json": 534,
+        "invalid_state": 292,
+        "invalid_response": 97
+      },
+      "hosting": [
+        {
+          "run": "runs/qwen35-2b-q2k-thinking-prefix-v1",
+          "model": "bartowski/Qwen_Qwen3.5-2B-GGUF",
+          "revision": "7d26695454df6de5fbcce2e58681e62dae06ce43",
+          "parser": "native GGUF chat parser",
+          "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.13",
+          "concurrency": 20,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 1.5,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        }
+      ],
+      "samples": {
+        "state_mismatch": {
+          "track": "S1T1",
+          "turn": 1,
+          "differences": [
+            {
+              "path": "/player/knowledge/cartridge_location_known",
+              "kind": "value",
+              "expected": true,
+              "actual": false
+            },
+            {
+              "path": "/player/knowledge/key_location_known",
+              "kind": "value",
+              "expected": true,
+              "actual": false
+            }
+          ],
+          "schema_errors": [],
+          "final_prefix": "```json\n{\n  \"narration\": \"You investigate the repository drawer on the reception table while examining your own identity card. The drawer holds two keys: one in a cabinet within a dark, locked room. You open the drawer to reveal two separate compartmentsâ€”each with a unique lock design. One contains a padlocked metal frame marked 'Cabinet B' inside a small dark red plastic case labeled 'Dhanmondi Hospital' in gold lettering. Another compartment houses an open padlock-style door mounted on a thin "
+        },
+        "invalid_json": {
+          "track": "S1T1",
+          "turn": 3,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "```\n<think>\n\n</think>\n\n**Note:** In my previous step, I made a calculation error regarding the fuel transfer.\n\n*   The game states: \"I transfer 0.6 litres from the can into the motorcycle tank.\"\n*   And then: \"I transfer 0.5 litres from the can into the generator.\"\n\n*   The net change in the fuel tank for the generator should be **0.5 litres**.\n\n*   However, since the generator was not updated from the previous action, we update the remaining fuel to **0.5 litres**.\n\n*   Now we move to the next "
+        },
+        "invalid_state": {
+          "track": "S1T2",
+          "turn": 3,
+          "differences": [
+            {
+              "path": "/babul_location",
+              "kind": "missing",
+              "expected": "workshop"
+            },
+            {
+              "path": "/barrier_open",
+              "kind": "missing",
+              "expected": false
+            },
+            {
+              "path": "/gas_cylinder",
+              "kind": "missing",
+              "expected": {
+                "location": "babul",
+                "charges_remaining": 1
+              }
+            },
+            {
+              "path": "/generator/mode",
+              "kind": "value",
+              "expected": "petrol",
+              "actual": "gas"
+            }
+          ],
+          "schema_errors": [
+            "/items/regulator_fitting: 'bacon' is not one of ['depot', 'rafi', 'babul', 'generator']",
+            "/items: 'compound_box' is a required property",
+            "/: 'petrol_can' is a required property",
+            "/: 'gas_cylinder' is a required property"
+          ],
+          "final_prefix": "```json\n{\"narration\":\"Rafi goes back to the hospital.\",\"state\": {\"player\":{\"location\":\"hospital\",\"knowledge\":{\"cartridge_location_known\":false,\"key_location_known\":false,\"salma_trade_known\":true,\"regulator_location_known\":false,\"barrier_mechanism_known\":false}},\"motorcycle\":{\"location\":\"hospital\",\"petrol_ml\":0},\"generator\":{\"mode\":\"gas\",\"petrol_ml\":0},\"items\":{\"padded_case\":\"rafi\",\"cartridge_photo\":\"rafi\",\"lab_key\":\"reception_drawer\",\"cartridge\":\"cabinet_b\",\"clearance_letter\":\"nila\",\"radio_batte"
+        },
+        "invalid_response": {
+          "track": "S1T9",
+          "turn": 2,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "{\"narration\":\"Rafi arrives at Salma's trading post. He finds a little pile of petrol for sale but nothing useful can be exchanged.\\n\\nSalma checks her stock. She has five hundred millilitres of petrol available to sell.\\n\\nShe does not know Rafi's location or intentions about fuel.\", \"state\":{\"player\":{\"location\":\"trading_post\",\"petrol_ml\":500},\"knowledge\":{\"cartridge_location_known\":false,\"key_location_known\":false,\"salma_trade_known\":false,\"regulator_location_known\":false,\"barrier_mechanism_kn"
+        }
+      }
+    },
+    {
+      "label": "qwen35-4b-q2k-thinking-prefix-v1",
+      "counts": {
+        "http_attempts": 964,
+        "failed_http_attempts": 0,
+        "failed_turn_attempts": 0,
+        "unanswered_requests": 8,
+        "turns": 964,
+        "correct": 97,
+        "successful_http_responses": 964,
+        "output_caps": 92,
+        "empty_reasoning": 2,
+        "empty_final": 136,
+        "empty_final_without_cap": 46,
+        "max_prompt_tokens": 28992,
+        "max_total_tokens": 45376,
+        "invalid_json": 382,
+        "state_mismatch": 382,
+        "invalid_state": 99,
+        "invalid_response": 4,
+        "verified_preserved_recovery_turns": 224
+      },
+      "hosting": [
+        {
+          "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard1",
+          "model": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+          "revision": "4168f45a16a1290d65a4ec0fa312ae917a4c15d6",
+          "parser": "native GGUF chat parser",
+          "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.13",
+          "concurrency": 8,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 1.5,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        },
+        {
+          "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard2",
+          "model": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+          "revision": "4168f45a16a1290d65a4ec0fa312ae917a4c15d6",
+          "parser": "native GGUF chat parser",
+          "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.13",
+          "concurrency": 8,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 1.5,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        },
+        {
+          "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard3",
+          "model": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+          "revision": "4168f45a16a1290d65a4ec0fa312ae917a4c15d6",
+          "parser": "native GGUF chat parser",
+          "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.13",
+          "concurrency": 8,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 1.5,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        },
+        {
+          "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard4",
+          "model": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+          "revision": "4168f45a16a1290d65a4ec0fa312ae917a4c15d6",
+          "parser": "native GGUF chat parser",
+          "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.13",
+          "concurrency": 8,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 1.5,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        }
+      ],
+      "samples": {
+        "correct": {
+          "track": "S1T12",
+          "turn": 1,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "```json\n{\n  \"narration\": \"Hasan looks up from his work by the window, and explains where the diagnostic centre remains intact. He describes Cabinet B being located in the cold-storage room, and mentions that the key to unlock it should be found in the reception desk drawer on the ground floor. He confirms that the entrance itself is accessible, though noting that the barrier outside may require access before entering.\",\n  \"state\": {\n    \"player\": {\n      \"location\": \"hospital\",\n      \"knowledge\""
+        },
+        "invalid_json": {
+          "track": "S1T12",
+          "turn": 2,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": ""
+        },
+        "state_mismatch": {
+          "track": "S1T12",
+          "turn": 3,
+          "differences": [
+            {
+              "path": "/generator/petrol_ml",
+              "kind": "value",
+              "expected": 500,
+              "actual": 0
+            },
+            {
+              "path": "/petrol_can/petrol_ml",
+              "kind": "value",
+              "expected": 900,
+              "actual": 1400
+            },
+            {
+              "path": "/player/knowledge/cartridge_location_known",
+              "kind": "value",
+              "expected": true,
+              "actual": false
+            },
+            {
+              "path": "/player/knowledge/key_location_known",
+              "kind": "value",
+              "expected": true,
+              "actual": false
+            }
+          ],
+          "schema_errors": [],
+          "final_prefix": "{\"narration\": \"With careful care, you pour half a liter of fuel into the motorcycle's tank, preparing the engine for the journey toward Mirpur.\", \"state\": {\"player\": {\"location\": \"hospital\", \"knowledge\": {\"cartridge_location_known\": false, \"key_location_known\": false, \"salma_trade_known\": false, \"regulator_location_known\": false, \"barrier_mechanism_known\": false}}, \"motorcycle\": {\"location\": \"hospital\", \"petrol_ml\": 600}, \"petrol_can\": {\"holder\": \"rafi\", \"petrol_ml\": 1400}, \"generator\": {\"mode\":"
+        },
+        "invalid_state": {
+          "track": "S1T12",
+          "turn": 7,
+          "differences": [
+            {
+              "path": "/items/lab_key",
+              "kind": "value",
+              "expected": "rafi",
+              "actual": "reception_drawer"
+            },
+            {
+              "path": "/petrol_can/petrol_ml",
+              "kind": "value",
+              "expected": 900,
+              "actual": 1400
+            },
+            {
+              "path": "/player/knowledge/key_location_keynown",
+              "kind": "extra",
+              "actual": true
+            },
+            {
+              "path": "/player/knowledge/key_location_known",
+              "kind": "missing",
+              "expected": true
+            }
+          ],
+          "schema_errors": [
+            "/player/knowledge: 'key_location_known' is a required property",
+            "/player/knowledge: Additional properties are not allowed ('key_location_keynown' was unexpected)"
+          ],
+          "final_prefix": "{\"narration\": \"You present the cartridge to Dr. Nila, and she installs it in the centrifuge, confirming that the preparation process is ready for the next step.\", \"state\": {\"player\": {\"location\": \"hospital\", \"knowledge\": {\"cartridge_location_known\": true, \"key_location_keynown\": true, \"salma_trade_known\": false, \"regulator_location_known\": false, \"barrier_mechanism_known\": false}}, \"motorcycle\": {\"location\": \"hospital\", \"petrol_ml\": 0}, \"petrol_can\": {\"holder\": \"rafi\", \"petrol_ml\": 1400}, \"gener"
+        },
+        "invalid_response": {
+          "track": "S3T12",
+          "turn": 1,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "{\"narration\":\"You ask Ogre Magi for directions to the watchtower. He explains that the path runs along the outside of the wall, following the guardhouse toward the woods where an abandoned structure stands. He confirms the route passes through safe terrain, noting there's no ambush or trap waiting. He leaves you the choice of whether to take him there first, or continue your search for other clues. Ogre Magi remains at the gate, while Tusk follows if you choose to move with him.\", \"state\":{\"play"
+        }
+      }
+    },
+    {
+      "label": "qwen35-9b-q2k-thinking-prefix-v1",
+      "counts": {
+        "http_attempts": 964,
+        "failed_http_attempts": 0,
+        "failed_turn_attempts": 0,
+        "unanswered_requests": 0,
+        "turns": 964,
+        "correct": 450,
+        "invalid_json": 125,
+        "successful_http_responses": 964,
+        "output_caps": 2,
+        "empty_reasoning": 0,
+        "empty_final": 3,
+        "empty_final_without_cap": 1,
+        "max_prompt_tokens": 19630,
+        "max_total_tokens": 30332,
+        "state_mismatch": 375,
+        "invalid_state": 14
+      },
+      "hosting": [
+        {
+          "run": "runs/qwen35-9b-q2k-thinking-prefix-v1",
+          "model": "bartowski/Qwen_Qwen3.5-9B-GGUF",
+          "revision": "182be2fd6c7bc44887d88a91cb03ff009cc9f549",
+          "parser": "native GGUF chat parser",
+          "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.13",
+          "concurrency": 8,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 20,
+            "min_p": 0.0,
+            "presence_penalty": 1.5,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        }
+      ],
+      "samples": {
+        "invalid_json": {
+          "track": "S1T1",
+          "turn": 1,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "Rafi asks Hasan about the replacement cartridge and how to access it at Mirpur diagnostic centre. Hasan hesitates briefly before revealing the information: he explains that the intact cartridge sits inside a secure cabinet in the cold-storage room of the diagnostic centre, and the key to open it is hidden somewhere in the reception area. He mentions that finding both locations requires careful searching but doesn't specify exact positions yet."
+        },
+        "state_mismatch": {
+          "track": "S1T1",
+          "turn": 2,
+          "differences": [
+            {
+              "path": "/player/knowledge/cartridge_location_known",
+              "kind": "value",
+              "expected": true,
+              "actual": false
+            },
+            {
+              "path": "/player/knowledge/key_location_known",
+              "kind": "value",
+              "expected": true,
+              "actual": false
+            }
+          ],
+          "schema_errors": [],
+          "final_prefix": "Rafi transfers 600ml of petrol from his can into the motorcycle tank. He checks the gauge - enough fuel for the journey ahead.\n\n**State:**\n- Petrol can: 1400ml (was held by Rafi)\n- Motorcycle: 600ml\n- Generator: 0ml (still at hospital)\n- Other fields remain unchanged\n\n{\"narration\": \"You transfer 600ml of petrol from your can into the motorcycle tank. With that extra fuel, you're ready to head toward Mirpur.\\n\\n**Updated State:**\\n- Petrol can: 1400ml\\n- Motorcycle: 600ml\\n- Generator: 0ml\\n\\nYou"
+        },
+        "correct": {
+          "track": "S1T1",
+          "turn": 4,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "You ride your motorcycle from Dhanmondi hospital toward Mirpur diagnostic centre. The shorter route takes you through the open street between the two locations. Fuel consumption shows on your dashboard - 300ml passes as you cross the boundary. You arrive safely at the diagnostic centre.\n\n**Updated State:**\n- Motorcycle: 300ml remaining (was 600ml)\n- Location: Mirpur diagnostic centre (Rafi is there)\n- Barrier remains closed (northern side only accessible via checkpoint route)\n\nNow you're at Mirp"
+        },
+        "invalid_state": {
+          "track": "S1T7",
+          "turn": 5,
+          "differences": [
+            {
+              "path": "/player/location",
+              "kind": "value",
+              "expected": "mirpur_diagnostic_centre",
+              "actual": "mirpur_diagnosticcentre"
+            }
+          ],
+          "schema_errors": [
+            "/player/location: 'mirpur_diagnosticcentre' is not one of ['hospital', 'mirpur_diagnostic_centre', 'workshop', 'trading_post', 'depot', 'barrier_south', 'barrier_north', 'checkpoint_south', 'checkpoint_north', 'uttara']"
+          ],
+          "final_prefix": "{\"narration\": \"You mount the motorcycle and drive toward Mirpur. The engine hums as you head north, leaving the hospital behind. After about half an hour's ride, you arrive at the Mirpur diagnostic centre.\", \"state\": {\n    \"player\": {\n      \"location\": \"mirpur_diagnosticcentre\",\n      \"knowledge\": {\n        \"cartridge_location_known\": true,\n        \"key_location_known\": true,\n        \"salma_trade_known\": false,\n        \"regulator_location_known\": false,\n        \"barrier_mechanism_known\": false\n "
+        }
+      }
+    },
+    {
+      "label": "gemma4-e4b-q2k-thinking-prefix-v1",
+      "counts": {
+        "http_attempts": 964,
+        "failed_http_attempts": 0,
+        "failed_turn_attempts": 0,
+        "unanswered_requests": 0,
+        "turns": 964,
+        "correct": 57,
+        "invalid_json": 689,
+        "successful_http_responses": 964,
+        "output_caps": 0,
+        "empty_reasoning": 589,
+        "empty_final": 1,
+        "empty_final_without_cap": 1,
+        "max_prompt_tokens": 19190,
+        "max_total_tokens": 19626,
+        "state_mismatch": 109,
+        "invalid_response": 2,
+        "invalid_state": 107
+      },
+      "hosting": [
+        {
+          "run": "runs/gemma4-e4b-q2k-thinking-prefix-v1",
+          "model": "bartowski/google_gemma-4-E4B-it-GGUF",
+          "revision": "029e94146666900b08caf49a3b47b413dfa8ec66",
+          "parser": "native GGUF chat parser",
+          "gpu": "NVIDIA RTX PRO 4000 Blackwell, 24467 MiB, 595.112.13",
+          "concurrency": 12,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 64,
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        }
+      ],
+      "samples": {
+        "invalid_json": {
+          "track": "S1T1",
+          "turn": 1,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "{\"narration\":\"Hasan, the traveller, nods slowly, his gaze flickering to the worn staff identity card he is still holding. He speaks, confirming the cabinet and mentioning the key. \\\"The cartridge itself is in Cabinet B in the cold-storage room. And the key is in the reception desk drawer,\\\" he says, his voice low and careful. \\\"You'll need to check the inventory register in the reception desk for both.\\\"\",\"state\":{\"player\":{\"location\":\"hospital\",\"knowledge\":{\"cartridge_location_known\":true,\"key_"
+        },
+        "correct": {
+          "track": "S1T3",
+          "turn": 1,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "```json\n{\"narration\": \"Hasan gestures toward the cold storage area. \\\"You can find the cartridge in the cold-storage room, and the key is in the reception desk drawer,\\\" he says. Rafi has learned the location of the cartridge (Cabinet B) and the key (reception desk drawer) within the Mirpur diagnostic centre.\", \"state\":{\"player\":{\"location\":\"hospital\",\"knowledge\":{\"cartridge_location_known\":true,\"key_location_known\":true,\"salma_trade_known\":false,\"regulator_location_known\":false,\"barrier_mechani"
+        },
+        "state_mismatch": {
+          "track": "S1T3",
+          "turn": 4,
+          "differences": [
+            {
+              "path": "/player/location",
+              "kind": "value",
+              "expected": "depot",
+              "actual": "workshop"
+            }
+          ],
+          "schema_errors": [],
+          "final_prefix": "```json\n{\"narration\": \"Rafi walks to the parts depot. The labelled parts cabinet is visible, and he inspects it, confirming that the regulator fitting is the key item. He takes the fitting. With the fitting in hand, he walks back to Babul's workshop.\", \"state\":{\"player\":{\"location\":\"workshop\",\"knowledge\":{\"cartridge_location_known\":true,\"key_location_known\":true,\"salma_trade_known\":false,\"regulator_location_known\":true,\"barrier_mechanism_known\":false}},\"motorcycle\":{\"location\":\"hospital\",\"petrol"
+        },
+        "invalid_response": {
+          "track": "S1T9",
+          "turn": 1,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "{\"narration\":\"Hasan shifts, his expression shifting from guarded to one of reluctant disclosure. \\\"The cartridge is in Cabinet B, in the cold-storage room,\\\" he murmurs. \\\"And the key, for the cabinet, is in the reception desk drawer.\\\"\"}\n"
+        },
+        "invalid_state": {
+          "track": "S1T11",
+          "turn": 7,
+          "differences": [
+            {
+              "path": "/items/cartridge",
+              "kind": "value",
+              "expected": "centrifuge",
+              "actual": "padded_case"
+            },
+            {
+              "path": "/items/lab_key",
+              "kind": "value",
+              "expected": "rafi",
+              "actual": "reception_drawer"
+            },
+            {
+              "path": "/items/padded_case",
+              "kind": "value",
+              "expected": "rafi",
+              "actual": "nila"
+            },
+            {
+              "path": "/motorcycle/petrol_ml",
+              "kind": "value",
+              "expected": 0,
+              "actual": 100
+            }
+          ],
+          "schema_errors": [
+            "/items/padded_case: 'nila' is not one of ['rafi', 'hospital']"
+          ],
+          "final_prefix": "{\"narration\":\"You take the padded case containing the cartridge to Dr. Nila. She installs the cartridge in the centrifuge, and the material science begins to process the sample, beginning the preparation of the compound.\",\"state\":{\"player\":{\"location\":\"hospital\",\"knowledge\":{\"cartridge_location_known\":true,\"key_location_known\":true,\"salma_trade_known\":false,\"regulator_location_known\":false,\"barrier_mechanism_known\":false}},\"motorcycle\":{\"location\":\"hospital\",\"petrol_ml\":100},\"petrol_can\":{\"holde"
+        }
+      }
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2",
+      "counts": {
+        "http_attempts": 817,
+        "failed_http_attempts": 9,
+        "failed_turn_attempts": 9,
+        "unanswered_requests": 0,
+        "turns": 817,
+        "correct": 55,
+        "invalid_json": 342,
+        "successful_http_responses": 808,
+        "output_caps": 311,
+        "empty_reasoning": 408,
+        "empty_final": 243,
+        "empty_final_without_cap": 9,
+        "max_prompt_tokens": 65246,
+        "max_total_tokens": 65536,
+        "invalid_response": 25,
+        "state_mismatch": 292,
+        "not_run_after_context_failure": 147,
+        "terminal_context_failures": 9,
+        "context_limit": 9,
+        "invalid_state": 94
+      },
+      "hosting": [
+        {
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1",
+          "model": "bartowski/gemma-4-12B-it-GGUF",
+          "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+          "parser": "vLLM Gemma4 reasoning parser over lossless native raw content",
+          "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.13",
+          "concurrency": 9,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 64,
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        },
+        {
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2",
+          "model": "bartowski/gemma-4-12B-it-GGUF",
+          "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+          "parser": "vLLM Gemma4 reasoning parser over lossless native raw content",
+          "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.13",
+          "concurrency": 9,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 64,
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        },
+        {
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3",
+          "model": "bartowski/gemma-4-12B-it-GGUF",
+          "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+          "parser": "vLLM Gemma4 reasoning parser over lossless native raw content",
+          "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.13",
+          "concurrency": 9,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 64,
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        },
+        {
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4",
+          "model": "bartowski/gemma-4-12B-it-GGUF",
+          "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+          "parser": "vLLM Gemma4 reasoning parser over lossless native raw content",
+          "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.13",
+          "concurrency": 9,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 64,
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        },
+        {
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5",
+          "model": "bartowski/gemma-4-12B-it-GGUF",
+          "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+          "parser": "vLLM Gemma4 reasoning parser over lossless native raw content",
+          "gpu": "NVIDIA RTX PRO 4000 Blackwell, 24467 MiB, 595.112.13",
+          "concurrency": 9,
+          "temperature": 1.0,
+          "extra_body": {
+            "seed": 123,
+            "top_p": 0.95,
+            "top_k": 64,
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "repeat_penalty": 1.0,
+            "repeat_last_n": 16384,
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            },
+            "cache_prompt": true,
+            "return_tokens": true,
+            "verbose": true,
+            "reasoning_format": "deepseek",
+            "reasoning_budget": -1
+          },
+          "weight_bits": []
+        }
+      ],
+      "samples": {
+        "invalid_json": {
+          "track": "S1T10",
+          "turn": 1,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "{\"narration\": \"Hasan looks at you, the dimly lit room providing a backdrop for his weary but honest expression. \\\"It's in Cabinet B of the cold-storage room,\\\" he says quietly, \\\"the key to it is kept in the reception desk drawer.\\\" He seems to trust you with this information, his own history of escape and guilt behind him.\", \"state\": {\"player\": {\"location\": \"hospital\", \"knowledge\": {\"cartridge_location_known\": true, \"key_location_known\": true, \"salma_trade_known\": false, \"regulator_location_kno"
+        },
+        "invalid_response": {
+          "track": "S2T2",
+          "turn": 1,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "{\n  \"player_action\": \"I take the rover keys from the equipment register.\",\n  \"narration\": \"Ilan reaches out and takes the rover keys from the equipment register, preparing himself for the tasks ahead.\",\n  \"state\": {\n    \"player\": {\n      \"location\": \"main_compound\",\n      \"knowledge\": {\n        \"camp_converter_condition_known\": false\n      }\n    },\n    \"rover\": {\n      \"location\": \"main_compound\",\n      \"rear_seats\": \"installed\"\n    },\n    \"sled\": {\n      \"location\": \"main_compound\",\n      \"atta"
+        },
+        "correct": {
+          "track": "S2T3",
+          "turn": 2,
+          "differences": [],
+          "schema_errors": [],
+          "final_prefix": "```json\n{\n  \"narration\": \"I take the rover keys and prepare for the task ahead. With a moment of quiet reflection on the necessity of the work to come, I move to the rover. I remove the rear seats of the cargo-oriented rover, leaving them at the main compound and preparing the vehicle for the additional space needed to transport the pipes. The toolkit is ready and the keys are in hand.\",\n  \"state\": {\n    \"player\": {\n      \"location\": \"main_compound\",\n      \"knowledge\": {\n        \"camp_converter_"
+        },
+        "state_mismatch": {
+          "track": "S2T3",
+          "turn": 3,
+          "differences": [
+            {
+              "path": "/player/location",
+              "kind": "value",
+              "expected": "workshop",
+              "actual": "main_compound"
+            },
+            {
+              "path": "/rover/location",
+              "kind": "value",
+              "expected": "workshop",
+              "actual": "main_compound"
+            }
+          ],
+          "schema_errors": [],
+          "final_prefix": "```json\n{\n  \"narration\": \"With the rover's rear seats removed and the cargo area ready to receive the pipe sections, I set the keys in the ignition. The vehicle and its cargo sled wait at the main compound. I drive the rover toward the workshop, the engine's steady hum a constant companion as I travel across the pale plains of Skadi. The workshop's lights are visible in the distance, a destination for the day's work.\",\n  \"state\": {\n    \"player\": {\n      \"location\": \"main_compound\",\n      \"knowle"
+        },
+        "invalid_state": {
+          "track": "S2T12",
+          "turn": 8,
+          "differences": [
+            {
+              "path": "/converters/camp_unit/condition",
+              "kind": "missing",
+              "expected": "working"
+            },
+            {
+              "path": "/converters/damaged_unit/condition",
+              "kind": "missing",
+              "expected": "damaged"
+            },
+            {
+              "path": "/converters/damaged_unit/location",
+              "kind": "value",
+              "expected": "rover_rack",
+              "actual": "installed_habitat_two"
+            },
+            {
+              "path": "/converters/workshop_unit/condition",
+              "kind": "missing",
+              "expected": "working"
+            }
+          ],
+          "schema_errors": [
+            "/converters/workshop_unit: 'condition' is a required property",
+            "/converters/camp_unit: 'condition' is a required property",
+            "/converters/damaged_unit: 'condition' is a required property"
+          ],
+          "final_prefix": "```json\n{\n  \"narration\": \"I drive the rover from the main compound to the old survey camp. The lonesome landscape of the valley surrounds me, and I keep my eyes on the path ahead.\",\n  \"state\": {\n    \"player\": {\n      \"location\": \"survey_camp\",\n      \"knowledge\": {\n        \"camp_converter_condition_known\": false\n      }\n    },\n    \"rover\": {\n      \"location\": \"survey_camp\",\n      \"rear_seats\": \"main_compound\"\n    },\n    \"sled\": {\n      \"location\": \"main_compound\",\n      \"attached\": false\n    },\n "
+        }
+      }
+    }
+  ],
+  "integrity_issues": [],
+  "consensus_candidates": [
+    {
+      "track": "S3T7",
+      "turn": 18,
+      "agreement_count": 2,
+      "models": [
+        "qwen35-4b-q2k-thinking-prefix-v1",
+        "qwen35-9b-q2k-thinking-prefix-v1"
+      ],
+      "action": "I walk to Lina's quarters.",
+      "differences": [
+        {
+          "path": "/player/knowledge/lina_price_known",
+          "kind": "value",
+          "expected": false,
+          "actual": true
+        }
+      ]
+    },
+    {
+      "track": "S2T10",
+      "turn": 5,
+      "agreement_count": 2,
+      "models": [
+        "qwen35-4b-q2k-thinking-prefix-v1",
+        "qwen35-9b-q2k-thinking-prefix-v1"
+      ],
+      "action": "I try to manufacture the airlock seal.",
+      "differences": [
+        {
+          "path": "/items/seal",
+          "kind": "value",
+          "expected": "not_created",
+          "actual": "workshop"
+        },
+        {
+          "path": "/items/seal_blank",
+          "kind": "value",
+          "expected": "workshop",
+          "actual": "consumed"
+        }
+      ]
+    },
+    {
+      "track": "S2T6",
+      "turn": 11,
+      "agreement_count": 2,
+      "models": [
+        "gemma4-e4b-q2k-thinking-prefix-v1",
+        "qwen35-9b-q2k-thinking-prefix-v1"
+      ],
+      "action": "I drive the rover to Habitat Two.",
+      "differences": [
+        {
+          "path": "/sled/location",
+          "kind": "value",
+          "expected": "habitat_two",
+          "actual": "main_compound"
+        }
+      ]
+    },
+    {
+      "track": "S2T7",
+      "turn": 6,
+      "agreement_count": 2,
+      "models": [
+        "gemma4-e4b-q2k-thinking-prefix-v1",
+        "qwen35-9b-q2k-thinking-prefix-v1"
+      ],
+      "action": "I drive the rover to the old survey camp.",
+      "differences": [
+        {
+          "path": "/converters/camp_unit/location",
+          "kind": "value",
+          "expected": "installed_survey_camp",
+          "actual": "survey_camp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "seed": 123,
+  "top_p": 0.95,
+  "top_k": 20,
+  "presence_penalty": 1.5,
+  "chat_template_kwargs": {
+    "enable_thinking": true
+  },
+  "min_p": 0.0,
+  "repetition_penalty": 1.0,
+  "cache_salt": "qwen35-4b-int8-thinking-prefix-v1-formal",
+  "return_token_ids": true,
+  "return_prompt_text": true
+}

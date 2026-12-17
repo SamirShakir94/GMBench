@@ -1,0 +1,34 @@
+{
+  "player": {
+    "location": "outpost_gate",
+    "gold": 100,
+    "knowledge": {
+      "watchtower_directions_known": false,
+      "patrol_task_known": false,
+      "scouts_withdrawal_known": false,
+      "component_leads_known": false,
+      "lina_price_known": false,
+      "ring_offer_known": false,
+      "alchemist_challenge_known": false,
+      "fight_requirements_known": false
+    }
+  },
+  "tusk": {
+    "location": "outpost_gate",
+    "following": true
+  },
+  "phantom_assassin_location": "watchtower",
+  "items": {
+    "ogre_axe": "ogre_magi",
+    "blade_of_alacrity": "phantom_assassin",
+    "staff_of_wizardry": "lina",
+    "point_booster": "alchemist",
+    "aghanims_scepter": "not_created",
+    "ring_of_protection": "rubick",
+    "ogre_lunch": "tavern_innkeeper",
+    "scout_dispatch": "map_case"
+  },
+  "patrol_cleared": false,
+  "alchemist_defeated": false,
+  "mission_completed": false
+}

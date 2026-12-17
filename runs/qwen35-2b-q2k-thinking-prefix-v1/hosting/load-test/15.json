@@ -1,0 +1,221 @@
+{
+  "index": 15,
+  "request": {
+    "model": "qwen35-2b-q2k-thinking",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant."
+      },
+      {
+        "role": "user",
+        "content": "Calculate 18 plus 2. Give a short answer."
+      }
+    ],
+    "temperature": 1.0,
+    "max_tokens": 128,
+    "seed": 123,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 1.5,
+    "frequency_penalty": 0.0,
+    "repeat_penalty": 1.0,
+    "repeat_last_n": 16384,
+    "samplers": [
+      "penalties",
+      "temperature",
+      "top_k",
+      "top_p"
+    ],
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "cache_prompt": true,
+    "return_tokens": true,
+    "verbose": true,
+    "reasoning_format": "deepseek",
+    "reasoning_budget": -1
+  },
+  "http_status": 200,
+  "elapsed_s": 3.0473040040014894,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "20",
+          "reasoning_content": "The user is asking me to calculate 18 plus 2 and wants a short answer.\n\n18 + 2 = 20\nThis is straightforward addition. The answer is 20."
+        }
+      }
+    ],
+    "created": 1796900404,
+    "model": "qwen35-2b-q2k-thinking",
+    "system_fingerprint": "b0-unknown",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 34,
+      "total_tokens": 82,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-3TgoKSH39jqVWNu5RHdkcZxEXnkLOWtM",
+    "__verbose": {
+      "index": 0,
+      "content": "The user is asking me to calculate 18 plus 2 and wants a short answer.\n\n18 + 2 = 20\nThis is straightforward addition. The answer is 20.\n</think> 20",
+      "tokens": [
+        760,
+        1156,
+        369,
+        9859,
+        728,
+        310,
+        10724,
+        220,
+        16,
+        23,
+        5346,
+        220,
+        17,
+        321,
+        6587,
+        264,
+        2716,
+        4087,
+        13,
+        271,
+        16,
+        23,
+        478,
+        220,
+        17,
+        283,
+        220,
+        17,
+        15,
+        198,
+        1919,
+        369,
+        29350,
+        5089,
+        13,
+        561,
+        4087,
+        369,
+        220,
+        17,
+        15,
+        13,
+        198,
+        248069,
+        220,
+        17,
+        15,
+        248046
+      ],
+      "id_slot": 13,
+      "stop": true,
+      "model": "qwen35-2b-q2k-thinking",
+      "tokens_predicted": 48,
+      "tokens_evaluated": 34,
+      "generation_settings": {
+        "seed": 123,
+        "temperature": 1.0,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 20,
+        "top_p": 0.949999988079071,
+        "min_p": 0.0,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 16384,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 1.5,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "dry_sequence_breakers": [
+          "\n",
+          ":",
+          "\"",
+          "*"
+        ],
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "stop": [],
+        "max_tokens": 128,
+        "n_predict": 128,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "logit_bias": [],
+        "n_probs": 0,
+        "min_keep": 0,
+        "grammar": "",
+        "grammar_lazy": false,
+        "grammar_triggers": [],
+        "preserved_tokens": [
+          248058,
+          248059,
+          248068,
+          248069
+        ],
+        "chat_format": "peg-native",
+        "reasoning_format": "deepseek",
+        "reasoning_in_content": false,
+        "generation_prompt": "<|im_start|>assistant\n<think>\n",
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nCalculate 18 plus 2. Give a short answer.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+      "has_new_line": true,
+      "truncated": false,
+      "stop_type": "eos",
+      "stopping_word": "",
+      "tokens_cached": 81,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 34,
+        "prompt_ms": 671.132,
+        "prompt_per_token_ms": 19.739176470588234,
+        "prompt_per_second": 50.660674800188346,
+        "predicted_n": 48,
+        "predicted_ms": 1634.703,
+        "predicted_per_token_ms": 34.78091489361702,
+        "predicted_per_second": 28.751400101425155
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 34,
+      "prompt_ms": 671.132,
+      "prompt_per_token_ms": 19.739176470588234,
+      "prompt_per_second": 50.660674800188346,
+      "predicted_n": 48,
+      "predicted_ms": 1634.703,
+      "predicted_per_token_ms": 34.78091489361702,
+      "predicted_per_second": 28.751400101425155
+    }
+  }
+}

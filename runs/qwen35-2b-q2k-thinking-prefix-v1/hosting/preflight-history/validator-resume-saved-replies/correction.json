@@ -1,0 +1,4 @@
+{
+  "reason": "Verbose Gemma input includes the automatic BOS and equals the frozen HF prompt exactly. A cache-enabled engine need not hit on every request (one Qwen2B request chose a fresh slot); require actual cache hits per model, not on every second turn. Resume existing HTTP200 responses verbatim, without resampling. No formal run exists.",
+  "new_pilot_sha256": "1efee43d2a8075617715efd38f5382e1bb572f0c29953ca50e86abdf0b058da8"
+}

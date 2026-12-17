@@ -1,0 +1,1 @@
+Use audited_reasoning_tokens for this deployment. vLLM 0.32 reports zero for reasoning whose opening <think> is prefilled in the prompt. Counts here use original generated token IDs and the rendered prompt, excluding thinking marker tokens. Raw API responses, original usage and scores are unchanged. Join by request_id (and attempt), selecting the response used in turns.jsonl.

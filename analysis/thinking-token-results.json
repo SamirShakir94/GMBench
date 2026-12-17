@@ -1,0 +1,201 @@
+{
+  "definition": "Mean observable reasoning-token count per returned model response, including explicit zero counts and output-capped responses. Prefer the saved generated-token-ID audit when available, otherwise use explicit API reasoning usage. Never substitute zero for missing usage.",
+  "coverage_note": "Gemma 12B Q2_K has 808 returned replies; its 156 context-failure turns do not contribute fictional zero-token generations. Other conditions have 964 returned replies. Native marker-span counts exclude channel markers, channel labels and delimiter newlines in every block, including repeated malformed blocks. API counting conventions differ, so cross-backend values are approximate comparisons; total output tokens are the better measure of total generation work.",
+  "models": [
+    {
+      "model": "Qwen3.5 2B",
+      "condition": "4-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 3081934,
+      "mean_thinking_tokens_per_returned_response": 3197.026970954357,
+      "median_thinking_tokens_per_returned_response": 1009.5,
+      "zero_thinking_responses": 0,
+      "sources": {
+        "API-reported reasoning tokens": 964
+      }
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "condition": "4-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 293259,
+      "mean_thinking_tokens_per_returned_response": 304.21058091286307,
+      "median_thinking_tokens_per_returned_response": 210.5,
+      "zero_thinking_responses": 0,
+      "sources": {
+        "API-reported reasoning tokens": 964
+      }
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "condition": "4-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 342599,
+      "mean_thinking_tokens_per_returned_response": 355.39315352697093,
+      "median_thinking_tokens_per_returned_response": 217.0,
+      "zero_thinking_responses": 0,
+      "sources": {
+        "API-reported reasoning tokens": 964
+      }
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "condition": "4-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 112410,
+      "mean_thinking_tokens_per_returned_response": 116.60788381742739,
+      "median_thinking_tokens_per_returned_response": 99.0,
+      "zero_thinking_responses": 223,
+      "sources": {
+        "API-reported reasoning tokens": 964
+      }
+    },
+    {
+      "model": "Gemma 4 12B",
+      "condition": "4-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 466130,
+      "mean_thinking_tokens_per_returned_response": 483.5373443983402,
+      "median_thinking_tokens_per_returned_response": 324.0,
+      "zero_thinking_responses": 1,
+      "sources": {
+        "API-reported reasoning tokens": 964
+      }
+    },
+    {
+      "model": "Qwen3.5 2B",
+      "condition": "8-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 3515155,
+      "mean_thinking_tokens_per_returned_response": 3646.4263485477177,
+      "median_thinking_tokens_per_returned_response": 1857.5,
+      "zero_thinking_responses": 0,
+      "sources": {
+        "generated-token-ID audit": 964
+      }
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "condition": "8-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 362730,
+      "mean_thinking_tokens_per_returned_response": 376.2759336099585,
+      "median_thinking_tokens_per_returned_response": 244.5,
+      "zero_thinking_responses": 0,
+      "sources": {
+        "generated-token-ID audit": 964
+      }
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "condition": "8-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 351260,
+      "mean_thinking_tokens_per_returned_response": 364.37759336099583,
+      "median_thinking_tokens_per_returned_response": 203.0,
+      "zero_thinking_responses": 0,
+      "sources": {
+        "generated-token-ID audit": 964
+      }
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "condition": "8-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 95400,
+      "mean_thinking_tokens_per_returned_response": 98.96265560165975,
+      "median_thinking_tokens_per_returned_response": 83.5,
+      "zero_thinking_responses": 390,
+      "sources": {
+        "API-reported reasoning tokens": 964
+      }
+    },
+    {
+      "model": "Gemma 4 12B",
+      "condition": "8-bit",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 372166,
+      "mean_thinking_tokens_per_returned_response": 386.0643153526971,
+      "median_thinking_tokens_per_returned_response": 294.5,
+      "zero_thinking_responses": 0,
+      "sources": {
+        "API-reported reasoning tokens": 964
+      }
+    },
+    {
+      "model": "Qwen3.5 2B",
+      "condition": "Q2_K",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 1102018,
+      "mean_thinking_tokens_per_returned_response": 1143.1721991701245,
+      "median_thinking_tokens_per_returned_response": 44.5,
+      "zero_thinking_responses": 344,
+      "sources": {
+        "generated-token-ID audit": 964
+      }
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "condition": "Q2_K",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 2655384,
+      "mean_thinking_tokens_per_returned_response": 2754.5477178423234,
+      "median_thinking_tokens_per_returned_response": 649.0,
+      "zero_thinking_responses": 2,
+      "sources": {
+        "generated-token-ID audit": 964
+      }
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "condition": "Q2_K",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 356883,
+      "mean_thinking_tokens_per_returned_response": 370.21058091286307,
+      "median_thinking_tokens_per_returned_response": 172.0,
+      "zero_thinking_responses": 0,
+      "sources": {
+        "generated-token-ID audit": 964
+      }
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "condition": "Q2_K",
+      "returned_responses": 964,
+      "authored_turns": 964,
+      "total_thinking_tokens": 117621,
+      "mean_thinking_tokens_per_returned_response": 122.01348547717842,
+      "median_thinking_tokens_per_returned_response": 0.0,
+      "zero_thinking_responses": 589,
+      "sources": {
+        "generated-token-ID audit": 964
+      }
+    },
+    {
+      "model": "Gemma 4 12B",
+      "condition": "Q2_K",
+      "returned_responses": 808,
+      "authored_turns": 964,
+      "total_thinking_tokens": 2114375,
+      "mean_thinking_tokens_per_returned_response": 2616.8007425742576,
+      "median_thinking_tokens_per_returned_response": 0.0,
+      "zero_thinking_responses": 571,
+      "sources": {
+        "generated-token-ID audit": 808
+      }
+    }
+  ]
+}

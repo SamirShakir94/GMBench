@@ -1,0 +1,1293 @@
+{
+  "protocol": "gguf-q2k-prefix-thinking-v1",
+  "status": "complete",
+  "dataset_version": "1.6.0",
+  "runner_version": "0.3.0",
+  "expected_turns_per_model": 964,
+  "expected_tracks_per_model": 36,
+  "max_output_tokens": 16384,
+  "max_model_len": 65536,
+  "thinking": true,
+  "prefix_caching": true,
+  "seed": 123,
+  "backend": {
+    "name": "llama.cpp",
+    "release": "b12977",
+    "source_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+    "assets": [
+      {
+        "name": "cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz",
+        "size": 594373580,
+        "digest": "sha256:55bdcd57443b431f9397a7256dc9d292ceb9b001e452405be0d72662bc948964",
+        "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz"
+      },
+      {
+        "name": "llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz",
+        "size": 229754183,
+        "digest": "sha256:894a5a682bf6dd95782b2f3225da8eb042ec99dc1d934b0d6d8ac1088a2b9ef9",
+        "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz"
+      }
+    ]
+  },
+  "comparison_notes": [
+    "Q2_K is a 2-bit-class block quantization with scales and mixed-precision tensors, not uniform two-bit storage. Tensor types and effective bits per weight will be recorded.",
+    "GGUF/llama.cpp differs from compressed-tensors/vLLM. Differences cannot be attributed solely to bit width.",
+    "Gemma 12B four-bit baseline is QAT; the INT8 and Q2_K versions are post-training quantization of the instruction model.",
+    "Concurrency and cache implementation differ by backend; timing comparisons must account for this.",
+    "Gemma native templates reproduce the trailing system space inserted by vLLM. Thirty real pilot turns plus seven prior-input replays per model validate exact rendered inputs/token IDs; outputs also decode exactly from returned IDs.",
+    "Native output-only penalty history matches vLLM. Gemma generation stop IDs include 50 (tool-response handoff), 106 and 1 in the pinned Hugging Face generation configs.",
+    "Native APIs do not report a reasoning-token breakdown. Separate CSV audits derive marker-delimited spans from original output token IDs; raw API usage is preserved.",
+    "A separate six-turn native Q8 Gemma12B diagnostic scored6/6 after the Q2_K pilot scored0/6. Its raw records are retained under backend-control-q8; exclude it from full benchmark scores.",
+    "Qwen4B collection was redistributed across four GPUs using disjoint track ownership. All224 completed original answers were imported byte-for-byte; session hosting metadata identifies each request GPU. The retired partial parent is provenance only and excluded from pooled scores.",
+    "Final Gemma12B Q2_K uses lossless native content plus the installed vLLM Gemma4 reasoning parser, with tool parsing disabled. Raw native message, full text and token IDs are retained. Earlier337-response native PEG integration was retired in full after output-dependentHTTP500 discarded outputs; its raw artifacts remain forensics, excluded from scores.",
+    "The64K ceiling remains fixed for every condition. Per user instruction, a terminal context error counts as failure for that and all remaining turns of that track. No fabricated model replies, truncated history or capacity retries. Core summaries disclose incomplete response coverage; collection_status.json records terminal disposition and the denominator remains964.",
+    "Every final Gemma12B input, canonical native prompt-token count, raw generated token decode and vLLM reasoning split was independently verified. Its auxiliary adapter.rendered_prompt_tokens field is incorrectly2 due to a tokenizer mapping return type; it was never used by the runner or scores. Use usage.prompt_tokens for context analysis. Full input/output audit reports and source hashes are retained; original API bodies are unchanged."
+  ],
+  "models": [
+    {
+      "label": "qwen35-2b-q2k-thinking-prefix-v1",
+      "model": "bartowski/Qwen_Qwen3.5-2B-GGUF",
+      "revision": "7d26695454df6de5fbcce2e58681e62dae06ce43",
+      "base_model": "Qwen/Qwen3.5-2B",
+      "gguf": {
+        "name": "Qwen_Qwen3.5-2B-Q2_K.gguf",
+        "bytes": 1073515616,
+        "sha256": "0720eb3060cccd23fb2e1a8956cb948ce17ffd667ecce411f6b8cf9ff42bba00"
+      },
+      "pod_id": "xgbp3e2om4ng1u",
+      "concurrency": 20,
+      "served_model": "qwen35-2b-q2k-thinking",
+      "run": "runs/qwen35-2b-q2k-thinking-prefix-v1",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "presence_penalty": 1.5,
+      "template_path": "/workspace/benchmark/deployments/qwen35-2b-int8-thinking-prefix-v1/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/deployments/qwen35-2b-int8-thinking-prefix-v1/tokenizer",
+      "int8_label": "qwen35-2b-int8-thinking-prefix-v1",
+      "integration_validation": {
+        "model": "qwen35-2b-q2k-thinking-prefix-v1",
+        "passed": true,
+        "pilot_turns": [
+          {
+            "track": "S1T1",
+            "turn": 1,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 3758,
+            "cached_tokens": 0,
+            "output_tokens": 766,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S1T1",
+            "turn": 2,
+            "correct": 0,
+            "finish": "length",
+            "prompt_tokens": 4011,
+            "cached_tokens": 3754,
+            "output_tokens": 16384,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 1,
+            "correct": 0,
+            "finish": "length",
+            "prompt_tokens": 4031,
+            "cached_tokens": 0,
+            "output_tokens": 16384,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 2,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 4061,
+            "cached_tokens": 0,
+            "output_tokens": 552,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 1,
+            "correct": 0,
+            "finish": "length",
+            "prompt_tokens": 3681,
+            "cached_tokens": 0,
+            "output_tokens": 16384,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 2,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 3702,
+            "cached_tokens": 3677,
+            "output_tokens": 1133,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          }
+        ],
+        "target_concurrency": 20,
+        "observed_processing_peak": 20.0,
+        "configured_server_slots": 20,
+        "long_context_tokens": 48462,
+        "prior_vllm_rendered_text_and_token_ids_exact": [
+          "context-probe.json",
+          "pilot/S1T1-turn1.json",
+          "pilot/S1T1-turn2.json",
+          "pilot/S2T1-turn1.json",
+          "pilot/S2T1-turn2.json",
+          "pilot/S3T1-turn1.json",
+          "pilot/S3T1-turn2.json"
+        ],
+        "penalty_compatibility": {
+          "purpose": "Sampling infrastructure check, excluded from benchmark scores",
+          "first_generated_distribution_identical": true,
+          "second_generated_distribution_differs": true,
+          "all_requests_http_200": true
+        },
+        "source_hashes": {
+          "validate_q2k_preflight.py": "4cfcdc3f5bf9d7a185f3d5e9deaca5d1d83fd6f2c981b28c654e43dd7ee6f485",
+          "wait_q2k_preflight.py": "efa8a57edc9fe567e0eb1009a407773839da1970f002ee5677b1399e6a69cf70",
+          "q2k_penalty_probe.py": "80f357e4eb2b1f57e5479bc8123b3a59aaa9c19e7e4c13669eafc3bcadb1e796",
+          "q2k_context_probe.py": "281ff83da23406e2bdcf91202dd462215743be2fefd26eeabd1ff558cb0b9d73",
+          "q2k_load_probe.py": "d847246a4750e5988f380617b625b442281362b2a1674363a59fe6f70292d4c1",
+          "pilot_q2k.py": "1efee43d2a8075617715efd38f5382e1bb572f0c29953ca50e86abdf0b058da8"
+        },
+        "notes": [
+          "Gemma /apply-template omits automatic BOS; actual input includes the same BOS as vLLM. Its adapted template reproduces the space that vLLM inserts after system text.",
+          "Cache enabled with measured hits; a fresh-slot request can legitimately have zero reused tokens.",
+          "Completed unchanged raw pilot responses were reused when correcting validator assumptions, without resampling; earlier different-rendering Gemma probes are archived separately.",
+          "Processing peak is sampled every 0.5 seconds and can miss a brief maximum."
+        ]
+      },
+      "weight_layout": {
+        "stored_parameter_elements": 1942653248,
+        "file_effective_bits_per_stored_element": 4.420822365927448,
+        "tensor_counts_by_type": {
+          "F32": 176,
+          "Q6_K": 3,
+          "Q2_K": 85,
+          "Q4_K": 24,
+          "Q3_K": 30,
+          "Q8_0": 17
+        },
+        "parameter_elements_by_type": {
+          "F32": 1739072,
+          "Q6_K": 525336576,
+          "Q2_K": 757071872,
+          "Q4_K": 232783872,
+          "Q3_K": 327155712,
+          "Q8_0": 98566144
+        }
+      },
+      "actual_template_sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "formal_gate_released_at": "2026-12-10T11:19:50.161010+00:00",
+      "result": {
+        "label": "qwen35-2b-q2k-thinking-prefix-v1",
+        "correct_turns": 0,
+        "turns": 964,
+        "output_caps": 64,
+        "failed_http_attempts": 0,
+        "failed_infrastructure_http_attempts": 0,
+        "unanswered_interrupted_requests": 0,
+        "failed_turn_attempts": 0,
+        "successful_http_responses": 964,
+        "context_failure_turns": 0,
+        "terminal_context_tracks": 0,
+        "nonempty_reasoning_turns": 619,
+        "prompt_tokens": 8223355,
+        "completion_tokens": 1420847,
+        "api_reasoning_tokens": null,
+        "audited_reasoning_tokens": 1102018,
+        "cached_prompt_tokens": 7748440,
+        "turns_with_cache_hits": 944,
+        "max_prompt_tokens": 41377,
+        "mean_successful_turn_elapsed_s": 63.59787544943247,
+        "median_successful_turn_elapsed_s": 16.68466839499888,
+        "p95_successful_turn_elapsed_s": 550.184178096999,
+        "run": "runs/qwen35-2b-q2k-thinking-prefix-v1",
+        "runs": [
+          "runs/qwen35-2b-q2k-thinking-prefix-v1"
+        ],
+        "requested_output_cap_hits": 64,
+        "context_clipped_output_hits": 0,
+        "accuracy": 0.0,
+        "http_errors": 0,
+        "mean_turn_elapsed_s": 63.59787544943247,
+        "median_turn_elapsed_s": 16.68466839499888,
+        "p95_turn_elapsed_s": 550.184178096999,
+        "timing_scope": "Selected successful request, including HTTP retries within it. Earlier failed requests, migration/recovery downtime and aggregate GPU time remain separately recorded. Imported source sessions must be deduplicated by session_id for cost/throughput analysis."
+      }
+    },
+    {
+      "label": "qwen35-4b-q2k-thinking-prefix-v1",
+      "model": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+      "revision": "4168f45a16a1290d65a4ec0fa312ae917a4c15d6",
+      "base_model": "Qwen/Qwen3.5-4B",
+      "gguf": {
+        "name": "Qwen_Qwen3.5-4B-Q2_K.gguf",
+        "bytes": 2191779808,
+        "sha256": "8875934081d3b9b51b41de628e34d964a15d3fac5b5592baf2c01c5a04460c9a"
+      },
+      "pod_id": "3pco35fvdgbqai",
+      "concurrency": 8,
+      "served_model": "qwen35-4b-q2k-thinking",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "presence_penalty": 1.5,
+      "template_path": "/workspace/benchmark/deployments/qwen35-4b-int8-thinking-prefix-v1/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/deployments/qwen35-4b-int8-thinking-prefix-v1/tokenizer",
+      "int8_label": "qwen35-4b-int8-thinking-prefix-v1",
+      "integration_validation": {
+        "model": "qwen35-4b-q2k-thinking-prefix-v1",
+        "passed": true,
+        "pilot_turns": [
+          {
+            "track": "S1T1",
+            "turn": 1,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 3758,
+            "cached_tokens": 0,
+            "output_tokens": 2301,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S1T1",
+            "turn": 2,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 4106,
+            "cached_tokens": 3754,
+            "output_tokens": 3321,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 1,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 4031,
+            "cached_tokens": 0,
+            "output_tokens": 865,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 2,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 4504,
+            "cached_tokens": 4027,
+            "output_tokens": 2290,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 1,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 3681,
+            "cached_tokens": 0,
+            "output_tokens": 6694,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 2,
+            "correct": 0,
+            "finish": "length",
+            "prompt_tokens": 4056,
+            "cached_tokens": 3677,
+            "output_tokens": 16384,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          }
+        ],
+        "target_concurrency": 8,
+        "observed_processing_peak": 8.0,
+        "configured_server_slots": 8,
+        "long_context_tokens": 21241,
+        "prior_vllm_rendered_text_and_token_ids_exact": [
+          "context-probe.json",
+          "pilot/S1T1-turn1.json",
+          "pilot/S1T1-turn2.json",
+          "pilot/S2T1-turn1.json",
+          "pilot/S2T1-turn2.json",
+          "pilot/S3T1-turn1.json",
+          "pilot/S3T1-turn2.json"
+        ],
+        "penalty_compatibility": {
+          "purpose": "Sampling infrastructure check, excluded from benchmark scores",
+          "first_generated_distribution_identical": true,
+          "second_generated_distribution_differs": true,
+          "all_requests_http_200": true
+        },
+        "source_hashes": {
+          "validate_q2k_preflight.py": "4cfcdc3f5bf9d7a185f3d5e9deaca5d1d83fd6f2c981b28c654e43dd7ee6f485",
+          "wait_q2k_preflight.py": "efa8a57edc9fe567e0eb1009a407773839da1970f002ee5677b1399e6a69cf70",
+          "q2k_penalty_probe.py": "80f357e4eb2b1f57e5479bc8123b3a59aaa9c19e7e4c13669eafc3bcadb1e796",
+          "q2k_context_probe.py": "281ff83da23406e2bdcf91202dd462215743be2fefd26eeabd1ff558cb0b9d73",
+          "q2k_load_probe.py": "d847246a4750e5988f380617b625b442281362b2a1674363a59fe6f70292d4c1",
+          "pilot_q2k.py": "a5b5c85a9b31d4d22afb859fc8cacf11b3139b4b579d55592b94d0de2a508fdd"
+        },
+        "notes": [
+          "Gemma /apply-template omits automatic BOS; actual input includes the same BOS as vLLM. Its adapted template reproduces the space that vLLM inserts after system text.",
+          "Cache enabled with measured hits; a fresh-slot request can legitimately have zero reused tokens.",
+          "Completed unchanged raw pilot responses were reused when correcting validator assumptions, without resampling; earlier different-rendering Gemma probes are archived separately.",
+          "Processing peak is sampled every 0.5 seconds and can miss a brief maximum."
+        ]
+      },
+      "weight_layout": {
+        "stored_parameter_elements": 4326350848,
+        "file_effective_bits_per_stored_element": 4.052893322811715,
+        "tensor_counts_by_type": {
+          "F32": 232,
+          "Q6_K": 5,
+          "Q2_K": 112,
+          "Q4_K": 32,
+          "Q3_K": 40,
+          "Q8_0": 20
+        },
+        "parameter_elements_by_type": {
+          "F32": 4907008,
+          "Q6_K": 719585280,
+          "Q2_K": 1992294400,
+          "Q4_K": 524288000,
+          "Q3_K": 838860800,
+          "Q8_0": 246415360
+        }
+      },
+      "actual_template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "formal_gate_released_at": "2026-12-10T11:19:50.161010+00:00",
+      "retired_original_run": "runs/qwen35-4b-q2k-thinking-prefix-v1",
+      "shards": [
+        {
+          "label": "qwen35-4b-q2k-thinking-prefix-v1-shard1",
+          "pod_id": "3pco35fvdgbqai",
+          "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard1",
+          "tracks": [
+            "S1T12",
+            "S2T3",
+            "S2T11",
+            "S3T5",
+            "S3T7",
+            "S3T11",
+            "S3T12"
+          ],
+          "expected_turns": 200,
+          "imported_completed_turns": 15,
+          "remaining_turns_at_import": 185,
+          "concurrency": 8,
+          "archive_sha256": "dcbf4251defa2340b0e115f9e72749b5269627614401257f6ecf5defc2b28817",
+          "archive_bytes": 4149848
+        },
+        {
+          "label": "qwen35-4b-q2k-thinking-prefix-v1-shard2",
+          "pod_id": "xgbp3e2om4ng1u",
+          "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard2",
+          "tracks": [
+            "S1T1",
+            "S1T2",
+            "S1T5",
+            "S1T6",
+            "S1T7",
+            "S1T8",
+            "S1T9",
+            "S1T10",
+            "S2T1",
+            "S2T4",
+            "S2T9",
+            "S3T1",
+            "S3T6",
+            "S3T8"
+          ],
+          "expected_turns": 345,
+          "imported_completed_turns": 161,
+          "remaining_turns_at_import": 184,
+          "concurrency": 8,
+          "archive_sha256": "8e78607a5c4c19faa6c9e75c58d015a82383cdf3e02364c2f49f4b2faa4d71c7",
+          "archive_bytes": 7929000
+        },
+        {
+          "label": "qwen35-4b-q2k-thinking-prefix-v1-shard3",
+          "pod_id": "fk0r0vs5q3vhs3",
+          "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard3",
+          "tracks": [
+            "S1T3",
+            "S1T4",
+            "S2T7",
+            "S2T8",
+            "S2T12",
+            "S3T2",
+            "S3T3",
+            "S3T4"
+          ],
+          "expected_turns": 220,
+          "imported_completed_turns": 35,
+          "remaining_turns_at_import": 185,
+          "concurrency": 8,
+          "archive_sha256": "315458937768363d870c52bce3aef73d1087c64c505d8f6167695c7544228609",
+          "archive_bytes": 4850996
+        },
+        {
+          "label": "qwen35-4b-q2k-thinking-prefix-v1-shard4",
+          "pod_id": "72hc4sfoksel6j",
+          "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard4",
+          "tracks": [
+            "S1T11",
+            "S2T2",
+            "S2T5",
+            "S2T6",
+            "S2T10",
+            "S3T9",
+            "S3T10"
+          ],
+          "expected_turns": 199,
+          "imported_completed_turns": 13,
+          "remaining_turns_at_import": 186,
+          "concurrency": 8,
+          "archive_sha256": "e012b3a694827f5083d850cdca722eb14027661325d7f60064e393df828b12c1",
+          "archive_bytes": 4191589
+        }
+      ],
+      "track_redistribution": {
+        "preserved_completed_turns": 224,
+        "reason": "Reuse three completed-model GPUs to parallelize independent remaining tracks",
+        "policy": "Unique full-track ownership; retain all completed wrong and correct answers; no model answer resampling",
+        "host_cache_ram_mib_after": 1024,
+        "ctx_checkpoints_after": 2,
+        "actual_hosting_by_session": true
+      },
+      "result": {
+        "label": "qwen35-4b-q2k-thinking-prefix-v1",
+        "correct_turns": 97,
+        "turns": 964,
+        "output_caps": 92,
+        "failed_http_attempts": 0,
+        "failed_infrastructure_http_attempts": 0,
+        "unanswered_interrupted_requests": 8,
+        "failed_turn_attempts": 0,
+        "successful_http_responses": 964,
+        "context_failure_turns": 0,
+        "terminal_context_tracks": 0,
+        "nonempty_reasoning_turns": 962,
+        "prompt_tokens": 8603052,
+        "completion_tokens": 2952725,
+        "api_reasoning_tokens": null,
+        "audited_reasoning_tokens": 2655384,
+        "cached_prompt_tokens": 8100919,
+        "turns_with_cache_hits": 926,
+        "max_prompt_tokens": 28992,
+        "mean_successful_turn_elapsed_s": 80.22678250728849,
+        "median_successful_turn_elapsed_s": 23.496513625501393,
+        "p95_successful_turn_elapsed_s": 470.18157889999566,
+        "run": null,
+        "runs": [
+          "runs/qwen35-4b-q2k-thinking-prefix-v1-shard1",
+          "runs/qwen35-4b-q2k-thinking-prefix-v1-shard2",
+          "runs/qwen35-4b-q2k-thinking-prefix-v1-shard3",
+          "runs/qwen35-4b-q2k-thinking-prefix-v1-shard4"
+        ],
+        "requested_output_cap_hits": 92,
+        "context_clipped_output_hits": 0,
+        "accuracy": 0.10062240663900415,
+        "http_errors": 0,
+        "mean_turn_elapsed_s": 80.22678250728849,
+        "median_turn_elapsed_s": 23.496513625501393,
+        "p95_turn_elapsed_s": 470.18157889999566,
+        "timing_scope": "Selected successful request, including HTTP retries within it. Earlier failed requests, migration/recovery downtime and aggregate GPU time remain separately recorded. Imported source sessions must be deduplicated by session_id for cost/throughput analysis."
+      }
+    },
+    {
+      "label": "qwen35-9b-q2k-thinking-prefix-v1",
+      "model": "bartowski/Qwen_Qwen3.5-9B-GGUF",
+      "revision": "182be2fd6c7bc44887d88a91cb03ff009cc9f549",
+      "base_model": "Qwen/Qwen3.5-9B",
+      "gguf": {
+        "name": "Qwen_Qwen3.5-9B-Q2_K.gguf",
+        "bytes": 4322832416,
+        "sha256": "8c5a0b383c07703e256c92c169e5fe474d1379ec8bbb39944a4ca0f12c483160"
+      },
+      "pod_id": "fk0r0vs5q3vhs3",
+      "concurrency": 8,
+      "served_model": "qwen35-9b-q2k-thinking",
+      "run": "runs/qwen35-9b-q2k-thinking-prefix-v1",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "presence_penalty": 1.5,
+      "template_path": "/workspace/benchmark/deployments/qwen35-9b-int8-thinking-prefix-v1/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/deployments/qwen35-9b-int8-thinking-prefix-v1/tokenizer",
+      "int8_label": "qwen35-9b-int8-thinking-prefix-v1",
+      "integration_validation": {
+        "model": "qwen35-9b-q2k-thinking-prefix-v1",
+        "passed": true,
+        "pilot_turns": [
+          {
+            "track": "S1T1",
+            "turn": 1,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 3758,
+            "cached_tokens": 0,
+            "output_tokens": 581,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S1T1",
+            "turn": 2,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 4241,
+            "cached_tokens": 3754,
+            "output_tokens": 594,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 1,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 4031,
+            "cached_tokens": 0,
+            "output_tokens": 587,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 2,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 4509,
+            "cached_tokens": 4027,
+            "output_tokens": 683,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 1,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 3681,
+            "cached_tokens": 0,
+            "output_tokens": 549,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 2,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 3940,
+            "cached_tokens": 3677,
+            "output_tokens": 355,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          }
+        ],
+        "target_concurrency": 8,
+        "observed_processing_peak": 8.0,
+        "configured_server_slots": 8,
+        "long_context_tokens": 23081,
+        "prior_vllm_rendered_text_and_token_ids_exact": [
+          "context-probe.json",
+          "pilot/S1T1-turn1.json",
+          "pilot/S1T1-turn2.json",
+          "pilot/S2T1-turn1.json",
+          "pilot/S2T1-turn2.json",
+          "pilot/S3T1-turn1.json",
+          "pilot/S3T1-turn2.json"
+        ],
+        "penalty_compatibility": {
+          "purpose": "Sampling infrastructure check, excluded from benchmark scores",
+          "first_generated_distribution_identical": true,
+          "second_generated_distribution_differs": true,
+          "all_requests_http_200": true
+        },
+        "source_hashes": {
+          "validate_q2k_preflight.py": "4cfcdc3f5bf9d7a185f3d5e9deaca5d1d83fd6f2c981b28c654e43dd7ee6f485",
+          "wait_q2k_preflight.py": "efa8a57edc9fe567e0eb1009a407773839da1970f002ee5677b1399e6a69cf70",
+          "q2k_penalty_probe.py": "80f357e4eb2b1f57e5479bc8123b3a59aaa9c19e7e4c13669eafc3bcadb1e796",
+          "q2k_context_probe.py": "281ff83da23406e2bdcf91202dd462215743be2fefd26eeabd1ff558cb0b9d73",
+          "q2k_load_probe.py": "d847246a4750e5988f380617b625b442281362b2a1674363a59fe6f70292d4c1",
+          "pilot_q2k.py": "a5b5c85a9b31d4d22afb859fc8cacf11b3139b4b579d55592b94d0de2a508fdd"
+        },
+        "notes": [
+          "Gemma /apply-template omits automatic BOS; actual input includes the same BOS as vLLM. Its adapted template reproduces the space that vLLM inserts after system text.",
+          "Cache enabled with measured hits; a fresh-slot request can legitimately have zero reused tokens.",
+          "Completed unchanged raw pilot responses were reused when correcting validator assumptions, without resampling; earlier different-rendering Gemma probes are archived separately.",
+          "Processing peak is sampled every 0.5 seconds and can miss a brief maximum."
+        ]
+      },
+      "weight_layout": {
+        "stored_parameter_elements": 9197093888,
+        "file_effective_bits_per_stored_element": 3.7601724793874367,
+        "tensor_counts_by_type": {
+          "Q6_K": 5,
+          "F32": 232,
+          "Q2_K": 113,
+          "Q4_K": 32,
+          "Q3_K": 40,
+          "Q8_0": 20
+        },
+        "parameter_elements_by_type": {
+          "Q6_K": 1151336448,
+          "F32": 7373824,
+          "Q2_K": 5010096128,
+          "Q4_K": 838860800,
+          "Q3_K": 1744830464,
+          "Q8_0": 444596224
+        }
+      },
+      "actual_template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "formal_gate_released_at": "2026-12-10T11:19:50.161010+00:00",
+      "result": {
+        "label": "qwen35-9b-q2k-thinking-prefix-v1",
+        "correct_turns": 450,
+        "turns": 964,
+        "output_caps": 2,
+        "failed_http_attempts": 0,
+        "failed_infrastructure_http_attempts": 0,
+        "unanswered_interrupted_requests": 0,
+        "failed_turn_attempts": 0,
+        "successful_http_responses": 964,
+        "context_failure_turns": 0,
+        "terminal_context_tracks": 0,
+        "nonempty_reasoning_turns": 964,
+        "prompt_tokens": 8387074,
+        "completion_tokens": 683528,
+        "api_reasoning_tokens": null,
+        "audited_reasoning_tokens": 356883,
+        "cached_prompt_tokens": 7920697,
+        "turns_with_cache_hits": 956,
+        "max_prompt_tokens": 19630,
+        "mean_successful_turn_elapsed_s": 30.92756920367038,
+        "median_successful_turn_elapsed_s": 24.203204025005107,
+        "p95_successful_turn_elapsed_s": 61.35196827999607,
+        "run": "runs/qwen35-9b-q2k-thinking-prefix-v1",
+        "runs": [
+          "runs/qwen35-9b-q2k-thinking-prefix-v1"
+        ],
+        "requested_output_cap_hits": 2,
+        "context_clipped_output_hits": 0,
+        "accuracy": 0.46680497925311204,
+        "http_errors": 0,
+        "mean_turn_elapsed_s": 30.92756920367038,
+        "median_turn_elapsed_s": 24.203204025005107,
+        "p95_turn_elapsed_s": 61.35196827999607,
+        "timing_scope": "Selected successful request, including HTTP retries within it. Earlier failed requests, migration/recovery downtime and aggregate GPU time remain separately recorded. Imported source sessions must be deduplicated by session_id for cost/throughput analysis."
+      }
+    },
+    {
+      "label": "gemma4-e4b-q2k-thinking-prefix-v1",
+      "model": "bartowski/google_gemma-4-E4B-it-GGUF",
+      "revision": "029e94146666900b08caf49a3b47b413dfa8ec66",
+      "base_model": "google/gemma-4-E4B-it",
+      "gguf": {
+        "name": "google_gemma-4-E4B-it-Q2_K.gguf",
+        "bytes": 4458093024,
+        "sha256": "f4346a0965c793a99afd787d5f1c88afe8f75e6235ffcc35f043ed546c9d7bf4"
+      },
+      "pod_id": "72hc4sfoksel6j",
+      "concurrency": 12,
+      "served_model": "gemma4-e4b-q2k-thinking",
+      "run": "runs/gemma4-e4b-q2k-thinking-prefix-v1",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "presence_penalty": 0.0,
+      "template_path": "/workspace/benchmark/deployments/gemma4-e4b-int8-thinking-prefix-v1/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/deployments/gemma4-e4b-int8-thinking-prefix-v1/tokenizer",
+      "int8_label": "gemma4-e4b-int8-thinking-prefix-v1",
+      "integration_validation": {
+        "model": "gemma4-e4b-q2k-thinking-prefix-v1",
+        "passed": true,
+        "pilot_turns": [
+          {
+            "track": "S1T1",
+            "turn": 1,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 3886,
+            "cached_tokens": 0,
+            "output_tokens": 565,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S1T1",
+            "turn": 2,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 4232,
+            "cached_tokens": 3886,
+            "output_tokens": 285,
+            "reasoning_exposed": false,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 1,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 4145,
+            "cached_tokens": 0,
+            "output_tokens": 598,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 2,
+            "correct": 1,
+            "finish": "stop",
+            "prompt_tokens": 4429,
+            "cached_tokens": 4140,
+            "output_tokens": 418,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 1,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 3814,
+            "cached_tokens": 0,
+            "output_tokens": 724,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 2,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 4170,
+            "cached_tokens": 3809,
+            "output_tokens": 503,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          }
+        ],
+        "target_concurrency": 12,
+        "observed_processing_peak": 6.0,
+        "configured_server_slots": 12,
+        "long_context_tokens": 13850,
+        "prior_vllm_rendered_text_and_token_ids_exact": [
+          "context-probe.json",
+          "pilot/S1T1-turn1.json",
+          "pilot/S1T1-turn2.json",
+          "pilot/S2T1-turn1.json",
+          "pilot/S2T1-turn2.json",
+          "pilot/S3T1-turn1.json",
+          "pilot/S3T1-turn2.json"
+        ],
+        "penalty_compatibility": {
+          "purpose": "Sampling infrastructure check, excluded from benchmark scores",
+          "first_generated_distribution_identical": true,
+          "second_generated_distribution_differs": true,
+          "all_requests_http_200": true
+        },
+        "source_hashes": {
+          "validate_q2k_preflight.py": "4cfcdc3f5bf9d7a185f3d5e9deaca5d1d83fd6f2c981b28c654e43dd7ee6f485",
+          "wait_q2k_preflight.py": "d662441860e25751879d7bb6885d4f6670989644458089719d9905538b895fba",
+          "q2k_penalty_probe.py": "80f357e4eb2b1f57e5479bc8123b3a59aaa9c19e7e4c13669eafc3bcadb1e796",
+          "q2k_context_probe.py": "281ff83da23406e2bdcf91202dd462215743be2fefd26eeabd1ff558cb0b9d73",
+          "q2k_load_probe.py": "d847246a4750e5988f380617b625b442281362b2a1674363a59fe6f70292d4c1",
+          "pilot_q2k.py": "72712dd387ced369d063b21a71399cce61188c269a79c4c7f5f32edf1e911a7f"
+        },
+        "notes": [
+          "Gemma /apply-template omits automatic BOS; actual input includes the same BOS as vLLM. Its adapted template reproduces the space that vLLM inserts after system text.",
+          "Cache enabled with measured hits; a fresh-slot request can legitimately have zero reused tokens.",
+          "Completed unchanged raw pilot responses were reused when correcting validator assumptions, without resampling; earlier different-rendering Gemma probes are archived separately.",
+          "Processing peak is sampled every 0.5 seconds and can miss a brief maximum."
+        ]
+      },
+      "weight_layout": {
+        "stored_parameter_elements": 7518069290,
+        "file_effective_bits_per_stored_element": 4.74387011030062,
+        "tensor_counts_by_type": {
+          "F32": 339,
+          "BF16": 1,
+          "Q6_K": 23,
+          "Q2_K": 231,
+          "Q3_K": 84,
+          "Q4_K": 42
+        },
+        "parameter_elements_by_type": {
+          "F32": 565802,
+          "BF16": 27525120,
+          "Q6_K": 3605004288,
+          "Q2_K": 2462842880,
+          "Q3_K": 1357905920,
+          "Q4_K": 64225280
+        }
+      },
+      "actual_template_sha256": "0a8a7cffe32bb9edb4aa327a609ebe264f568ada8ca1a6bdbe4d338e09a7023e",
+      "formal_gate_released_at": "2026-12-10T11:19:50.161010+00:00",
+      "result": {
+        "label": "gemma4-e4b-q2k-thinking-prefix-v1",
+        "correct_turns": 57,
+        "turns": 964,
+        "output_caps": 0,
+        "failed_http_attempts": 0,
+        "failed_infrastructure_http_attempts": 0,
+        "unanswered_interrupted_requests": 0,
+        "failed_turn_attempts": 0,
+        "successful_http_responses": 964,
+        "context_failure_turns": 0,
+        "terminal_context_tracks": 0,
+        "nonempty_reasoning_turns": 375,
+        "prompt_tokens": 7992590,
+        "completion_tokens": 401539,
+        "api_reasoning_tokens": null,
+        "audited_reasoning_tokens": 117621,
+        "cached_prompt_tokens": 7729140,
+        "turns_with_cache_hits": 947,
+        "max_prompt_tokens": 19190,
+        "mean_successful_turn_elapsed_s": 14.022307599621477,
+        "median_successful_turn_elapsed_s": 12.802699452498928,
+        "p95_successful_turn_elapsed_s": 25.97699630799616,
+        "run": "runs/gemma4-e4b-q2k-thinking-prefix-v1",
+        "runs": [
+          "runs/gemma4-e4b-q2k-thinking-prefix-v1"
+        ],
+        "requested_output_cap_hits": 0,
+        "context_clipped_output_hits": 0,
+        "accuracy": 0.05912863070539419,
+        "http_errors": 0,
+        "mean_turn_elapsed_s": 14.022307599621477,
+        "median_turn_elapsed_s": 12.802699452498928,
+        "p95_turn_elapsed_s": 25.97699630799616,
+        "timing_scope": "Selected successful request, including HTTP retries within it. Earlier failed requests, migration/recovery downtime and aggregate GPU time remain separately recorded. Imported source sessions must be deduplicated by session_id for cost/throughput analysis."
+      }
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2",
+      "model": "bartowski/gemma-4-12B-it-GGUF",
+      "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+      "base_model": "google/gemma-4-12B-it",
+      "gguf": {
+        "name": "gemma-4-12B-it-Q2_K.gguf",
+        "bytes": 5077875168,
+        "sha256": "5006b410902f522dbd71654493f567ac34b17f55815ddba56a66a1e782742d7a"
+      },
+      "pod_id": "a5bhz7gssyqdet",
+      "concurrency": 9,
+      "served_model": "gemma4-12b-q2k-thinking",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "presence_penalty": 0.0,
+      "template_path": "/workspace/benchmark/deployments/gemma4-12b-awq-int8-thinking-prefix-v1/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/deployments/gemma4-12b-awq-int8-thinking-prefix-v1/tokenizer",
+      "int8_label": "gemma4-12b-awq-int8-thinking-prefix-v1",
+      "integration_validation": {
+        "model": "gemma4-12b-q2k-thinking-prefix-v1",
+        "passed": true,
+        "pilot_turns": [
+          {
+            "track": "S1T1",
+            "turn": 1,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 3886,
+            "cached_tokens": 0,
+            "output_tokens": 396,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S1T1",
+            "turn": 2,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 3917,
+            "cached_tokens": 3886,
+            "output_tokens": 435,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 1,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 4145,
+            "cached_tokens": 0,
+            "output_tokens": 452,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S2T1",
+            "turn": 2,
+            "correct": 0,
+            "finish": "length",
+            "prompt_tokens": 4176,
+            "cached_tokens": 4140,
+            "output_tokens": 16384,
+            "reasoning_exposed": true,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 1,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 3814,
+            "cached_tokens": 0,
+            "output_tokens": 452,
+            "reasoning_exposed": false,
+            "decoded_output_exact": true,
+            "input_exact": true
+          },
+          {
+            "track": "S3T1",
+            "turn": 2,
+            "correct": 0,
+            "finish": "stop",
+            "prompt_tokens": 4259,
+            "cached_tokens": 3814,
+            "output_tokens": 443,
+            "reasoning_exposed": false,
+            "decoded_output_exact": true,
+            "input_exact": true
+          }
+        ],
+        "target_concurrency": 9,
+        "observed_processing_peak": 9.0,
+        "configured_server_slots": 9,
+        "long_context_tokens": 31900,
+        "prior_vllm_rendered_text_and_token_ids_exact": [
+          "context-probe.json",
+          "pilot/S1T1-turn1.json",
+          "pilot/S1T1-turn2.json",
+          "pilot/S2T1-turn1.json",
+          "pilot/S2T1-turn2.json",
+          "pilot/S3T1-turn1.json",
+          "pilot/S3T1-turn2.json"
+        ],
+        "penalty_compatibility": {
+          "purpose": "Sampling infrastructure check, excluded from benchmark scores",
+          "first_generated_distribution_identical": true,
+          "second_generated_distribution_differs": true,
+          "all_requests_http_200": true
+        },
+        "source_hashes": {
+          "pilot_q2k.py": "72712dd387ced369d063b21a71399cce61188c269a79c4c7f5f32edf1e911a7f",
+          "q2k_load_probe.py": "d847246a4750e5988f380617b625b442281362b2a1674363a59fe6f70292d4c1",
+          "q2k_context_probe.py": "281ff83da23406e2bdcf91202dd462215743be2fefd26eeabd1ff558cb0b9d73",
+          "q2k_penalty_probe.py": "80f357e4eb2b1f57e5479bc8123b3a59aaa9c19e7e4c13669eafc3bcadb1e796",
+          "wait_q2k_preflight.py": "d662441860e25751879d7bb6885d4f6670989644458089719d9905538b895fba",
+          "validate_q2k_preflight.py": "8119e808b7714f6294330e78923f4f182fcd8295c0f8a305362ea80934ec2e60"
+        },
+        "notes": [
+          "Gemma /apply-template omits automatic BOS; actual input includes the same BOS as vLLM. Its adapted template reproduces the space that vLLM inserts after system text.",
+          "Cache enabled with measured hits; a fresh-slot request can legitimately have zero reused tokens.",
+          "Completed unchanged raw pilot responses were reused when correcting validator assumptions, without resampling; earlier different-rendering Gemma probes are archived separately.",
+          "Processing peak is sampled every 0.5 seconds and can miss a brief maximum."
+        ]
+      },
+      "weight_layout": {
+        "stored_parameter_elements": 11907350576,
+        "file_effective_bits_per_stored_element": 3.4115902681053303,
+        "tensor_counts_by_type": {
+          "F32": 338,
+          "Q6_K": 25,
+          "Q2_K": 168,
+          "Q3_K": 136
+        },
+        "parameter_elements_by_type": {
+          "F32": 770096,
+          "Q6_K": 1509949440,
+          "Q2_K": 6370099200,
+          "Q3_K": 4026531840
+        }
+      },
+      "actual_template_sha256": "0b470f0ad19726b9ead5902d36348cf37c4b5ee70e741b536bea4ca0dfdca3b7",
+      "backend_control": {
+        "scope": "Diagnostic only, excluded from full benchmark model scores",
+        "purpose": "Check native Gemma12B at higher precision after unusually weak Q2_K pilot",
+        "checkpoint": "bartowski/gemma-4-12B-it-GGUF",
+        "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+        "file": {
+          "name": "gemma-4-12B-it-Q8_0.gguf",
+          "bytes": 12669647328,
+          "sha256": "929bd294cbdc59e41450488bea524a174f1c6ddc43f140fdb5905a5fd1e41969"
+        },
+        "correct": 6,
+        "turns": 6,
+        "schema_valid": 6,
+        "caps": 0,
+        "concurrency": 3,
+        "native_q2k_pilot_correct": 0,
+        "interpretation": "Higher-precision Gemma12B produces coherent, correct states in this backend and format. Retain the weak Q2_K outcomes rather than treating them as an API failure. This tiny control is not a full benchmark or a controlled estimate of the quantization effect.",
+        "local_raw_control_path": "runs/gemma4-12b-q2k-thinking-prefix-v1/hosting/backend-control-q8/",
+        "completed_at": "2026-12-10T11:21:58.629374+00:00"
+      },
+      "formal_gate_released_at": "2026-12-10T11:28:17.925581+00:00",
+      "infrastructure_recovery": {
+        "cause": "Host RAM OOM; cgroup oom_kill1 with45999996928-byte limit",
+        "preserved_completed_turns": 39,
+        "cache_ram_mib_after": 1024,
+        "ctx_checkpoints_after": 2,
+        "prefix_cache_enabled": true,
+        "formal_answers_resampled": false,
+        "evidence": "hosting/infrastructure-recovery/host-oom-1/recovery-plan.json"
+      },
+      "retired_original_run": "runs/gemma4-12b-q2k-thinking-prefix-v1",
+      "retired_original_reason": "Native PEG output framing failures discarded generated text (HTTP500); entire partial condition retained, excluded from scores. Fresh lossless collection below.",
+      "shards": [
+        {
+          "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1",
+          "pod_id": "a5bhz7gssyqdet",
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1",
+          "tracks": [
+            "S2T12",
+            "S3T6",
+            "S3T7",
+            "S2T11",
+            "S2T2",
+            "S2T3",
+            "S1T10"
+          ],
+          "expected_turns": 189,
+          "concurrency": 9,
+          "imported_completed_turns": 0,
+          "integration_validation": {
+            "passed": true,
+            "fixed_context": 65536,
+            "prefix_hits": 21,
+            "raw_output_ids_verified": true,
+            "reasoning_parser_malformed_cases_passed": true,
+            "concurrent_requests": 9,
+            "all_http200": true,
+            "pod_untouched": true
+          }
+        },
+        {
+          "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2",
+          "pod_id": "3pco35fvdgbqai",
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2",
+          "tracks": [
+            "S3T12",
+            "S1T9",
+            "S1T8",
+            "S3T11",
+            "S2T7",
+            "S1T2",
+            "S1T11"
+          ],
+          "expected_turns": 191,
+          "concurrency": 9,
+          "imported_completed_turns": 0,
+          "integration_validation": {
+            "passed": true,
+            "fixed_context": 65536,
+            "prefix_hits": 21,
+            "raw_output_ids_verified": true,
+            "reasoning_parser_malformed_cases_passed": true,
+            "concurrent_requests": 9,
+            "all_http200": true,
+            "pod_untouched": true
+          }
+        },
+        {
+          "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3",
+          "pod_id": "xgbp3e2om4ng1u",
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3",
+          "tracks": [
+            "S3T4",
+            "S3T5",
+            "S3T2",
+            "S3T1",
+            "S2T1",
+            "S1T12",
+            "S1T3"
+          ],
+          "expected_turns": 192,
+          "concurrency": 9,
+          "imported_completed_turns": 0,
+          "integration_validation": {
+            "passed": true,
+            "fixed_context": 65536,
+            "prefix_hits": 21,
+            "raw_output_ids_verified": true,
+            "reasoning_parser_malformed_cases_passed": true,
+            "concurrent_requests": 9,
+            "all_http200": true,
+            "pod_untouched": true
+          }
+        },
+        {
+          "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4",
+          "pod_id": "fk0r0vs5q3vhs3",
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4",
+          "tracks": [
+            "S2T9",
+            "S3T10",
+            "S2T6",
+            "S3T3",
+            "S2T8",
+            "S1T6",
+            "S1T1",
+            "S1T7"
+          ],
+          "expected_turns": 203,
+          "concurrency": 9,
+          "imported_completed_turns": 0,
+          "integration_validation": {
+            "passed": true,
+            "fixed_context": 65536,
+            "prefix_hits": 21,
+            "raw_output_ids_verified": true,
+            "reasoning_parser_malformed_cases_passed": true,
+            "concurrent_requests": 9,
+            "all_http200": true,
+            "pod_untouched": true
+          }
+        },
+        {
+          "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5",
+          "pod_id": "72hc4sfoksel6j",
+          "run": "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5",
+          "tracks": [
+            "S3T9",
+            "S3T8",
+            "S2T10",
+            "S2T4",
+            "S2T5",
+            "S1T4",
+            "S1T5"
+          ],
+          "expected_turns": 189,
+          "concurrency": 9,
+          "imported_completed_turns": 0,
+          "integration_validation": {
+            "passed": true,
+            "fixed_context": 65536,
+            "prefix_hits": 21,
+            "raw_output_ids_verified": true,
+            "reasoning_parser_malformed_cases_passed": true,
+            "concurrent_requests": 9,
+            "all_http200": true,
+            "pod_untouched": true
+          }
+        }
+      ],
+      "serving_compatibility": {
+        "adapter": "gemma-native-lossless-v1",
+        "skip_native_chat_parsing": true,
+        "reasoning_parser": "Installed vLLM0.32 Gemma4Parser, tool parsing disabled",
+        "model_output_repair": false,
+        "max_model_len": 65536,
+        "context_failure_policy": "Terminal track failure; all remaining authored turns count0, with no fabricated replies or truncated history, per user instruction2026-12-10",
+        "old_partial_condition_excluded": true
+      },
+      "result": {
+        "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2",
+        "correct_turns": 55,
+        "turns": 964,
+        "output_caps": 311,
+        "failed_http_attempts": 9,
+        "failed_infrastructure_http_attempts": 0,
+        "unanswered_interrupted_requests": 0,
+        "failed_turn_attempts": 9,
+        "successful_http_responses": 808,
+        "context_failure_turns": 156,
+        "terminal_context_tracks": 9,
+        "nonempty_reasoning_turns": 400,
+        "prompt_tokens": 10855755,
+        "completion_tokens": 5284705,
+        "api_reasoning_tokens": null,
+        "audited_reasoning_tokens": 2114375,
+        "cached_prompt_tokens": 9569239,
+        "turns_with_cache_hits": 722,
+        "max_prompt_tokens": 65246,
+        "mean_successful_turn_elapsed_s": 177.67691362002708,
+        "median_successful_turn_elapsed_s": 24.332986973000516,
+        "p95_successful_turn_elapsed_s": 599.1924250540033,
+        "run": null,
+        "runs": [
+          "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1",
+          "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2",
+          "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3",
+          "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4",
+          "runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5"
+        ],
+        "requested_output_cap_hits": 289,
+        "context_clipped_output_hits": 22,
+        "accuracy": 0.05705394190871369,
+        "http_errors": 9,
+        "mean_turn_elapsed_s": 177.67691362002708,
+        "median_turn_elapsed_s": 24.332986973000516,
+        "p95_turn_elapsed_s": 599.1924250540033,
+        "timing_scope": "Selected successful request, including HTTP retries within it. Earlier failed requests, migration/recovery downtime and aggregate GPU time remain separately recorded. Imported source sessions must be deduplicated by session_id for cost/throughput analysis."
+      }
+    }
+  ],
+  "formal_collection_authorized": true,
+  "kv_cache_dtype": "BF16",
+  "sampling_compatibility": "Pinned one-line output-only penalty history patch; source and binary SHA256 recorded in hosting metadata",
+  "validated_models": 5,
+  "input_output_integrity_audit": "analysis/gguf-q2k-prefix-thinking-v1-full-io-audit.json",
+  "canonical_context_field": "usage.prompt_tokens; failed context requests retain native n_prompt_tokens in their raw error",
+  "completed_and_locally_verified_at": "2026-12-10T17:27:39.378723+00:00",
+  "integrity_audit": "analysis/gguf-q2k-prefix-thinking-v1-audit.json",
+  "results_file": "analysis/gguf-q2k-prefix-thinking-v1-results.json",
+  "file_inventory": "analysis/gguf-q2k-prefix-thinking-v1-files.sha256",
+  "local_file_count": 2865,
+  "local_bytes": 1147448076
+}

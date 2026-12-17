@@ -1,0 +1,93 @@
+{
+  "purpose": "Concurrent infrastructure load test; intentional 128-token limit, excluded from benchmark scores",
+  "requests": 8,
+  "target_concurrency": 8,
+  "http_errors": 0,
+  "elapsed_s": 3.3395544300001347,
+  "responses": [
+    {
+      "index": 0,
+      "seconds": 2.395226594999258,
+      "completion_tokens": 70
+    },
+    {
+      "index": 1,
+      "seconds": 2.5739905149966944,
+      "completion_tokens": 98
+    },
+    {
+      "index": 2,
+      "seconds": 2.333943798999826,
+      "completion_tokens": 70
+    },
+    {
+      "index": 3,
+      "seconds": 2.3463283169985516,
+      "completion_tokens": 70
+    },
+    {
+      "index": 4,
+      "seconds": 2.3519601920052082,
+      "completion_tokens": 70
+    },
+    {
+      "index": 5,
+      "seconds": 2.356478640002024,
+      "completion_tokens": 70
+    },
+    {
+      "index": 6,
+      "seconds": 2.3411859660045593,
+      "completion_tokens": 70
+    },
+    {
+      "index": 7,
+      "seconds": 2.7460681200027466,
+      "completion_tokens": 128
+    }
+  ],
+  "engine_samples": [
+    {
+      "elapsed_s": 0.16138703899923712,
+      "lines": [
+        "llamacpp:requests_processing 0",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 0.818777364998823,
+      "lines": [
+        "llamacpp:requests_processing 8",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 1.3219703909999225,
+      "lines": [
+        "llamacpp:requests_processing 8",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 1.8298029039942776,
+      "lines": [
+        "llamacpp:requests_processing 8",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 2.334109196999634,
+      "lines": [
+        "llamacpp:requests_processing 8",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 2.837592529998801,
+      "lines": [
+        "llamacpp:requests_processing 1",
+        "llamacpp:requests_deferred 0"
+      ]
+    }
+  ]
+}

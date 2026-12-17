@@ -1,0 +1,7 @@
+{
+  "stage": "complete",
+  "timestamp": "2026-12-10T18:34:56.849972+00:00",
+  "quantization": "Q8_0",
+  "aggregate_decode_tps": 76.33912087908156,
+  "aggregate_end_to_end_tps": 72.56900716304507
+}

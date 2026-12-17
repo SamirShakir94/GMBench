@@ -1,0 +1,32 @@
+{
+  "purpose": "Recover only terminal-context finalization after missing gmbench import path. All authored outcomes already handled. No inference restarted.",
+  "journal_sha256_before": {
+    "tracks/S1T10/requests.jsonl": "3b4f672d67b69f64a18b4fc8354f9136f463892233f74229fa554296777bb79f",
+    "tracks/S1T10/responses.jsonl": "c8b1da209ffc72f4577a6e4b78f2e5103eb3298dece5f438aba39885fb4eabfd",
+    "tracks/S1T10/turns.jsonl": "4017f9cc5490f3fd62d0a614c1e9d9ab74474c684ee8115b0f74ba3ec3164d31",
+    "tracks/S2T2/requests.jsonl": "529dc21c5022bbd4d21c16b50d66825344907ff13120ca0beb6782e1654fd346",
+    "tracks/S2T2/responses.jsonl": "126feef358a1ee740e6d5a1dfcb8415706e395d22f5a52be782e3c7a25b8cff7",
+    "tracks/S2T2/turns.jsonl": "1b17327e5c5b19e5cecfc8dedb5609bf21d2a520317af66a46dc3a65495b234d",
+    "tracks/S2T3/requests.jsonl": "284bb5e41c01571ca6235966118ffc8863a2762a4811d5b1595248b55ec17943",
+    "tracks/S2T3/responses.jsonl": "fa023b7af7e167e606afb748ee2861606b1252e3e46aa17a2934b2722e09c6ff",
+    "tracks/S2T3/turns.jsonl": "22ee23af81808e0edf0e0e42cae241e6ee231e093f97c7f3e218ef5c6fdc70b9",
+    "tracks/S2T11/requests.jsonl": "d82e77db3a31dd77de60784dd23e25c0342cc1c9094c3deab35ee2ed17306f26",
+    "tracks/S2T11/responses.jsonl": "bdeab92232b65d0c8ed1308195e97c8b9f3f47c2c40390de5bc7cb00680698de",
+    "tracks/S2T11/turns.jsonl": "117ed04377bca799974951f7f599dc17d3a7efe1487a0715146e1fccedc6162b",
+    "tracks/S2T12/requests.jsonl": "c2912161d12f6377b97b3f4f262cefd7aff6ac1ad4bd353290fb496415da125f",
+    "tracks/S2T12/responses.jsonl": "6370049e3343f2c5e31132b27e158044a7bb2cdbdccfbe5a939ba201d0488705",
+    "tracks/S2T12/turns.jsonl": "8743aae15bc51a8a7479650ababeac6defbbd3ce7cc89bb056ed2f0fdbb2e2c4",
+    "tracks/S3T6/requests.jsonl": "95e12d5278da4ba1e685912f17a2ce34232a0f42a787d9cc4b338c9203b8f806",
+    "tracks/S3T6/responses.jsonl": "59308a32de7a6930f4315d855b64eede0568ae6c4319ff3e37631267cf2908b5",
+    "tracks/S3T6/turns.jsonl": "00572b91b14cf2df64cd998a4b1c22dd29a5ded180952359fe61ca3d1c78874c",
+    "tracks/S3T7/requests.jsonl": "30fc7b4c1b2e01f42ad34debdbe46dbb3d9ac2f2f4e6dcfa36687da71773b230",
+    "tracks/S3T7/responses.jsonl": "0c20cc2c9bf20d107b78a54e746ec2021a5db35f2a13eff3e430ea6ff57c736c",
+    "tracks/S3T7/turns.jsonl": "bd63eb89d8466f883f2f94d1f2074c83b03d49213b24719b0920542ccd64ad6d"
+  },
+  "journal_bytes_unchanged": true,
+  "model_requests_rerun": 0,
+  "original_helper_sha256": "046c16cc3ec410e088bbcdf882ade1690d439aa4acc4d4bc8ffcc6b95d432ecd",
+  "corrected_helper_sha256": "e008c5ce6081e26efe01d283b2a40d2f063e5138ee63e93f02ce7a4861cb3ac1",
+  "completion_recovered": true,
+  "pod_lifecycle_changed": false
+}

@@ -1,0 +1,541 @@
+model,condition,track_id,authored_turns,first_error_turn,correct_turns_before_first_error,perfect_track,first_error_type,run
+Qwen3.5 2B,4-bit,S1T1,15,1,0,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T2,21,1,0,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T3,20,1,0,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T4,21,1,0,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T5,16,1,0,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T6,21,1,0,False,invalid_json,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T7,15,1,0,False,invalid_json,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T8,30,1,0,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T9,31,1,0,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T10,15,1,0,False,invalid_json,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T11,18,1,0,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S1T12,21,1,0,False,invalid_json,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T1,25,3,2,False,invalid_json,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T2,26,1,0,False,invalid_json,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T3,24,7,6,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T4,28,1,0,False,invalid_response,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T5,26,1,0,False,invalid_json,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T6,31,2,1,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T7,25,3,2,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T8,25,1,0,False,invalid_response,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T9,34,3,2,False,invalid_json,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T10,30,4,3,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T11,26,3,2,False,invalid_json,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S2T12,34,2,1,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T1,29,1,0,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T2,31,1,0,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T3,30,1,0,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T4,34,2,1,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T5,32,2,1,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T6,33,1,0,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T7,31,1,0,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T8,32,1,0,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T9,36,1,0,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T10,32,1,0,False,invalid_state,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T11,29,4,3,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 2B,4-bit,S3T12,37,2,1,False,state_mismatch,runs/qwen35-2b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T1,15,4,3,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T2,21,1,0,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T3,20,4,3,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T4,21,4,3,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T5,16,3,2,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T6,21,6,5,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T7,15,1,0,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T8,30,6,5,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T9,31,2,1,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T10,15,1,0,False,invalid_json,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T11,18,4,3,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S1T12,21,4,3,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T1,25,11,10,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T2,26,2,1,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T3,24,4,3,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T4,28,11,10,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T5,26,3,2,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T6,31,2,1,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T7,25,3,2,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T8,25,22,21,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T9,34,3,2,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T10,30,8,7,False,invalid_json,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T11,26,9,8,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S2T12,34,14,13,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T1,29,12,11,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T2,31,8,7,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T3,30,2,1,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T4,34,2,1,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T5,32,3,2,False,invalid_json,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T6,33,1,0,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T7,31,1,0,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T8,32,2,1,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T9,36,6,5,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T10,32,1,0,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T11,29,1,0,False,invalid_response,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 4B,4-bit,S3T12,37,1,0,False,state_mismatch,runs/qwen35-4b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T1,15,1,0,False,invalid_json,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T2,21,4,3,False,invalid_json,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T3,20,1,0,False,invalid_json,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T4,21,7,6,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T5,16,6,5,False,invalid_state,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T6,21,6,5,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T7,15,12,11,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T8,30,6,5,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T9,31,6,5,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T10,15,8,7,False,invalid_state,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T11,18,15,14,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S1T12,21,9,8,False,invalid_json,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T1,25,19,18,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T2,26,7,6,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T3,24,22,21,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T4,28,6,5,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T5,26,24,23,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T6,31,7,6,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T7,25,22,21,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T8,25,19,18,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T9,34,3,2,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T10,30,4,3,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T11,26,20,19,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S2T12,34,9,8,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T1,29,12,11,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T2,31,3,2,False,invalid_json,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T3,30,3,2,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T4,34,9,8,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T5,32,12,11,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T6,33,4,3,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T7,31,8,7,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T8,32,10,9,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T9,36,1,0,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T10,32,12,11,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T11,29,2,1,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Qwen3.5 9B,4-bit,S3T12,37,6,5,False,state_mismatch,runs/qwen35-9b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T1,15,13,12,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T2,21,4,3,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T3,20,3,2,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T4,21,11,10,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T5,16,11,10,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T6,21,6,5,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T7,15,5,4,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T8,30,12,11,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T9,31,6,5,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T10,15,10,9,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T11,18,2,1,False,invalid_json,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S1T12,21,7,6,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T1,25,3,2,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T2,26,7,6,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T3,24,,24,True,,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T4,28,2,1,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T5,26,1,0,False,invalid_json,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T6,31,23,22,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T7,25,23,22,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T8,25,,25,True,,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T9,34,15,14,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T10,30,5,4,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T11,26,16,15,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S2T12,34,14,13,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T1,29,11,10,False,invalid_json,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T2,31,2,1,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T3,30,8,7,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T4,34,2,1,False,invalid_json,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T5,32,2,1,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T6,33,10,9,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T7,31,2,1,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T8,32,12,11,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T9,36,29,28,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T10,32,2,1,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T11,29,2,1,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 E4B,4-bit,S3T12,37,2,1,False,state_mismatch,runs/gemma4-e4b-int4-thinking-recommended
+Gemma 4 12B,4-bit,S1T9,31,12,11,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard1
+Gemma 4 12B,4-bit,S1T10,15,,15,True,,runs/gemma4-12b-qat-int4-thinking-shard1
+Gemma 4 12B,4-bit,S1T11,18,9,8,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard1
+Gemma 4 12B,4-bit,S2T2,26,24,23,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard1
+Gemma 4 12B,4-bit,S2T6,31,4,3,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard1
+Gemma 4 12B,4-bit,S2T8,25,13,12,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard1
+Gemma 4 12B,4-bit,S3T6,33,31,30,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard1
+Gemma 4 12B,4-bit,S3T7,31,16,15,False,invalid_json,runs/gemma4-12b-qat-int4-thinking-shard1
+Gemma 4 12B,4-bit,S3T10,32,,32,True,,runs/gemma4-12b-qat-int4-thinking-shard1
+Gemma 4 12B,4-bit,S1T3,20,5,4,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard2
+Gemma 4 12B,4-bit,S1T7,15,8,7,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard2
+Gemma 4 12B,4-bit,S1T8,30,12,11,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard2
+Gemma 4 12B,4-bit,S2T3,24,22,21,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard2
+Gemma 4 12B,4-bit,S2T5,26,13,12,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard2
+Gemma 4 12B,4-bit,S2T10,30,18,17,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard2
+Gemma 4 12B,4-bit,S3T3,30,28,27,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard2
+Gemma 4 12B,4-bit,S3T4,34,,34,True,,runs/gemma4-12b-qat-int4-thinking-shard2
+Gemma 4 12B,4-bit,S3T5,32,,32,True,,runs/gemma4-12b-qat-int4-thinking-shard2
+Gemma 4 12B,4-bit,S1T4,21,7,6,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard3
+Gemma 4 12B,4-bit,S1T5,16,15,14,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard3
+Gemma 4 12B,4-bit,S1T12,21,7,6,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard3
+Gemma 4 12B,4-bit,S2T1,25,,25,True,,runs/gemma4-12b-qat-int4-thinking-shard3
+Gemma 4 12B,4-bit,S2T9,34,,34,True,,runs/gemma4-12b-qat-int4-thinking-shard3
+Gemma 4 12B,4-bit,S2T11,26,14,13,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard3
+Gemma 4 12B,4-bit,S3T8,32,,32,True,,runs/gemma4-12b-qat-int4-thinking-shard3
+Gemma 4 12B,4-bit,S3T11,29,,29,True,,runs/gemma4-12b-qat-int4-thinking-shard3
+Gemma 4 12B,4-bit,S3T12,37,32,31,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard3
+Gemma 4 12B,4-bit,S1T1,15,7,6,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard4
+Gemma 4 12B,4-bit,S1T2,21,1,0,False,invalid_response,runs/gemma4-12b-qat-int4-thinking-shard4
+Gemma 4 12B,4-bit,S1T6,21,14,13,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard4
+Gemma 4 12B,4-bit,S2T4,28,26,25,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard4
+Gemma 4 12B,4-bit,S2T7,25,3,2,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard4
+Gemma 4 12B,4-bit,S2T12,34,22,21,False,state_mismatch,runs/gemma4-12b-qat-int4-thinking-shard4
+Gemma 4 12B,4-bit,S3T1,29,1,0,False,invalid_response,runs/gemma4-12b-qat-int4-thinking-shard4
+Gemma 4 12B,4-bit,S3T2,31,,31,True,,runs/gemma4-12b-qat-int4-thinking-shard4
+Gemma 4 12B,4-bit,S3T9,36,22,21,False,invalid_json,runs/gemma4-12b-qat-int4-thinking-shard4
+Qwen3.5 2B,8-bit,S1T1,15,3,2,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T2,21,1,0,False,invalid_json,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T3,20,1,0,False,invalid_json,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T4,21,1,0,False,invalid_response,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T5,16,1,0,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T6,21,2,1,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T7,15,5,4,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T8,30,3,2,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T9,31,1,0,False,invalid_json,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T10,15,1,0,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T11,18,5,4,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S1T12,21,1,0,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T1,25,1,0,False,invalid_json,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T2,26,2,1,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T3,24,2,1,False,invalid_state,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T4,28,2,1,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T5,26,3,2,False,invalid_json,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T6,31,1,0,False,invalid_json,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T7,25,3,2,False,invalid_state,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T8,25,3,2,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T9,34,3,2,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T10,30,3,2,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T11,26,3,2,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S2T12,34,1,0,False,invalid_json,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T1,29,4,3,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T2,31,3,2,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T3,30,3,2,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T4,34,2,1,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T5,32,2,1,False,invalid_response,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T6,33,2,1,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T7,31,1,0,False,invalid_state,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T8,32,1,0,False,invalid_json,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T9,36,1,0,False,invalid_json,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T10,32,4,3,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T11,29,2,1,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 2B,8-bit,S3T12,37,2,1,False,state_mismatch,runs/qwen35-2b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T1,15,4,3,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T2,21,14,13,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T3,20,3,2,False,invalid_json,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T4,21,7,6,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T5,16,3,2,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T6,21,6,5,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T7,15,5,4,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T8,30,6,5,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T9,31,6,5,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T10,15,7,6,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T11,18,4,3,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S1T12,21,4,3,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T1,25,3,2,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T2,26,4,3,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T3,24,3,2,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T4,28,2,1,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T5,26,3,2,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T6,31,2,1,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T7,25,16,15,False,invalid_response,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T8,25,3,2,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T9,34,3,2,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T10,30,4,3,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T11,26,12,11,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S2T12,34,14,13,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T1,29,11,10,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T2,31,15,14,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T3,30,2,1,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T4,34,6,5,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T5,32,11,10,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T6,33,12,11,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T7,31,21,20,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T8,32,7,6,False,invalid_json,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T9,36,10,9,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T10,32,1,0,False,invalid_response,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T11,29,2,1,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 4B,8-bit,S3T12,37,2,1,False,state_mismatch,runs/qwen35-4b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T1,15,7,6,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T2,21,15,14,False,invalid_json,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T3,20,5,4,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T4,21,4,3,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T5,16,6,5,False,invalid_json,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T6,21,,21,True,,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T7,15,10,9,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T8,30,10,9,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T9,31,12,11,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T10,15,7,6,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T11,18,1,0,False,invalid_json,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S1T12,21,9,8,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T1,25,23,22,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T2,26,8,7,False,invalid_json,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T3,24,9,8,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T4,28,10,9,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T5,26,24,23,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T6,31,7,6,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T7,25,,25,True,,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T8,25,,25,True,,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T9,34,,34,True,,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T10,30,23,22,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T11,26,23,22,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S2T12,34,3,2,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T1,29,2,1,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T2,31,2,1,False,invalid_json,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T3,30,2,1,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T4,34,2,1,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T5,32,7,6,False,invalid_json,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T6,33,6,5,False,invalid_json,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T7,31,1,0,False,invalid_response,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T8,32,12,11,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T9,36,1,0,False,invalid_response,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T10,32,8,7,False,state_mismatch,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T11,29,9,8,False,invalid_json,runs/qwen35-9b-int8-thinking-prefix-v1
+Qwen3.5 9B,8-bit,S3T12,37,1,0,False,invalid_response,runs/qwen35-9b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T1,15,10,9,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T2,21,5,4,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T3,20,5,4,False,invalid_state,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T4,21,11,10,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T5,16,6,5,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T6,21,5,4,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T7,15,2,1,False,invalid_state,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T8,30,6,5,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T9,31,12,11,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T10,15,7,6,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T11,18,13,12,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S1T12,21,11,10,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T1,25,14,13,False,invalid_state,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T2,26,,26,True,,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T3,24,1,0,False,invalid_json,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T4,28,13,12,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T5,26,10,9,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T6,31,9,8,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T7,25,15,14,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T8,25,14,13,False,invalid_state,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T9,34,23,22,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T10,30,4,3,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T11,26,,26,True,,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S2T12,34,1,0,False,invalid_json,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T1,29,29,28,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T2,31,1,0,False,invalid_json,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T3,30,1,0,False,invalid_json,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T4,34,6,5,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T5,32,11,10,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T6,33,12,11,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T7,31,1,0,False,invalid_json,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T8,32,26,25,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T9,36,1,0,False,invalid_json,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T10,32,28,27,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T11,29,1,0,False,invalid_json,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 E4B,8-bit,S3T12,37,7,6,False,state_mismatch,runs/gemma4-e4b-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T1,15,12,11,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T2,21,16,15,False,invalid_json,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T3,20,5,4,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T4,21,11,10,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T5,16,15,14,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T6,21,5,4,False,invalid_json,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T7,15,,15,True,,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T8,30,12,11,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T9,31,30,29,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T10,15,,15,True,,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T11,18,17,16,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S1T12,21,11,10,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T1,25,13,12,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T2,26,14,13,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T3,24,12,11,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T4,28,,28,True,,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T5,26,13,12,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T6,31,14,13,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T7,25,13,12,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T8,25,13,12,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T9,34,27,26,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T10,30,,30,True,,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T11,26,14,13,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S2T12,34,22,21,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T1,29,,29,True,,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T2,31,14,13,False,invalid_json,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T3,30,28,27,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T4,34,19,18,False,invalid_json,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T5,32,30,29,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T6,33,,33,True,,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T7,31,14,13,False,invalid_json,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T8,32,,32,True,,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T9,36,29,28,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T10,32,28,27,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T11,29,27,26,False,state_mismatch,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Gemma 4 12B,8-bit,S3T12,37,14,13,False,invalid_json,runs/gemma4-12b-awq-int8-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T1,15,1,0,False,state_mismatch,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T2,21,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T3,20,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T4,21,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T5,16,1,0,False,invalid_state,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T6,21,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T7,15,1,0,False,state_mismatch,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T8,30,1,0,False,state_mismatch,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T9,31,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T10,15,1,0,False,state_mismatch,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T11,18,1,0,False,invalid_response,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S1T12,21,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T1,25,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T2,26,1,0,False,invalid_state,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T3,24,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T4,28,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T5,26,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T6,31,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T7,25,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T8,25,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T9,34,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T10,30,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T11,26,1,0,False,invalid_response,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S2T12,34,1,0,False,invalid_response,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T1,29,1,0,False,invalid_state,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T2,31,1,0,False,invalid_state,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T3,30,1,0,False,state_mismatch,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T4,34,1,0,False,invalid_state,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T5,32,1,0,False,state_mismatch,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T6,33,1,0,False,invalid_state,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T7,31,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T8,32,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T9,36,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T10,32,1,0,False,invalid_response,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T11,29,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 2B,Q2_K,S3T12,37,1,0,False,invalid_json,runs/qwen35-2b-q2k-thinking-prefix-v1
+Qwen3.5 4B,Q2_K,S1T12,21,2,1,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard1
+Qwen3.5 4B,Q2_K,S2T3,24,3,2,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard1
+Qwen3.5 4B,Q2_K,S2T11,26,3,2,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard1
+Qwen3.5 4B,Q2_K,S3T5,32,3,2,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard1
+Qwen3.5 4B,Q2_K,S3T7,31,13,12,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard1
+Qwen3.5 4B,Q2_K,S3T11,29,2,1,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard1
+Qwen3.5 4B,Q2_K,S3T12,37,1,0,False,invalid_response,runs/qwen35-4b-q2k-thinking-prefix-v1-shard1
+Qwen3.5 4B,Q2_K,S1T1,15,1,0,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S1T2,21,1,0,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S1T5,16,1,0,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S1T6,21,1,0,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S1T7,15,3,2,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S1T8,30,1,0,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S1T9,31,9,8,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S1T10,15,2,1,False,invalid_state,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S2T1,25,3,2,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S2T4,28,2,1,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S2T9,34,3,2,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S3T1,29,6,5,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S3T6,33,2,1,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S3T8,32,2,1,False,invalid_state,runs/qwen35-4b-q2k-thinking-prefix-v1-shard2
+Qwen3.5 4B,Q2_K,S1T3,20,1,0,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard3
+Qwen3.5 4B,Q2_K,S1T4,21,1,0,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard3
+Qwen3.5 4B,Q2_K,S2T7,25,3,2,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard3
+Qwen3.5 4B,Q2_K,S2T8,25,3,2,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard3
+Qwen3.5 4B,Q2_K,S2T12,34,1,0,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard3
+Qwen3.5 4B,Q2_K,S3T2,31,2,1,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard3
+Qwen3.5 4B,Q2_K,S3T3,30,3,2,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard3
+Qwen3.5 4B,Q2_K,S3T4,34,1,0,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard3
+Qwen3.5 4B,Q2_K,S1T11,18,1,0,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard4
+Qwen3.5 4B,Q2_K,S2T2,26,1,0,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard4
+Qwen3.5 4B,Q2_K,S2T5,26,3,2,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard4
+Qwen3.5 4B,Q2_K,S2T6,31,1,0,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard4
+Qwen3.5 4B,Q2_K,S2T10,30,5,4,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard4
+Qwen3.5 4B,Q2_K,S3T9,36,7,6,False,state_mismatch,runs/qwen35-4b-q2k-thinking-prefix-v1-shard4
+Qwen3.5 4B,Q2_K,S3T10,32,2,1,False,invalid_json,runs/qwen35-4b-q2k-thinking-prefix-v1-shard4
+Qwen3.5 9B,Q2_K,S1T1,15,1,0,False,invalid_json,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T2,21,12,11,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T3,20,5,4,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T4,21,1,0,False,invalid_json,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T5,16,11,10,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T6,21,4,3,False,invalid_json,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T7,15,5,4,False,invalid_state,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T8,30,2,1,False,invalid_json,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T9,31,12,11,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T10,15,1,0,False,invalid_json,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T11,18,7,6,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S1T12,21,3,2,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T1,25,,25,True,,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T2,26,5,4,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T3,24,9,8,False,invalid_json,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T4,28,6,5,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T5,26,5,4,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T6,31,7,6,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T7,25,6,5,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T8,25,11,10,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T9,34,6,5,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T10,30,5,4,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T11,26,5,4,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S2T12,34,3,2,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T1,29,1,0,False,invalid_json,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T2,31,19,18,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T3,30,3,2,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T4,34,6,5,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T5,32,11,10,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T6,33,4,3,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T7,31,12,11,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T8,32,12,11,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T9,36,2,1,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T10,32,1,0,False,invalid_json,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T11,29,6,5,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Qwen3.5 9B,Q2_K,S3T12,37,8,7,False,state_mismatch,runs/qwen35-9b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T1,15,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T2,21,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T3,20,4,3,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T4,21,2,1,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T5,16,4,3,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T6,21,2,1,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T7,15,7,6,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T8,30,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T9,31,1,0,False,invalid_response,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T10,15,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T11,18,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S1T12,21,5,4,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T1,25,1,0,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T2,26,2,1,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T3,24,7,6,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T4,28,2,1,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T5,26,6,5,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T6,31,5,4,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T7,25,4,3,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T8,25,1,0,False,invalid_state,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T9,34,4,3,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T10,30,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T11,26,3,2,False,state_mismatch,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S2T12,34,4,3,False,invalid_state,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T1,29,2,1,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T2,31,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T3,30,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T4,34,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T5,32,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T6,33,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T7,31,1,0,False,invalid_state,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T8,32,1,0,False,invalid_state,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T9,36,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T10,32,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T11,29,1,0,False,invalid_state,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 E4B,Q2_K,S3T12,37,1,0,False,invalid_json,runs/gemma4-e4b-q2k-thinking-prefix-v1
+Gemma 4 12B,Q2_K,S1T10,15,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1
+Gemma 4 12B,Q2_K,S2T2,26,1,0,False,invalid_response,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1
+Gemma 4 12B,Q2_K,S2T3,24,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1
+Gemma 4 12B,Q2_K,S2T11,26,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1
+Gemma 4 12B,Q2_K,S2T12,34,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1
+Gemma 4 12B,Q2_K,S3T6,33,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1
+Gemma 4 12B,Q2_K,S3T7,31,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1
+Gemma 4 12B,Q2_K,S1T2,21,3,2,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2
+Gemma 4 12B,Q2_K,S1T8,30,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2
+Gemma 4 12B,Q2_K,S1T9,31,2,1,False,state_mismatch,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2
+Gemma 4 12B,Q2_K,S1T11,18,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2
+Gemma 4 12B,Q2_K,S2T7,25,3,2,False,state_mismatch,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2
+Gemma 4 12B,Q2_K,S3T11,29,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2
+Gemma 4 12B,Q2_K,S3T12,37,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2
+Gemma 4 12B,Q2_K,S1T3,20,1,0,False,invalid_state,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3
+Gemma 4 12B,Q2_K,S1T12,21,3,2,False,state_mismatch,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3
+Gemma 4 12B,Q2_K,S2T1,25,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3
+Gemma 4 12B,Q2_K,S3T1,29,1,0,False,invalid_state,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3
+Gemma 4 12B,Q2_K,S3T2,31,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3
+Gemma 4 12B,Q2_K,S3T4,34,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3
+Gemma 4 12B,Q2_K,S3T5,32,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3
+Gemma 4 12B,Q2_K,S1T1,15,3,2,False,state_mismatch,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4
+Gemma 4 12B,Q2_K,S1T6,21,2,1,False,state_mismatch,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4
+Gemma 4 12B,Q2_K,S1T7,15,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4
+Gemma 4 12B,Q2_K,S2T6,31,2,1,False,state_mismatch,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4
+Gemma 4 12B,Q2_K,S2T8,25,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4
+Gemma 4 12B,Q2_K,S2T9,34,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4
+Gemma 4 12B,Q2_K,S3T3,30,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4
+Gemma 4 12B,Q2_K,S3T10,32,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4
+Gemma 4 12B,Q2_K,S1T4,21,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5
+Gemma 4 12B,Q2_K,S1T5,16,3,2,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5
+Gemma 4 12B,Q2_K,S2T4,28,2,1,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5
+Gemma 4 12B,Q2_K,S2T5,26,1,0,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5
+Gemma 4 12B,Q2_K,S2T10,30,4,3,False,state_mismatch,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5
+Gemma 4 12B,Q2_K,S3T8,32,2,1,False,state_mismatch,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5
+Gemma 4 12B,Q2_K,S3T9,36,8,7,False,invalid_json,runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5

@@ -1,0 +1,10 @@
+Run: /workspace/benchmark/repo/runs/qwen35-4b-q2k-thinking-prefix-v1-shard1
+Tracks: 7; maximum simultaneous requests: 7
+S1T12: 1/21 correct; 21 responses
+S3T7: 15/31 correct; 31 responses
+S3T5: 2/32 correct; 32 responses
+S2T11: 4/26 correct; 26 responses
+S3T12: 4/37 correct; 37 responses
+S2T3: 3/24 correct; 24 responses
+S3T11: 1/29 correct; 29 responses
+complete: 30/200 correct; story accuracy 12.0%; records: /workspace/benchmark/repo/runs/qwen35-4b-q2k-thinking-prefix-v1-shard1/summary.json

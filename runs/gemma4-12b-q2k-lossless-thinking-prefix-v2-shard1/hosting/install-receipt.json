@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "completed_at": 1796899698.1586516,
+  "package_sha256": "e7c380928c5aadda917262d5ffd54d42005ceaae16b365a96e8a8014121546d5",
+  "verified_binary_files": 12,
+  "devices": "0.00.151.879 E load_backend: failed to load /workspace/setup/llama-q2k/bin: /workspace/setup/llama-q2k/bin: cannot read file data: Is a directory\nAvailable devices:\n  CUDA0: NVIDIA GeForce RTX 4090 (24082 MiB, 23687 MiB free)\n",
+  "pod_lifecycle_changed": false
+}

@@ -1,0 +1,6 @@
+{
+  "purpose": "Match vLLM system-content-list rendering, including its one trailing space. Benchmark API messages and all state/evaluation logic are unchanged.",
+  "source_template_sha256": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+  "adapted_template_sha256": "0b470f0ad19726b9ead5902d36348cf37c4b5ee70e741b536bea4ca0dfdca3b7",
+  "replaced": "{{- messages[0]['content'] | trim -}}"
+}

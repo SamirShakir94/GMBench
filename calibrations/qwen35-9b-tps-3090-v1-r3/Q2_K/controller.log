@@ -1,0 +1,21 @@
+{"stage": "downloading", "timestamp": "2026-12-10T18:41:48.820381+00:00", "quantization": "Q2_K"}
+{"stage": "loading", "timestamp": "2026-12-10T18:42:30.564662+00:00", "quantization": "Q2_K"}
+{"stage": "warmup", "timestamp": "2026-12-10T18:42:36.956397+00:00", "quantization": "Q2_K"}
+{"stage": "ready", "timestamp": "2026-12-10T18:42:38.258448+00:00", "quantization": "Q2_K"}
+{"stage": "measuring", "timestamp": "2026-12-10T18:43:59.306942+00:00", "quantization": "Q2_K"}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:04.711000+00:00", "quantization": "Q2_K", "completed_requests": 1, "last_decode_tps": 130.81121126317808}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:08.950066+00:00", "quantization": "Q2_K", "completed_requests": 2, "last_decode_tps": 130.6388161413333}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:13.209927+00:00", "quantization": "Q2_K", "completed_requests": 3, "last_decode_tps": 130.78325605774734}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:17.575142+00:00", "quantization": "Q2_K", "completed_requests": 4, "last_decode_tps": 129.53699523349488}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:21.939060+00:00", "quantization": "Q2_K", "completed_requests": 5, "last_decode_tps": 128.13308589355023}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:26.253792+00:00", "quantization": "Q2_K", "completed_requests": 6, "last_decode_tps": 128.13620251437834}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:30.568987+00:00", "quantization": "Q2_K", "completed_requests": 7, "last_decode_tps": 127.37611924598323}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:34.924371+00:00", "quantization": "Q2_K", "completed_requests": 8, "last_decode_tps": 126.32093130415608}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:39.368883+00:00", "quantization": "Q2_K", "completed_requests": 9, "last_decode_tps": 127.30982627565193}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:43.752415+00:00", "quantization": "Q2_K", "completed_requests": 10, "last_decode_tps": 125.64046517951957}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:48.128638+00:00", "quantization": "Q2_K", "completed_requests": 11, "last_decode_tps": 125.2798263440184}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:52.539038+00:00", "quantization": "Q2_K", "completed_requests": 12, "last_decode_tps": 125.16689940524901}
+{"stage": "measuring", "timestamp": "2026-12-10T18:44:56.926685+00:00", "quantization": "Q2_K", "completed_requests": 13, "last_decode_tps": 124.99529127327396}
+{"stage": "measuring", "timestamp": "2026-12-10T18:45:01.359929+00:00", "quantization": "Q2_K", "completed_requests": 14, "last_decode_tps": 124.37859383549508}
+{"stage": "measuring", "timestamp": "2026-12-10T18:45:05.929998+00:00", "quantization": "Q2_K", "completed_requests": 15, "last_decode_tps": 122.76936945075244}
+{"stage": "complete", "timestamp": "2026-12-10T18:45:05.983612+00:00", "quantization": "Q2_K", "aggregate_decode_tps": 127.35425238584843, "aggregate_end_to_end_tps": 115.70844794156757}

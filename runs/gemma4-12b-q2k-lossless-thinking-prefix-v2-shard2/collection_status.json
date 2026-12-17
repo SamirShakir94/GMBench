@@ -1,0 +1,61 @@
+{
+  "status": "complete_with_context_failures",
+  "timestamp": "2026-12-10T14:57:34.648868+00:00",
+  "policy": "Fixed65536-token context. User instructed context exhaustion counts as failure. Stop that track; all remaining authored turns count0, without invented replies, history truncation or repeated context requests. Raw core summary remains incomplete to disclose missing replies.",
+  "authored_turns": 191,
+  "responses_received": 134,
+  "correct_turns": 16,
+  "tracks": [
+    {
+      "track": "S1T2",
+      "status": "complete",
+      "responses": 21,
+      "authored_turns": 21
+    },
+    {
+      "track": "S1T8",
+      "status": "terminal_context_limit",
+      "responses": 8,
+      "authored_turns": 30,
+      "failed_request_turn": 9,
+      "remaining_turns_counted_as_failures": 22,
+      "request_id": "ce9426d616a74f34be70ded6abb6c107"
+    },
+    {
+      "track": "S1T9",
+      "status": "terminal_context_limit",
+      "responses": 16,
+      "authored_turns": 31,
+      "failed_request_turn": 17,
+      "remaining_turns_counted_as_failures": 15,
+      "request_id": "7b4952be990b46c3ad0c4ea7a8480ac8"
+    },
+    {
+      "track": "S1T11",
+      "status": "complete",
+      "responses": 18,
+      "authored_turns": 18
+    },
+    {
+      "track": "S2T7",
+      "status": "complete",
+      "responses": 25,
+      "authored_turns": 25
+    },
+    {
+      "track": "S3T11",
+      "status": "terminal_context_limit",
+      "responses": 9,
+      "authored_turns": 29,
+      "failed_request_turn": 10,
+      "remaining_turns_counted_as_failures": 20,
+      "request_id": "5bd80a37d7a94d5db268d87f0975f893"
+    },
+    {
+      "track": "S3T12",
+      "status": "complete",
+      "responses": 37,
+      "authored_turns": 37
+    }
+  ]
+}

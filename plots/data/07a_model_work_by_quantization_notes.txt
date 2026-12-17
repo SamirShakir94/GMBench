@@ -1,0 +1,3 @@
+Estimated work = effective active parameters × mean total output tokens × measured relative time/token multiplier, divided by 10^12.
+Uses the full-precision calibration coefficients, rounded only in displayed labels. Factors were calibrated on Qwen 9B GGUF and transferred to other models and AWQ conditions as an exploratory assumption. This is not measured FLOPs or energy.
+Gemma 12B Q2_K averages 808 returned turns; all other conditions average 964. Missing replies do not contribute fictional zero-token generations.

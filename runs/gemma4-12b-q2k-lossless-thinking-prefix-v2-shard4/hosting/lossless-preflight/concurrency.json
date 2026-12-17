@@ -1,0 +1,1861 @@
+{
+  "configured_requests": 9,
+  "all_http200": true,
+  "excluded_from_scores": true,
+  "records": [
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic0: say43."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 32,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "reasoning_content": "*   Input: \"Diagnostic0: say43.\"\n    *   Context: This appears to be a prompt or a command, possibly"
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\n*   Input: \"Diagnostic0: say43.\"\n    *   Context: This appears to be a prompt or a command, possibly"
+            }
+          }
+        ],
+        "created": 1796910617,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 23,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 18
+          }
+        },
+        "id": "chatcmpl-53LMsas5PO834JHKVwK70US6dRytq2X0",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\n*   Input: \"Diagnostic0: say43.\"\n    *   Context: This appears to be a prompt or a command, possibly",
+          "tokens": [
+            100,
+            45518,
+            107,
+            236829,
+            139,
+            4661,
+            236787,
+            623,
+            121723,
+            236771,
+            236787,
+            1879,
+            236812,
+            236800,
+            1781,
+            107,
+            140,
+            236829,
+            139,
+            3637,
+            236787,
+            1174,
+            7412,
+            531,
+            577,
+            496,
+            11172,
+            653,
+            496,
+            4991,
+            236764,
+            11963
+          ],
+          "id_slot": 6,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 32,
+          "tokens_evaluated": 23,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 32,
+            "n_predict": 32,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nDiagnostic0: say43.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 54,
+          "timings": {
+            "cache_n": 18,
+            "prompt_n": 5,
+            "prompt_ms": 128.073,
+            "prompt_per_token_ms": 25.614600000000003,
+            "prompt_per_second": 39.040234866052955,
+            "predicted_n": 32,
+            "predicted_ms": 651.22,
+            "predicted_per_token_ms": 21.00709677419355,
+            "predicted_per_second": 47.60296059703325
+          }
+        },
+        "timings": {
+          "cache_n": 18,
+          "prompt_n": 5,
+          "prompt_ms": 128.073,
+          "prompt_per_token_ms": 25.614600000000003,
+          "prompt_per_second": 39.040234866052955,
+          "predicted_n": 32,
+          "predicted_ms": 651.22,
+          "predicted_per_token_ms": 21.00709677419355,
+          "predicted_per_second": 47.60296059703325
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 1.7378988559357822e-05,
+          "reserved_tokens": 34,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic1: say43."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 32,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "reasoning_content": "*   Input: \"Diagnostic1: say43.\"\n    *   Context: This seems like a request for a calculation or a specific"
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\n*   Input: \"Diagnostic1: say43.\"\n    *   Context: This seems like a request for a calculation or a specific"
+            }
+          }
+        ],
+        "created": 1796910617,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 23,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 18
+          }
+        },
+        "id": "chatcmpl-NEtfWwtLW5zJL4abfdO2TxlGWp6wO1PI",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\n*   Input: \"Diagnostic1: say43.\"\n    *   Context: This seems like a request for a calculation or a specific",
+          "tokens": [
+            100,
+            45518,
+            107,
+            236829,
+            139,
+            4661,
+            236787,
+            623,
+            121723,
+            236770,
+            236787,
+            1879,
+            236812,
+            236800,
+            1781,
+            107,
+            140,
+            236829,
+            139,
+            3637,
+            236787,
+            1174,
+            5072,
+            1133,
+            496,
+            2864,
+            573,
+            496,
+            14988,
+            653,
+            496,
+            3530
+          ],
+          "id_slot": 3,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 32,
+          "tokens_evaluated": 23,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 32,
+            "n_predict": 32,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nDiagnostic1: say43.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 54,
+          "timings": {
+            "cache_n": 18,
+            "prompt_n": 5,
+            "prompt_ms": 133.384,
+            "prompt_per_token_ms": 26.676799999999997,
+            "prompt_per_second": 37.485755412943085,
+            "predicted_n": 32,
+            "predicted_ms": 651.691,
+            "predicted_per_token_ms": 21.022290322580645,
+            "predicted_per_second": 47.568556263628004
+          }
+        },
+        "timings": {
+          "cache_n": 18,
+          "prompt_n": 5,
+          "prompt_ms": 133.384,
+          "prompt_per_token_ms": 26.676799999999997,
+          "prompt_per_second": 37.485755412943085,
+          "predicted_n": 32,
+          "predicted_ms": 651.691,
+          "predicted_per_token_ms": 21.022290322580645,
+          "predicted_per_second": 47.568556263628004
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 2.0139996195212007e-05,
+          "reserved_tokens": 34,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic2: say43."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 32,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "reasoning_content": "*   Input: \"Diagnostic2: say43.\"\n    *   Context: This appears to be a prompt for an AI (like"
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\n*   Input: \"Diagnostic2: say43.\"\n    *   Context: This appears to be a prompt for an AI (like"
+            }
+          }
+        ],
+        "created": 1796910617,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 23,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 18
+          }
+        },
+        "id": "chatcmpl-kogiaFPy9DFFDSZ0NBNiyvyU9FhRrqxL",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\n*   Input: \"Diagnostic2: say43.\"\n    *   Context: This appears to be a prompt for an AI (like",
+          "tokens": [
+            100,
+            45518,
+            107,
+            236829,
+            139,
+            4661,
+            236787,
+            623,
+            121723,
+            236778,
+            236787,
+            1879,
+            236812,
+            236800,
+            1781,
+            107,
+            140,
+            236829,
+            139,
+            3637,
+            236787,
+            1174,
+            7412,
+            531,
+            577,
+            496,
+            11172,
+            573,
+            614,
+            12498,
+            568,
+            5282
+          ],
+          "id_slot": 4,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 32,
+          "tokens_evaluated": 23,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 32,
+            "n_predict": 32,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nDiagnostic2: say43.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 54,
+          "timings": {
+            "cache_n": 18,
+            "prompt_n": 5,
+            "prompt_ms": 131.528,
+            "prompt_per_token_ms": 26.3056,
+            "prompt_per_second": 38.014719299312695,
+            "predicted_n": 32,
+            "predicted_ms": 651.547,
+            "predicted_per_token_ms": 21.017645161290325,
+            "predicted_per_second": 47.57906950688131
+          }
+        },
+        "timings": {
+          "cache_n": 18,
+          "prompt_n": 5,
+          "prompt_ms": 131.528,
+          "prompt_per_token_ms": 26.3056,
+          "prompt_per_second": 38.014719299312695,
+          "predicted_n": 32,
+          "predicted_ms": 651.547,
+          "predicted_per_token_ms": 21.017645161290325,
+          "predicted_per_second": 47.57906950688131
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 1.889999839477241e-05,
+          "reserved_tokens": 34,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic3: say43."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 32,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "reasoning_content": "*   Input: \"Diagnostic3: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\n*   Input: \"Diagnostic3: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            }
+          }
+        ],
+        "created": 1796910617,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 23,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 18
+          }
+        },
+        "id": "chatcmpl-NBVrEPIlGpsycvbvICcr3uUldUY57bZ8",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\n*   Input: \"Diagnostic3: say43.\"\n    *   Context: This appears to be a specific command, code, or",
+          "tokens": [
+            100,
+            45518,
+            107,
+            236829,
+            139,
+            4661,
+            236787,
+            623,
+            121723,
+            236800,
+            236787,
+            1879,
+            236812,
+            236800,
+            1781,
+            107,
+            140,
+            236829,
+            139,
+            3637,
+            236787,
+            1174,
+            7412,
+            531,
+            577,
+            496,
+            3530,
+            4991,
+            236764,
+            3393,
+            236764,
+            653
+          ],
+          "id_slot": 5,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 32,
+          "tokens_evaluated": 23,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 32,
+            "n_predict": 32,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nDiagnostic3: say43.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 54,
+          "timings": {
+            "cache_n": 18,
+            "prompt_n": 5,
+            "prompt_ms": 129.829,
+            "prompt_per_token_ms": 25.9658,
+            "prompt_per_second": 38.512196812730586,
+            "predicted_n": 32,
+            "predicted_ms": 651.404,
+            "predicted_per_token_ms": 21.013032258064516,
+            "predicted_per_second": 47.58951434133042
+          }
+        },
+        "timings": {
+          "cache_n": 18,
+          "prompt_n": 5,
+          "prompt_ms": 129.829,
+          "prompt_per_token_ms": 25.9658,
+          "prompt_per_second": 38.512196812730586,
+          "predicted_n": 32,
+          "predicted_ms": 651.404,
+          "predicted_per_token_ms": 21.013032258064516,
+          "predicted_per_second": 47.58951434133042
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 1.697000698186457e-05,
+          "reserved_tokens": 34,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic4: say43."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 32,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "reasoning_content": "*   Input: \"Diagnostic4: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\n*   Input: \"Diagnostic4: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            }
+          }
+        ],
+        "created": 1796910617,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 23,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 18
+          }
+        },
+        "id": "chatcmpl-8Dljd893rYBovZNzw9Gn0d82uAeuJAXn",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\n*   Input: \"Diagnostic4: say43.\"\n    *   Context: This appears to be a specific command, code, or",
+          "tokens": [
+            100,
+            45518,
+            107,
+            236829,
+            139,
+            4661,
+            236787,
+            623,
+            121723,
+            236812,
+            236787,
+            1879,
+            236812,
+            236800,
+            1781,
+            107,
+            140,
+            236829,
+            139,
+            3637,
+            236787,
+            1174,
+            7412,
+            531,
+            577,
+            496,
+            3530,
+            4991,
+            236764,
+            3393,
+            236764,
+            653
+          ],
+          "id_slot": 8,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 32,
+          "tokens_evaluated": 23,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 32,
+            "n_predict": 32,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nDiagnostic4: say43.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 54,
+          "timings": {
+            "cache_n": 18,
+            "prompt_n": 5,
+            "prompt_ms": 124.802,
+            "prompt_per_token_ms": 24.9604,
+            "prompt_per_second": 40.063460521466,
+            "predicted_n": 32,
+            "predicted_ms": 650.883,
+            "predicted_per_token_ms": 20.996225806451616,
+            "predicted_per_second": 47.62760741945941
+          }
+        },
+        "timings": {
+          "cache_n": 18,
+          "prompt_n": 5,
+          "prompt_ms": 124.802,
+          "prompt_per_token_ms": 24.9604,
+          "prompt_per_second": 40.063460521466,
+          "predicted_n": 32,
+          "predicted_ms": 650.883,
+          "predicted_per_token_ms": 20.996225806451616,
+          "predicted_per_second": 47.62760741945941
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 1.763999171089381e-05,
+          "reserved_tokens": 34,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic5: say43."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 32,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "reasoning_content": "*   Input: \"Diagnostic5: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\n*   Input: \"Diagnostic5: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            }
+          }
+        ],
+        "created": 1796910617,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 23,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 18
+          }
+        },
+        "id": "chatcmpl-rO6GklWNaYpUQh0bx6xIO3xb88iyw0VI",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\n*   Input: \"Diagnostic5: say43.\"\n    *   Context: This appears to be a specific command, code, or",
+          "tokens": [
+            100,
+            45518,
+            107,
+            236829,
+            139,
+            4661,
+            236787,
+            623,
+            121723,
+            236810,
+            236787,
+            1879,
+            236812,
+            236800,
+            1781,
+            107,
+            140,
+            236829,
+            139,
+            3637,
+            236787,
+            1174,
+            7412,
+            531,
+            577,
+            496,
+            3530,
+            4991,
+            236764,
+            3393,
+            236764,
+            653
+          ],
+          "id_slot": 0,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 32,
+          "tokens_evaluated": 23,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 32,
+            "n_predict": 32,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nDiagnostic5: say43.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 54,
+          "timings": {
+            "cache_n": 18,
+            "prompt_n": 5,
+            "prompt_ms": 114.752,
+            "prompt_per_token_ms": 22.9504,
+            "prompt_per_second": 43.57222532069158,
+            "predicted_n": 32,
+            "predicted_ms": 725.989,
+            "predicted_per_token_ms": 23.419,
+            "predicted_per_second": 42.70037149323199
+          }
+        },
+        "timings": {
+          "cache_n": 18,
+          "prompt_n": 5,
+          "prompt_ms": 114.752,
+          "prompt_per_token_ms": 22.9504,
+          "prompt_per_second": 43.57222532069158,
+          "predicted_n": 32,
+          "predicted_ms": 725.989,
+          "predicted_per_token_ms": 23.419,
+          "predicted_per_second": 42.70037149323199
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 2.265999501105398e-05,
+          "reserved_tokens": 34,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic6: say43."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 32,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "reasoning_content": "*   Input: \"Diagnostic6: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\n*   Input: \"Diagnostic6: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            }
+          }
+        ],
+        "created": 1796910617,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 23,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 18
+          }
+        },
+        "id": "chatcmpl-jZS0XrHZTcneD88Bup8YLvPWfPS97mHX",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\n*   Input: \"Diagnostic6: say43.\"\n    *   Context: This appears to be a specific command, code, or",
+          "tokens": [
+            100,
+            45518,
+            107,
+            236829,
+            139,
+            4661,
+            236787,
+            623,
+            121723,
+            236825,
+            236787,
+            1879,
+            236812,
+            236800,
+            1781,
+            107,
+            140,
+            236829,
+            139,
+            3637,
+            236787,
+            1174,
+            7412,
+            531,
+            577,
+            496,
+            3530,
+            4991,
+            236764,
+            3393,
+            236764,
+            653
+          ],
+          "id_slot": 1,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 32,
+          "tokens_evaluated": 23,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 32,
+            "n_predict": 32,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nDiagnostic6: say43.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 54,
+          "timings": {
+            "cache_n": 18,
+            "prompt_n": 5,
+            "prompt_ms": 113.018,
+            "prompt_per_token_ms": 22.6036,
+            "prompt_per_second": 44.24074041303156,
+            "predicted_n": 32,
+            "predicted_ms": 725.872,
+            "predicted_per_token_ms": 23.415225806451613,
+            "predicted_per_second": 42.70725417153437
+          }
+        },
+        "timings": {
+          "cache_n": 18,
+          "prompt_n": 5,
+          "prompt_ms": 113.018,
+          "prompt_per_token_ms": 22.6036,
+          "prompt_per_second": 44.24074041303156,
+          "predicted_n": 32,
+          "predicted_ms": 725.872,
+          "predicted_per_token_ms": 23.415225806451613,
+          "predicted_per_second": 42.70725417153437
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 1.903899828903377e-05,
+          "reserved_tokens": 34,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic7: say43."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 32,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "reasoning_content": "*   Input: \"Diagnostic7: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\n*   Input: \"Diagnostic7: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            }
+          }
+        ],
+        "created": 1796910617,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 23,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 18
+          }
+        },
+        "id": "chatcmpl-Nipq7gb715xQgWf7OfjCf1ZyJJb8t73g",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\n*   Input: \"Diagnostic7: say43.\"\n    *   Context: This appears to be a specific command, code, or",
+          "tokens": [
+            100,
+            45518,
+            107,
+            236829,
+            139,
+            4661,
+            236787,
+            623,
+            121723,
+            236832,
+            236787,
+            1879,
+            236812,
+            236800,
+            1781,
+            107,
+            140,
+            236829,
+            139,
+            3637,
+            236787,
+            1174,
+            7412,
+            531,
+            577,
+            496,
+            3530,
+            4991,
+            236764,
+            3393,
+            236764,
+            653
+          ],
+          "id_slot": 2,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 32,
+          "tokens_evaluated": 23,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 32,
+            "n_predict": 32,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nDiagnostic7: say43.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 54,
+          "timings": {
+            "cache_n": 18,
+            "prompt_n": 5,
+            "prompt_ms": 111.307,
+            "prompt_per_token_ms": 22.261400000000002,
+            "prompt_per_second": 44.92080462145238,
+            "predicted_n": 32,
+            "predicted_ms": 725.741,
+            "predicted_per_token_ms": 23.410999999999998,
+            "predicted_per_second": 42.71496305155696
+          }
+        },
+        "timings": {
+          "cache_n": 18,
+          "prompt_n": 5,
+          "prompt_ms": 111.307,
+          "prompt_per_token_ms": 22.261400000000002,
+          "prompt_per_second": 44.92080462145238,
+          "predicted_n": 32,
+          "predicted_ms": 725.741,
+          "predicted_per_token_ms": 23.410999999999998,
+          "predicted_per_second": 42.71496305155696
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 1.9140003132633865e-05,
+          "reserved_tokens": 34,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic8: say43."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 32,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "",
+              "reasoning_content": "*   Input: \"Diagnostic8: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\n*   Input: \"Diagnostic8: say43.\"\n    *   Context: This appears to be a specific command, code, or"
+            }
+          }
+        ],
+        "created": 1796910617,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 23,
+          "total_tokens": 55,
+          "prompt_tokens_details": {
+            "cached_tokens": 18
+          }
+        },
+        "id": "chatcmpl-Mt0cXyfDtox85ttpej1O7vbIV2fgOyMn",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\n*   Input: \"Diagnostic8: say43.\"\n    *   Context: This appears to be a specific command, code, or",
+          "tokens": [
+            100,
+            45518,
+            107,
+            236829,
+            139,
+            4661,
+            236787,
+            623,
+            121723,
+            236828,
+            236787,
+            1879,
+            236812,
+            236800,
+            1781,
+            107,
+            140,
+            236829,
+            139,
+            3637,
+            236787,
+            1174,
+            7412,
+            531,
+            577,
+            496,
+            3530,
+            4991,
+            236764,
+            3393,
+            236764,
+            653
+          ],
+          "id_slot": 7,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 32,
+          "tokens_evaluated": 23,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 32,
+            "n_predict": 32,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nDiagnostic8: say43.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 54,
+          "timings": {
+            "cache_n": 18,
+            "prompt_n": 5,
+            "prompt_ms": 126.436,
+            "prompt_per_token_ms": 25.287200000000002,
+            "prompt_per_second": 39.545699009775696,
+            "predicted_n": 32,
+            "predicted_ms": 651.053,
+            "predicted_per_token_ms": 21.001709677419356,
+            "predicted_per_second": 47.615171115101234
+          }
+        },
+        "timings": {
+          "cache_n": 18,
+          "prompt_n": 5,
+          "prompt_ms": 126.436,
+          "prompt_per_token_ms": 25.287200000000002,
+          "prompt_per_second": 39.545699009775696,
+          "predicted_n": 32,
+          "predicted_ms": 651.053,
+          "predicted_per_token_ms": 21.001709677419356,
+          "predicted_per_second": 47.615171115101234
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 1.7439990187995136e-05,
+          "reserved_tokens": 34,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    }
+  ]
+}

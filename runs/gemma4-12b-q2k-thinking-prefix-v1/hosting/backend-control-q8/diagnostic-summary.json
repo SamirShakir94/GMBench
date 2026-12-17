@@ -1,0 +1,67 @@
+{
+  "scope": "Six-turn backend diagnostic only; excluded from full benchmark results",
+  "purpose": "Check native Gemma12B at higher precision after unusually weak Q2_K pilot",
+  "started_at": "2026-12-10T11:19:44.003278+00:00",
+  "model": {
+    "label": "gemma4-12b-q8-native-backend-control",
+    "model": "bartowski/gemma-4-12B-it-GGUF",
+    "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+    "base_model": "google/gemma-4-12B-it",
+    "gguf": {
+      "name": "gemma-4-12B-it-Q8_0.gguf",
+      "bytes": 12669647328,
+      "sha256": "929bd294cbdc59e41450488bea524a174f1c6ddc43f140fdb5905a5fd1e41969"
+    },
+    "pod_id": "a5bhz7gssyqdet",
+    "concurrency": 3,
+    "served_model": "gemma4-12b-q8-native-backend-control",
+    "run": "runs/gemma4-12b-q2k-thinking-prefix-v1",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 64,
+    "presence_penalty": 0.0,
+    "template_path": "/workspace/benchmark/deployments/gemma4-12b-awq-int8-thinking-prefix-v1/chat-template.txt",
+    "tokenizer_path": "/workspace/benchmark/deployments/gemma4-12b-awq-int8-thinking-prefix-v1/tokenizer",
+    "int8_label": "gemma4-12b-awq-int8-thinking-prefix-v1"
+  },
+  "completed_at": "2026-12-10T11:21:58.629374+00:00",
+  "turns": 6,
+  "correct": 6,
+  "schema_valid": 6,
+  "caps": 0,
+  "statuses": [
+    {
+      "track": "S1T1",
+      "turn": 1,
+      "status": "correct"
+    },
+    {
+      "track": "S1T1",
+      "turn": 2,
+      "status": "correct"
+    },
+    {
+      "track": "S2T1",
+      "turn": 1,
+      "status": "correct"
+    },
+    {
+      "track": "S2T1",
+      "turn": 2,
+      "status": "correct"
+    },
+    {
+      "track": "S3T1",
+      "turn": 1,
+      "status": "correct"
+    },
+    {
+      "track": "S3T1",
+      "turn": 2,
+      "status": "correct"
+    }
+  ],
+  "checkpoint_verified": true,
+  "tokenizer_identical_to_q2k": true,
+  "passed_infrastructure": true
+}

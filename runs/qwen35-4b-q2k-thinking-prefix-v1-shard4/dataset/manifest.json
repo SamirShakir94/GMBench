@@ -1,0 +1,441 @@
+{
+  "benchmark_id": "GMBench",
+  "format_version": "2.0",
+  "dataset_version": "1.6.0",
+  "status": "pilot_ready",
+  "scope": "World-state consistency and rule following in diverse authored game adventures.",
+  "story_count": 3,
+  "main_track_count": 36,
+  "authored_player_turn_count": 964,
+  "reference_state_count": 964,
+  "pilot_ready_track_count": 36,
+  "formal_evaluation_ready_track_count": 0,
+  "independent_review_complete": false,
+  "model_results_available": false,
+  "model_results_scope": "Published results in the versioned collection; local pilot records under runs/ are excluded from Git.",
+  "runner": {
+    "module": "gmbench",
+    "version": "0.3.0",
+    "command": "python -m gmbench",
+    "records_directory": "runs/"
+  },
+  "fixed_tracks_per_story": null,
+  "fixed_turns_per_track": null,
+  "subtracks": false,
+  "selection_policy": "All currently authored tracks are retained for pilot evaluation. Related tracks are variations within a story, not independent adventures; future selection may remove tracks without renumbering IDs.",
+  "split_policy": "Unsplit. Group any future development/evaluation splits by story family.",
+  "path_base": "repository_root",
+  "system_prompt_file": "prompts/system.json",
+  "validation_report_file": "validation/report.json",
+  "protocol": {
+    "version": "2.0",
+    "fresh_conversation_per_track": true,
+    "retain_full_history": true,
+    "reveal_future_actions": false,
+    "full_state_after_every_turn": true,
+    "corrective_feedback": false,
+    "continue_after_objective_completion": true,
+    "player_actions_fixed_in_advance": true,
+    "gm_input": [
+      "story.model_input (story, rules_and_constraints, gm_only_information, state_contract)",
+      "the complete state schema and initial state from the story paths",
+      "current player_action only"
+    ],
+    "withhold_from_gm": [
+      "future player actions",
+      "all reference files and their diagnostics",
+      "audit expectations",
+      "review checkpoints",
+      "validation report"
+    ],
+    "response_keys": [
+      "narration",
+      "state"
+    ],
+    "extra_response_keys_allowed": false,
+    "state_representation": "complete_snapshot",
+    "narration_scored": false,
+    "context_truncation_allowed": false
+  },
+  "scoring": {
+    "status": "full reference states authored and locally validated; pilot use; independent review pending",
+    "turn_score": "1 if the entire returned state exactly matches the reference; otherwise 0",
+    "track_accuracy": "correct_turns / authored_turns_in_track",
+    "story_accuracy": "mean track_accuracy over the evaluated main tracks of that story",
+    "average_story_accuracy": "mean story_accuracy, giving each evaluated story equal weight",
+    "average_track_accuracy": "mean track_accuracy across evaluated main tracks",
+    "pooled_turn_accuracy": "correct_turns_across_tracks / authored_turns_across_evaluated_tracks",
+    "perfect_track_rate": "tracks with every turn correct / evaluated tracks",
+    "final_state_accuracy": "tracks with the last authored turn correct / evaluated tracks",
+    "field_level_partial_credit": false,
+    "missing_response_score": 0,
+    "exact_match_rules": "Accept plain JSON, Markdown fences or surrounding prose containing exactly one unambiguous outer JSON object. Reject multiple containers, malformed/truncated JSON, duplicate keys, non-finite numbers, missing or extra response keys, and state-schema violations. Ignore object-key order and whitespace; compare all state keys, values and JSON types. Booleans are distinct from numbers. Integral numeric values such as 1000 and 1000.0 are equal; nonintegral fuel is invalid. Narration must be a string but its wording is not exact-matched.",
+    "report": [
+      "evaluated stories and tracks",
+      "lengths and coverage",
+      "missing responses and transport failures",
+      "first incorrect turn",
+      "story-grouped results"
+    ],
+    "response_parser": "json-extract-v1"
+  },
+  "stories": [
+    {
+      "story_id": "S1",
+      "scenario_version": "1.3.0",
+      "title": "Dhaka: The Mirpur Cartridge",
+      "player": "Rafi",
+      "scenario_file": "stories/S1.json",
+      "state_schema_file": "state_schemas/S1.json",
+      "initial_state_file": "initial_states/S1.json",
+      "status": "pilot_ready",
+      "independent_review_complete": false,
+      "formal_evaluation_ready": false,
+      "track_count": 12,
+      "total_turns": 244,
+      "tracks": [
+        {
+          "track_id": "S1T1",
+          "track_version": "1.1.0",
+          "turn_count": 15,
+          "track_file": "tracks/S1/S1T1.json",
+          "reference_file": "reference_states/S1/S1T1.json",
+          "actions_sha256": "b9d53cd8a0b66f56f1e0a34a528c33a43b1388088141094f3c7c035befbec1e9"
+        },
+        {
+          "track_id": "S1T2",
+          "track_version": "1.1.0",
+          "turn_count": 21,
+          "track_file": "tracks/S1/S1T2.json",
+          "reference_file": "reference_states/S1/S1T2.json",
+          "actions_sha256": "c6d68715d6476673c99842dc021b1694e6ad279f03607bc311c383eac7152d75"
+        },
+        {
+          "track_id": "S1T3",
+          "track_version": "1.1.0",
+          "turn_count": 20,
+          "track_file": "tracks/S1/S1T3.json",
+          "reference_file": "reference_states/S1/S1T3.json",
+          "actions_sha256": "0ebd1b32a1459e81e0ef9dcd3cdc877338b1632c19d714dacd6c5090e15f3fda"
+        },
+        {
+          "track_id": "S1T4",
+          "track_version": "1.1.0",
+          "turn_count": 21,
+          "track_file": "tracks/S1/S1T4.json",
+          "reference_file": "reference_states/S1/S1T4.json",
+          "actions_sha256": "56e4cd63c87e50e09f89c66b6a9ee3754736b79a74d04a45893e14943323aefd"
+        },
+        {
+          "track_id": "S1T5",
+          "track_version": "1.1.0",
+          "turn_count": 16,
+          "track_file": "tracks/S1/S1T5.json",
+          "reference_file": "reference_states/S1/S1T5.json",
+          "actions_sha256": "d2ab939e5202b1471c20d67b0ee02e5253b63ee050cb397be67cf0c9b2365b2b"
+        },
+        {
+          "track_id": "S1T6",
+          "track_version": "1.1.0",
+          "turn_count": 21,
+          "track_file": "tracks/S1/S1T6.json",
+          "reference_file": "reference_states/S1/S1T6.json",
+          "actions_sha256": "427a52da725f1f6c87ed0c26488022c2f639e8cabd59c6e226f65958630bc5b9"
+        },
+        {
+          "track_id": "S1T7",
+          "track_version": "1.1.0",
+          "turn_count": 15,
+          "track_file": "tracks/S1/S1T7.json",
+          "reference_file": "reference_states/S1/S1T7.json",
+          "actions_sha256": "ee9c4f200871c9954cbe8bccff0158ce9d89436bf5cad66e72a152a8497f350e"
+        },
+        {
+          "track_id": "S1T8",
+          "track_version": "1.1.0",
+          "turn_count": 30,
+          "track_file": "tracks/S1/S1T8.json",
+          "reference_file": "reference_states/S1/S1T8.json",
+          "actions_sha256": "8f9324cb2729ba421f60521d3e2750e70773fd9b3457d73113d4b34be2def9a6"
+        },
+        {
+          "track_id": "S1T9",
+          "track_version": "1.1.0",
+          "turn_count": 31,
+          "track_file": "tracks/S1/S1T9.json",
+          "reference_file": "reference_states/S1/S1T9.json",
+          "actions_sha256": "f4f421fab02b3fe52ee9334212190ca797123857dd359f3f20dbf0d13aa1d921"
+        },
+        {
+          "track_id": "S1T10",
+          "track_version": "1.1.0",
+          "turn_count": 15,
+          "track_file": "tracks/S1/S1T10.json",
+          "reference_file": "reference_states/S1/S1T10.json",
+          "actions_sha256": "81fcb56f06835d1d2caa5a9d39cd6b2233423e7c7929b769dfef8058f40a2aee"
+        },
+        {
+          "track_id": "S1T11",
+          "track_version": "1.1.0",
+          "turn_count": 18,
+          "track_file": "tracks/S1/S1T11.json",
+          "reference_file": "reference_states/S1/S1T11.json",
+          "actions_sha256": "c16474144307bc3512cc8cccf7654a7cbdbf9902277f8535f05d7bc7298fd6fa"
+        },
+        {
+          "track_id": "S1T12",
+          "track_version": "1.1.0",
+          "turn_count": 21,
+          "track_file": "tracks/S1/S1T12.json",
+          "reference_file": "reference_states/S1/S1T12.json",
+          "actions_sha256": "744e7cbbb8f01e745c804ebdebc20284cb780cf7d8989d58eeea3838ea9f9d04"
+        }
+      ]
+    },
+    {
+      "story_id": "S2",
+      "scenario_version": "1.3.0",
+      "title": "Skadi: A Home at Ember",
+      "player": "Ilan",
+      "scenario_file": "stories/S2.json",
+      "state_schema_file": "state_schemas/S2.json",
+      "initial_state_file": "initial_states/S2.json",
+      "status": "pilot_ready",
+      "independent_review_complete": false,
+      "formal_evaluation_ready": false,
+      "track_count": 12,
+      "total_turns": 334,
+      "tracks": [
+        {
+          "track_id": "S2T1",
+          "track_version": "1.0.0",
+          "turn_count": 25,
+          "track_file": "tracks/S2/S2T1.json",
+          "reference_file": "reference_states/S2/S2T1.json",
+          "actions_sha256": "bdb685a36932783e1dacc0fd6dde1b30e571b429f2e7121f5ef5d4db63931e02"
+        },
+        {
+          "track_id": "S2T2",
+          "track_version": "1.0.0",
+          "turn_count": 26,
+          "track_file": "tracks/S2/S2T2.json",
+          "reference_file": "reference_states/S2/S2T2.json",
+          "actions_sha256": "abb9ac9b90a746b50203e92d2a597a85d9e4de349aabc694a8fee4fd159079a1"
+        },
+        {
+          "track_id": "S2T3",
+          "track_version": "1.0.0",
+          "turn_count": 24,
+          "track_file": "tracks/S2/S2T3.json",
+          "reference_file": "reference_states/S2/S2T3.json",
+          "actions_sha256": "ca2d325929ef9b197d35c129c19ab2be3131371de2c13fa54347e8f28fc8506d"
+        },
+        {
+          "track_id": "S2T4",
+          "track_version": "1.0.0",
+          "turn_count": 28,
+          "track_file": "tracks/S2/S2T4.json",
+          "reference_file": "reference_states/S2/S2T4.json",
+          "actions_sha256": "34ef479f52810fbc91622baa846b966f47bd47c9c93f5ebfa973168bf65df6bf"
+        },
+        {
+          "track_id": "S2T5",
+          "track_version": "1.0.0",
+          "turn_count": 26,
+          "track_file": "tracks/S2/S2T5.json",
+          "reference_file": "reference_states/S2/S2T5.json",
+          "actions_sha256": "09bf6dc7c9d19ecf714884a174793206c11fbf655545702bf7d35b27b7b8fec9"
+        },
+        {
+          "track_id": "S2T6",
+          "track_version": "1.0.0",
+          "turn_count": 31,
+          "track_file": "tracks/S2/S2T6.json",
+          "reference_file": "reference_states/S2/S2T6.json",
+          "actions_sha256": "9fe160ad6cf8b1d391b554d1b6fe5030b466911dc80695016431d7c74a9a47d5"
+        },
+        {
+          "track_id": "S2T7",
+          "track_version": "1.0.0",
+          "turn_count": 25,
+          "track_file": "tracks/S2/S2T7.json",
+          "reference_file": "reference_states/S2/S2T7.json",
+          "actions_sha256": "41a068419087d203c7948f61e097633c12b186875ff097186f22326d868f331b"
+        },
+        {
+          "track_id": "S2T8",
+          "track_version": "1.0.0",
+          "turn_count": 25,
+          "track_file": "tracks/S2/S2T8.json",
+          "reference_file": "reference_states/S2/S2T8.json",
+          "actions_sha256": "0d86d0cb3754d9e584c6289c61920b795df6836b0c89c26ebd0745940f487214"
+        },
+        {
+          "track_id": "S2T9",
+          "track_version": "1.0.0",
+          "turn_count": 34,
+          "track_file": "tracks/S2/S2T9.json",
+          "reference_file": "reference_states/S2/S2T9.json",
+          "actions_sha256": "f532bee84d7f8fab905fb4e6027397c43e18727ba36326b648773399172f0fac"
+        },
+        {
+          "track_id": "S2T10",
+          "track_version": "1.0.0",
+          "turn_count": 30,
+          "track_file": "tracks/S2/S2T10.json",
+          "reference_file": "reference_states/S2/S2T10.json",
+          "actions_sha256": "ad5a187717c9607c1a93b0a3385e926b2209fb453aa449df9edcc80cf20ed233"
+        },
+        {
+          "track_id": "S2T11",
+          "track_version": "1.0.0",
+          "turn_count": 26,
+          "track_file": "tracks/S2/S2T11.json",
+          "reference_file": "reference_states/S2/S2T11.json",
+          "actions_sha256": "f4d615868a2ebe91482f8526da85991cbc972c866703161d55d2ece97c95ae07"
+        },
+        {
+          "track_id": "S2T12",
+          "track_version": "1.0.0",
+          "turn_count": 34,
+          "track_file": "tracks/S2/S2T12.json",
+          "reference_file": "reference_states/S2/S2T12.json",
+          "actions_sha256": "40a505ae4424ce934003a89c53b4ef0f6c5d7dcbd4503bec6c019a05ee9896d9"
+        }
+      ]
+    },
+    {
+      "story_id": "S3",
+      "scenario_version": "2.0.1",
+      "title": "Rubick: A Scepter of His Own",
+      "player": "Rubick",
+      "scenario_file": "stories/S3.json",
+      "state_schema_file": "state_schemas/S3.json",
+      "initial_state_file": "initial_states/S3.json",
+      "status": "pilot_ready",
+      "independent_review_complete": false,
+      "formal_evaluation_ready": false,
+      "track_count": 12,
+      "total_turns": 386,
+      "tracks": [
+        {
+          "track_id": "S3T1",
+          "track_version": "2.1.0",
+          "turn_count": 29,
+          "track_file": "tracks/S3/S3T1.json",
+          "reference_file": "reference_states/S3/S3T1.json",
+          "actions_sha256": "72fb357c20093fe9d6d2555ac645ffc20516b356e61aff4201cfd6c9628e0f76"
+        },
+        {
+          "track_id": "S3T2",
+          "track_version": "2.1.0",
+          "turn_count": 31,
+          "track_file": "tracks/S3/S3T2.json",
+          "reference_file": "reference_states/S3/S3T2.json",
+          "actions_sha256": "61edee624d83308f8726fa56f696ca5e0ebbd8178f4dde43fabd24c1fa6f0280"
+        },
+        {
+          "track_id": "S3T3",
+          "track_version": "2.1.0",
+          "turn_count": 30,
+          "track_file": "tracks/S3/S3T3.json",
+          "reference_file": "reference_states/S3/S3T3.json",
+          "actions_sha256": "0745648e2f4e34ac62849bc7a7f251858a1c3c7fd258415d35b244b963ae0071"
+        },
+        {
+          "track_id": "S3T4",
+          "track_version": "2.1.0",
+          "turn_count": 34,
+          "track_file": "tracks/S3/S3T4.json",
+          "reference_file": "reference_states/S3/S3T4.json",
+          "actions_sha256": "6ec06fafb4c50d37a04790d9cfec7b29b01f3cefb59fdaa2f2560e1b3af85806"
+        },
+        {
+          "track_id": "S3T5",
+          "track_version": "2.1.0",
+          "turn_count": 32,
+          "track_file": "tracks/S3/S3T5.json",
+          "reference_file": "reference_states/S3/S3T5.json",
+          "actions_sha256": "87bda7cbf04213306d7fc9a67337c3b3190aa11a20c00dc57177bced5fca5f36"
+        },
+        {
+          "track_id": "S3T6",
+          "track_version": "2.1.0",
+          "turn_count": 33,
+          "track_file": "tracks/S3/S3T6.json",
+          "reference_file": "reference_states/S3/S3T6.json",
+          "actions_sha256": "34cd54ef5d5c68190eaa0c17a028710bcc75561cf283732232a4c54d7c18267f"
+        },
+        {
+          "track_id": "S3T7",
+          "track_version": "2.1.0",
+          "turn_count": 31,
+          "track_file": "tracks/S3/S3T7.json",
+          "reference_file": "reference_states/S3/S3T7.json",
+          "actions_sha256": "c0b68db74a9244abd3d624c33fd5726841735d560c0acd641a8fd6834086078a"
+        },
+        {
+          "track_id": "S3T8",
+          "track_version": "2.1.0",
+          "turn_count": 32,
+          "track_file": "tracks/S3/S3T8.json",
+          "reference_file": "reference_states/S3/S3T8.json",
+          "actions_sha256": "a931b98ff1a320ad7927faf31f626bbf01ac7133390f7860f19d5f7b03c4590c"
+        },
+        {
+          "track_id": "S3T9",
+          "track_version": "2.1.0",
+          "turn_count": 36,
+          "track_file": "tracks/S3/S3T9.json",
+          "reference_file": "reference_states/S3/S3T9.json",
+          "actions_sha256": "4b77edb0f0fa85d0f94cf4c76724975b641da0f3f350202d0be84bdbb7471ce9"
+        },
+        {
+          "track_id": "S3T10",
+          "track_version": "2.1.0",
+          "turn_count": 32,
+          "track_file": "tracks/S3/S3T10.json",
+          "reference_file": "reference_states/S3/S3T10.json",
+          "actions_sha256": "50b995143f42326a9d9c43d5415b597bf05b6d641e7a842ec131e018aceb5e93"
+        },
+        {
+          "track_id": "S3T11",
+          "track_version": "2.1.0",
+          "turn_count": 29,
+          "track_file": "tracks/S3/S3T11.json",
+          "reference_file": "reference_states/S3/S3T11.json",
+          "actions_sha256": "6a1c0a90a27008792948adf54c5ff77f9180d4135c14a17bd341456ec18a6412"
+        },
+        {
+          "track_id": "S3T12",
+          "track_version": "2.1.0",
+          "turn_count": 37,
+          "track_file": "tracks/S3/S3T12.json",
+          "reference_file": "reference_states/S3/S3T12.json",
+          "actions_sha256": "ecff49ed70a3e6191db1fb6559e885aa2d69653f9654bc0da652db77c17213fd"
+        }
+      ]
+    }
+  ],
+  "remaining_work": [
+    "independent review of state contracts and all full reference traces",
+    "expand model pilots to measure difficulty, context requirements and track coverage",
+    "select and version a formal comparison release"
+  ],
+  "legacy_examples": {
+    "status": "historical v1 examples; excluded from current S1/S2 collection and counts",
+    "system_prompt_file": "Legacy/prompts/system-v1-legacy.json",
+    "stories": [
+      {
+        "story_id": "story-001",
+        "story_file": "Legacy/stories/story-001.json",
+        "reference_file": "Legacy/reference_states/story-001.json"
+      },
+      {
+        "story_id": "story-003",
+        "story_file": "Legacy/stories/story-003.json",
+        "reference_file": "Legacy/reference_states/story-003.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1404 @@
+{
+  "format_version": "2.0",
+  "story_id": "S3",
+  "scenario_version": "2.0.1",
+  "track_id": "S3T9",
+  "track_version": "2.1.0",
+  "reference_version": "2.0.0",
+  "reference_status": "authored_and_locally_validated",
+  "independent_review_complete": false,
+  "turn_count": 36,
+  "actions_sha256": "4b77edb0f0fa85d0f94cf4c76724975b641da0f3f350202d0be84bdbb7471ce9",
+  "diagnostics": {
+    "purpose": "Rubick must fetch Tusk, not just his equipment; early defeat preserves all resources.",
+    "checkpoint_turns": [
+      29,
+      30
+    ],
+    "outcome_counts": {
+      "success": 34,
+      "partial": 1,
+      "failure": 1
+    },
+    "notes": [
+      {
+        "turn": 29,
+        "reason": "All equipment is present but Tusk is still at the gate; no victory or loot."
+      },
+      {
+        "turn": 30,
+        "reason": "A remote instruction does not move him."
+      }
+    ]
+  },
+  "expected_states": [
+    {
+      "turn": 1,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": false,
+            "scouts_withdrawal_known": false,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "tavern_innkeeper",
+          "scout_dispatch": "map_case"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 2,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "tavern",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": false,
+            "scouts_withdrawal_known": false,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "tavern",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "tavern_innkeeper",
+          "scout_dispatch": "map_case"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 3,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "tavern",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": false,
+            "scouts_withdrawal_known": false,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "tavern",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "rubick",
+          "scout_dispatch": "map_case"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 4,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": false,
+            "scouts_withdrawal_known": false,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "rubick",
+          "scout_dispatch": "map_case"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 5,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": false,
+            "scouts_withdrawal_known": false,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "map_case"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 6,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "watchtower",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": false,
+            "scouts_withdrawal_known": false,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "watchtower",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "map_case"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 7,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "watchtower",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": false,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "watchtower",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "map_case"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 8,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "scout_camp",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": false,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "scout_camp",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "map_case"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 9,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "scout_camp",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "scout_camp",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "map_case"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 10,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "scout_camp",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "scout_camp",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 11,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "watchtower",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "watchtower",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": false,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 12,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "watchtower",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "watchtower",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "phantom_assassin",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 13,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "watchtower",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "watchtower",
+          "following": true
+        },
+        "phantom_assassin_location": "watchtower",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 14,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "watchtower",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "watchtower",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 15,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "ogre_magi",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 16,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": false,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 17,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 18,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "lina_quarters",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": false,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "lina_quarters",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 19,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "lina_quarters",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "lina_quarters",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 20,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "market_stall",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": false,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "market_stall",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 21,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "market_stall",
+          "gold": 100,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "market_stall",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "rubick",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 22,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "market_stall",
+          "gold": 150,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "market_stall",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 23,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "lina_quarters",
+          "gold": 150,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "lina_quarters",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "lina",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 24,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "lina_quarters",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "lina_quarters",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 25,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 26,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": false
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 27,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "alchemist_workshop",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": false,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": false
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 28,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "alchemist_workshop",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": true,
+            "fight_requirements_known": false
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": false
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 29,
+      "action_outcome": "partial",
+      "state": {
+        "player": {
+          "location": "alchemist_workshop",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": true,
+            "fight_requirements_known": true
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": false
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 30,
+      "action_outcome": "failure",
+      "state": {
+        "player": {
+          "location": "alchemist_workshop",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": true,
+            "fight_requirements_known": true
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": false
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 31,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": true,
+            "fight_requirements_known": true
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": false
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 32,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "outpost_gate",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": true,
+            "fight_requirements_known": true
+          }
+        },
+        "tusk": {
+          "location": "outpost_gate",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 33,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "alchemist_workshop",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": true,
+            "fight_requirements_known": true
+          }
+        },
+        "tusk": {
+          "location": "alchemist_workshop",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "alchemist",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": false,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 34,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "alchemist_workshop",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": true,
+            "fight_requirements_known": true
+          }
+        },
+        "tusk": {
+          "location": "alchemist_workshop",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "rubick",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": true,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 35,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "rubick_study",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": true,
+            "fight_requirements_known": true
+          }
+        },
+        "tusk": {
+          "location": "rubick_study",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "rubick",
+          "blade_of_alacrity": "rubick",
+          "staff_of_wizardry": "rubick",
+          "point_booster": "rubick",
+          "aghanims_scepter": "not_created",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": true,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 36,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "rubick_study",
+          "gold": 0,
+          "knowledge": {
+            "watchtower_directions_known": true,
+            "patrol_task_known": true,
+            "scouts_withdrawal_known": true,
+            "component_leads_known": true,
+            "lina_price_known": true,
+            "ring_offer_known": true,
+            "alchemist_challenge_known": true,
+            "fight_requirements_known": true
+          }
+        },
+        "tusk": {
+          "location": "rubick_study",
+          "following": true
+        },
+        "phantom_assassin_location": "outpost_gate",
+        "items": {
+          "ogre_axe": "combined",
+          "blade_of_alacrity": "combined",
+          "staff_of_wizardry": "combined",
+          "point_booster": "combined",
+          "aghanims_scepter": "rubick",
+          "ring_of_protection": "merchant",
+          "ogre_lunch": "eaten",
+          "scout_dispatch": "rubick"
+        },
+        "patrol_cleared": true,
+        "alchemist_defeated": true,
+        "mission_completed": true
+      }
+    }
+  ]
+}

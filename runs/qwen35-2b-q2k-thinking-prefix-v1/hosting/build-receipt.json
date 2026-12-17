@@ -1,0 +1,59 @@
+{
+  "started_at": 1796894979.7926643,
+  "source_commit": "1579b02545274244eb159d204218d8dfab37baf0",
+  "release": "b12977",
+  "downloads": [
+    {
+      "name": "cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "sha256": "55bdcd57443b431f9397a7256dc9d292ceb9b001e452405be0d72662bc948964",
+      "bytes": 594373580
+    },
+    {
+      "name": "llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz",
+      "sha256": "894a5a682bf6dd95782b2f3225da8eb042ec99dc1d934b0d6d8ac1088a2b9ef9",
+      "bytes": 229754183
+    }
+  ],
+  "pod_lifecycle_changed": false,
+  "sampling_patch": {
+    "purpose": "Apply presence/frequency/repetition sampler history only to generated tokens. All other configured samplers have no accept-time prompt state; DRY and adaptive sampling are disabled.",
+    "before_sha256": "7d0a3f2d8573ac73dcb7972c03724602b6f0b8c5ee72d96f537ed3b5588cc251",
+    "after_sha256": "a009727aec04da1d0bd91bdfbd11f705edc5a809e0f7da620ab692c3a4731752"
+  },
+  "configure_args": [
+    "cmake",
+    "-S",
+    "/workspace/setup/llama-q2k/source/ggml-org-llama.cpp-1579b02",
+    "-B",
+    "/workspace/setup/llama-q2k/build",
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DBUILD_SHARED_LIBS=ON",
+    "-DGGML_BACKEND_DL=ON",
+    "-DGGML_NATIVE=OFF",
+    "-DGGML_CPU_ALL_VARIANTS=OFF",
+    "-DGGML_CUDA=OFF",
+    "-DLLAMA_BUILD_TESTS=OFF",
+    "-DLLAMA_BUILD_EXAMPLES=OFF",
+    "-DLLAMA_BUILD_UI=OFF",
+    "-DLLAMA_USE_PREBUILT_UI=OFF",
+    "-DLLAMA_BUILD_SERVER=ON",
+    "-DLLAMA_BUILD_APP=ON"
+  ],
+  "version": "version: 1.1.1-dev (build 0, commit unknown)\nbuilt with GNU 13.3.0 for Linux x86_64\n",
+  "binaries_sha256": {
+    "libcublasLt.so.12": "974927b9af78cadc0412ea3ab296da791af02c2dd0de5a35b5f0fbb8dc5d0a4d",
+    "libcudart.so.12": "c3a75b33af334a3486d197dbd1584a2985183ba4688d237a2be5f2f679329920",
+    "libcublas.so.12": "18a5df540d156e9aff0363776fefab7884b614f122847b51c3eb1da772048e5c",
+    "libggml-cuda.so": "2e97d4df0e344cf32fa972da4ba38ba484396d2487843141c1f975c0a05cfa6a",
+    "libggml-base.so.1.2.0": "61f9efcb058e718f7e8620f06dec06ed66e7b18fc97bfd5d182230e144bf774e",
+    "libggml-cpu.so": "04e0b9caa7a03dbf90005ae108fce2a748d14df81a3a25ad98362fde5092405d",
+    "libggml.so.1.2.0": "d44be60ddb56feec3b9405f46f09674a8a797d0a417bf88f7ef5c2f3a95164fe",
+    "libllama.so.1.1.1": "4e9ea71ec68ed42a1f75c4a69e3d85341496f61d8401a8ed61702a4932f55197",
+    "libmtmd.so.1.1.1": "e76926a0ca0e409c9931512122dc68c87f3ec751c16249b267bc17ffb4599fb7",
+    "libllama-common.so.1.1.1": "b8a4ee07c7b156f6a4a2e27835f32b2909d641e30977f6f7f03d2d05f3b014ed",
+    "libllama-server-impl.so": "806eaac136aae69d12c4914b0e2dc83aeefe3bee264575fa3f9aadc3b77d0042",
+    "llama-server": "60d5daf13f6f94c15012c5984ec2b535941e725f05f7aa4e95ffe4972deb520a"
+  },
+  "completed_at": 1796895323.3535883,
+  "status": "complete"
+}

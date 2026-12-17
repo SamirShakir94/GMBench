@@ -1,0 +1,183 @@
+{
+  "index": 2,
+  "request": {
+    "model": "gemma4-e4b-q2k-thinking",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant."
+      },
+      {
+        "role": "user",
+        "content": "Calculate 5 plus 2. Give a short answer."
+      }
+    ],
+    "temperature": 1.0,
+    "max_tokens": 128,
+    "seed": 123,
+    "top_p": 0.95,
+    "top_k": 64,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0,
+    "repeat_penalty": 1.0,
+    "repeat_last_n": 16384,
+    "samplers": [
+      "penalties",
+      "temperature",
+      "top_k",
+      "top_p"
+    ],
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "cache_prompt": true,
+    "return_tokens": true,
+    "verbose": true,
+    "reasoning_format": "deepseek",
+    "reasoning_budget": -1
+  },
+  "http_status": 200,
+  "elapsed_s": 0.42827312200097367,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "$5 + 2 = 7$"
+        }
+      }
+    ],
+    "created": 1796900961,
+    "model": "gemma4-e4b-q2k-thinking",
+    "system_fingerprint": "b0-unknown",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 35,
+      "total_tokens": 45,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-LpAYaO0S04Ht6AyULDVQ7agI4fyAZzP9",
+    "__verbose": {
+      "index": 0,
+      "content": "$5 + 2 = 7$",
+      "tokens": [
+        236795,
+        236810,
+        900,
+        236743,
+        236778,
+        578,
+        236743,
+        236832,
+        236795,
+        106
+      ],
+      "id_slot": 0,
+      "stop": true,
+      "model": "gemma4-e4b-q2k-thinking",
+      "tokens_predicted": 10,
+      "tokens_evaluated": 35,
+      "generation_settings": {
+        "seed": 123,
+        "temperature": 1.0,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 64,
+        "top_p": 0.949999988079071,
+        "min_p": 0.0,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 16384,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "dry_sequence_breakers": [
+          "\n",
+          ":",
+          "\"",
+          "*"
+        ],
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "stop": [],
+        "max_tokens": 128,
+        "n_predict": 128,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "logit_bias": [],
+        "n_probs": 0,
+        "min_keep": 0,
+        "grammar": "",
+        "grammar_lazy": false,
+        "grammar_triggers": [],
+        "preserved_tokens": [
+          48,
+          49,
+          100,
+          101,
+          105
+        ],
+        "chat_format": "peg-gemma4",
+        "reasoning_format": "deepseek",
+        "reasoning_in_content": false,
+        "generation_prompt": "<|turn>model\n",
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "prompt": "<bos><|turn>system\n<|think|>\nYou are a helpful assistant. <turn|>\n<|turn>user\nCalculate 5 plus 2. Give a short answer.<turn|>\n<|turn>model\n",
+      "has_new_line": false,
+      "truncated": false,
+      "stop_type": "eos",
+      "stopping_word": "",
+      "tokens_cached": 44,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 85.511,
+        "prompt_per_token_ms": 2.4431714285714285,
+        "prompt_per_second": 409.3040661435371,
+        "predicted_n": 10,
+        "predicted_ms": 151.433,
+        "predicted_per_token_ms": 16.825888888888887,
+        "predicted_per_second": 59.43222415193518
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 35,
+      "prompt_ms": 85.511,
+      "prompt_per_token_ms": 2.4431714285714285,
+      "prompt_per_second": 409.3040661435371,
+      "predicted_n": 10,
+      "predicted_ms": 151.433,
+      "predicted_per_token_ms": 16.825888888888887,
+      "predicted_per_second": 59.43222415193518
+    }
+  }
+}

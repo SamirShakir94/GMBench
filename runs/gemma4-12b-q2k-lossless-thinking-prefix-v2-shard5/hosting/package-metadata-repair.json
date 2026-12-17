@@ -1,0 +1,728 @@
+{
+  "purpose": "Avoid importlib.metadata.packages_distributions scanning missing files over slow NFS; wheel top-level names inferred from existing RECORD, no package source/code changed",
+  "changed": [
+    {
+      "distribution": "opentelemetry_exporter_otlp-1.46.1.dist-info",
+      "record_sha256": "d290a9274f6119f831a9eb51610f0a3069c2fe2f55167091b6667646a2b67edd",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "tilelang-0.1.12.dist-info",
+      "record_sha256": "607f88426a7285d788ccc565065fb2ba9ec03a090b54f845bf60252d15427ede",
+      "added_top_level": [
+        "tilelang"
+      ],
+      "file_sha256": "9601eaa1cda7f96a8dce072db4f3b8b10fa102e8ab4aa986fc0ebea9fb65c88f"
+    },
+    {
+      "distribution": "xgrammar-0.2.8.dist-info",
+      "record_sha256": "910abb013478f50ad2de9e687a03fa6d7059a05183b64f0aa89019616044b272",
+      "added_top_level": [
+        "xgrammar"
+      ],
+      "file_sha256": "688e5cd6ef1b3cbdb2e557592bd9669d4c4cf886bf577d5a07efb1085c8341f0"
+    },
+    {
+      "distribution": "opentelemetry_exporter_otlp_proto_grpc-1.46.1.dist-info",
+      "record_sha256": "872b12870a889be624a448b71812bf96599c841a9be6c88b99c101321f745dec",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "opentelemetry_exporter_otlp_proto_http-1.46.1.dist-info",
+      "record_sha256": "b52d56e37eab605d1ac7140c73d503a5138a18e67f5ee2c4cb4b6d21cf994432",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "fastapi_cli-0.0.34.dist-info",
+      "record_sha256": "f0a8d80fac05f9101d4190643bad61b7701d1aad243e2e626b0010afb3414dd5",
+      "added_top_level": [
+        "fastapi_cli"
+      ],
+      "file_sha256": "9f1efd2f5e704a96efcfe8041bcfecf2024e755c658f20d5ba8cccde71f322c8"
+    },
+    {
+      "distribution": "fastapi_cloud_cli-0.29.1.dist-info",
+      "record_sha256": "0321f911b2552a7428b92c903493148bacc79dedc59a178618edf5cf1fbdee33",
+      "added_top_level": [
+        "fastapi_cloud_cli"
+      ],
+      "file_sha256": "21cd53fc07cd9ef79da6f117fb51e1b37ad3cabbeca4e87e0d1f5ac5bf021916"
+    },
+    {
+      "distribution": "mcp-2.3.0.dist-info",
+      "record_sha256": "ddff073355b2475b489e51c4adee08eb708c24b983763c4a2d3d98fd3b03fc72",
+      "added_top_level": [
+        "mcp"
+      ],
+      "file_sha256": "97c5f37f209cef82840992f29653bda1fa3362aa8273b0df20773ef917a679ee"
+    },
+    {
+      "distribution": "model_hosting_container_standards-0.1.16.dist-info",
+      "record_sha256": "b3455d6569b0a4aceab9687dc8e64b02888400dbad88cecdf58d55ed5287be44",
+      "added_top_level": [
+        "model_hosting_container_standards"
+      ],
+      "file_sha256": "9af4abb5f14bdd5427c80e36b32f1dff08e17f5b3ab51e521327795fec350272"
+    },
+    {
+      "distribution": "opentelemetry_exporter_otlp_common-0.67b1.dist-info",
+      "record_sha256": "2673df8e6a5e632718f8f526ecdbb9d30a6c6ae7eb23228849e6de21fe60832f",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "opentelemetry_semantic_conventions_ai-0.5.1.dist-info",
+      "record_sha256": "ac1e6ab9f68a60d41104bbe0ca46344d289841717174522627d0547af8e33896",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "tokenizers-0.23.3.dist-info",
+      "record_sha256": "892a4fa0fdcdb2417cf758bda562871c733c1454942c38c2236748ef1cd42ebf",
+      "added_top_level": [
+        "tokenizers"
+      ],
+      "file_sha256": "25c3881cf6d2aab42fa9c0f214e9cd35c79eeb0265a4366fca4f81482797e100"
+    },
+    {
+      "distribution": "anthropic-2.19.0.dist-info",
+      "record_sha256": "d1c4abd9e4359f3b583aaca809e91da7359980dfd15cb6ce64b190cd3cf957a5",
+      "added_top_level": [
+        "anthropic"
+      ],
+      "file_sha256": "7e20c18a8d41e6126ef324d9315f37549d1625feef451d8f5be82011a9234379"
+    },
+    {
+      "distribution": "fastapi-0.136.3.dist-info",
+      "record_sha256": "4f968dc1b1daf16f6a637b3860ac3629bde908d6e38b3c5ad6328ae0c4b71673",
+      "added_top_level": [
+        "fastapi"
+      ],
+      "file_sha256": "8c2b3b636159723d4cd159014afba238ac4fbc8046df5dc2a863421d236b93d6"
+    },
+    {
+      "distribution": "jsonschema-4.26.0.dist-info",
+      "record_sha256": "2e8801204d36ef171cc1601422d2839566d1b1237eec6d3c9739cc6571114fba",
+      "added_top_level": [
+        "jsonschema"
+      ],
+      "file_sha256": "8c6a0d4bad6f0ce354f14ee9d1369ffb2ffc2551b5676089e4489feb330dfdcc"
+    },
+    {
+      "distribution": "lm_format_enforcer-0.11.3.dist-info",
+      "record_sha256": "823d6ed840f404873a27fc1755180847ae78bff5d010c260485238e4207e3eac",
+      "added_top_level": [
+        "lmformatenforcer"
+      ],
+      "file_sha256": "ac4b386ac4ead6c06788f0653df8067ff3c1ad6ae443ae8f5c862b549c876bc1"
+    },
+    {
+      "distribution": "mcp_types-2.3.0.dist-info",
+      "record_sha256": "1d3d5569aec00527b993bad9d9516251559417eb6e960b69438a3205586268cb",
+      "added_top_level": [
+        "mcp_types"
+      ],
+      "file_sha256": "dd0c0ba847f3ba2c9941790bed5cf061e8818aaf2f0700d6046255a0c13cf822"
+    },
+    {
+      "distribution": "openai-3.66.0.dist-info",
+      "record_sha256": "152407cbd0e7f7dbd5704a31e8be7d277816d6a12334627d914a2f4fb4381d31",
+      "added_top_level": [
+        "openai"
+      ],
+      "file_sha256": "caba31443884e2439d234b44a45d5dedf7e84093317b88b7cffa4aa32a2ef708"
+    },
+    {
+      "distribution": "opentelemetry_sdk-1.46.1.dist-info",
+      "record_sha256": "a6a366de1e86998d11e23f5c9fda685f74f79ca2c1696b8b55bfa36c093581bf",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "oss_harmony-0.0.12.dist-info",
+      "record_sha256": "adbe6d0f4dfdcf1ae004fc24869e29b66b686749d35c10965092f2d57173a4fe",
+      "added_top_level": [
+        "openai_harmony"
+      ],
+      "file_sha256": "dd387dc6696f7813466357857407b1a203e2f97ef70332280490cfa2ba6f126b"
+    },
+    {
+      "distribution": "prometheus_fastapi_instrumentator-8.1.1.dist-info",
+      "record_sha256": "e127d738e755226a5c4e7f16e7607557e0fbe422fa696f5b63bcaa4f671a47bf",
+      "added_top_level": [
+        "prometheus_fastapi_instrumentator"
+      ],
+      "file_sha256": "8750d0ba62e49f170a419d8cdabf1cbb753dd0d9dfd5a76dafd8d96c794f3853"
+    },
+    {
+      "distribution": "pydantic_extra_types-2.11.1.dist-info",
+      "record_sha256": "f9db23e9be418b1a162dfc9883e35482e78abbfe2fa228664ae38ccd94961a1b",
+      "added_top_level": [
+        "pydantic_extra_types"
+      ],
+      "file_sha256": "bca8666fb8cae61bee400a404383926d926abfeeae7090d2a87ababa96fc9c22"
+    },
+    {
+      "distribution": "pydantic_settings-2.16.4.dist-info",
+      "record_sha256": "a19c9985891edd94afd8bc3eac5903556711ac8eaee37e29d22563161b6a37d5",
+      "added_top_level": [
+        "pydantic_settings"
+      ],
+      "file_sha256": "a13280088e874f9a88dd5a5dc989e53b66a841731239ea67ddac423796a1863d"
+    },
+    {
+      "distribution": "rich_toolkit-0.20.6.dist-info",
+      "record_sha256": "31e21c56a7e45c0897e12d94639e82e82541620089815bd473a909f7c4815e6b",
+      "added_top_level": [
+        "rich_toolkit"
+      ],
+      "file_sha256": "5373c1b5277943e9e073e9d2e479ab1452435814428fe6632e394928d0ba2e0f"
+    },
+    {
+      "distribution": "typer-0.29.3.dist-info",
+      "record_sha256": "1c861facb21ab4c949fd355bbc62e66c0661cff7fd68013b50207239ab877b39",
+      "added_top_level": [
+        "typer"
+      ],
+      "file_sha256": "8ef309ed51169511220a796cbf300fa14cc9d7b37476b61b69b6a937ad2c3222"
+    },
+    {
+      "distribution": "cryptography-51.0.1.dist-info",
+      "record_sha256": "dc19c9a7767ea52b35350cdf01335cff1ef807ae863ba9965b7019cad73d5447",
+      "added_top_level": [
+        "cryptography"
+      ],
+      "file_sha256": "28d693f929f62b8bb135a11b7ba9987439f7a960cc969e32f8cb567c1ef79c97"
+    },
+    {
+      "distribution": "httpx-0.28.1.dist-info",
+      "record_sha256": "5da3cb1400896b49140fed6125f5e74ca857843f0f49730bb47e9780dc257ac9",
+      "added_top_level": [
+        "httpx"
+      ],
+      "file_sha256": "134b43eb105995dabab101931e783a93cf2505e0123a198b25c75c8e972a04d1"
+    },
+    {
+      "distribution": "httpx2-2.18.1.dist-info",
+      "record_sha256": "4ada6cfe28c0d54f1a11a3f0df813bfd4f7e5bb0634e67c3e6b40d962e834b6d",
+      "added_top_level": [
+        "httpx2"
+      ],
+      "file_sha256": "3783f3abd782b75b0b6d343a1d48cb6d617d082130c807b368ad91a5ec381f6f"
+    },
+    {
+      "distribution": "jsonschema_specifications-2025.9.1.dist-info",
+      "record_sha256": "9cc3b56b6becdd45482310d7d2ff9d98dbf8a5775e36f7ccde49a09146e389da",
+      "added_top_level": [
+        "jsonschema_specifications"
+      ],
+      "file_sha256": "2507b042f3fc2f8714d4ada9ffd3daf68c847139a871facd7d459c12ed2b9476"
+    },
+    {
+      "distribution": "opentelemetry_exporter_http_transport-0.67b1.dist-info",
+      "record_sha256": "d52eaf0432717dcafb675d0cd06acdae2c9495002857a2fabbf0cb7665df8fb1",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "opentelemetry_exporter_otlp_proto_common-1.46.1.dist-info",
+      "record_sha256": "385992c8e1d5752f94bb992554a3918422151b9baae35dcb8aa583782dc095d6",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "opentelemetry_semantic_conventions-0.67b1.dist-info",
+      "record_sha256": "6fa2eff36ca90a08b2bd1f20be3ccea996e780af5b16defb93add7f2d8c5615c",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "pydantic-2.14.4.dist-info",
+      "record_sha256": "30a6747d671223dbf63ddeaa2770cb3c318589f42fb2b9c6abb5c2b8f5782802",
+      "added_top_level": [
+        "pydantic"
+      ],
+      "file_sha256": "726a3fe67d05fd8639b5de673d905f76304436498683fa44e528565d86d7c533"
+    },
+    {
+      "distribution": "rich-15.0.0.dist-info",
+      "record_sha256": "ee3acd23cbe4ef74867591cee90c13a5f90a59535d839b1cd66d1dd3e6ee50e2",
+      "added_top_level": [
+        "rich"
+      ],
+      "file_sha256": "002bdffaaad1af8ecf7559f70e64ac8edd00c7c6b711fccd37f13e0c34459605"
+    },
+    {
+      "distribution": "starlette-1.10.0.dist-info",
+      "record_sha256": "9aeee440b82c4239bbfa9387594f8f1fe7eb49725d28d63aa625fe10066281df",
+      "added_top_level": [
+        "starlette"
+      ],
+      "file_sha256": "7964b1371c33c5797d934f50152f33d55ec3de00abc9f975ad339b90f04c4492"
+    },
+    {
+      "distribution": "watchfiles-1.3.0.dist-info",
+      "record_sha256": "2cb076a564506d4072079a6168e907c39f83f2133c18650b82e07fa030d34e28",
+      "added_top_level": [
+        "watchfiles"
+      ],
+      "file_sha256": "2a56ac6d4a29962342dc9a5aa1033b040faba8c7f9dcc0840cd05019697cc4e9"
+    },
+    {
+      "distribution": "apache_tvm_ffi-0.1.11.dist-info",
+      "record_sha256": "ebceb4f37a42afce1cf221fc664bee8ff943c615f5a6bd8b8c20ee52cf3e9199",
+      "added_top_level": [
+        "tvm_ffi"
+      ],
+      "file_sha256": "fa6d93786cc305c0256cf95d3d4fe291371e092ec63362b97005f6527a48a96c"
+    },
+    {
+      "distribution": "httpcore-1.0.9.dist-info",
+      "record_sha256": "b2dabdfa67b814f4441d3ff8ccb37ffb2f6262970d605b49115641e382c9745f",
+      "added_top_level": [
+        "httpcore"
+      ],
+      "file_sha256": "5cf974dac07a0b9ce16dec5a965c6eac473916f7bc3b76dd2642779ec854c620"
+    },
+    {
+      "distribution": "httpcore2-2.18.1.dist-info",
+      "record_sha256": "d4a005611db0efea0ae7be4317e9836573c68ac0de83fe0cded0177fa10f8eec",
+      "added_top_level": [
+        "httpcore2"
+      ],
+      "file_sha256": "86f7f3798fb478b4002a65aeb03c1afaf79f4fd0828c9a854b1bb828c991da87"
+    },
+    {
+      "distribution": "jinja2-3.1.6.dist-info",
+      "record_sha256": "1bb3b46d00f55f63d24c3a34a7f955ef6692d4691217a53b15261769607f9f7c",
+      "added_top_level": [
+        "jinja2"
+      ],
+      "file_sha256": "3e47955ad2dbdfe0aa8d68b57cedbd3826e3e791215ff72184aac276b55eff3b"
+    },
+    {
+      "distribution": "markdown_it_py-4.3.0.dist-info",
+      "record_sha256": "b4e10ecc1a763671ce41f758c62542fd1986a6597cfd45ad82f5838e2986d1f7",
+      "added_top_level": [
+        "markdown_it"
+      ],
+      "file_sha256": "13077e6ec8b4cad7c9e1c8dba76be8fa70eceb479ae19b5e55e1123b5a03f563"
+    },
+    {
+      "distribution": "ml_dtypes-0.7.0.dist-info",
+      "record_sha256": "5103ea338554666b89d0c560d85544f2d01662f42d6f57158297b38fd4f4ebc8",
+      "added_top_level": [
+        "ml_dtypes"
+      ],
+      "file_sha256": "99e79e3643352cb993539abfd2cb05b36d40ff8d95028112db89ed0ab3ea012c"
+    },
+    {
+      "distribution": "nvidia_cuda_nvcc-13.5.79.dist-info",
+      "record_sha256": "455c1ecb99f780e0117bab50e9022295398d0b47e2091c45f29558404b31ac04",
+      "added_top_level": [
+        "nvidia"
+      ],
+      "file_sha256": "7d3900b6216e2f5ea752b07dcad0c3b69cadcf6b7407836f6139d1cf00213b5e"
+    },
+    {
+      "distribution": "opentelemetry_api-1.46.1.dist-info",
+      "record_sha256": "a2fd7a40431fc762d81fb1dd2ccb2f6a0ed56fc1ad86393edc4cb44950204a8d",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "opentelemetry_proto-1.46.1.dist-info",
+      "record_sha256": "6e17a944e7fb49b53fc78bee805d9d31e304b596d4117441e14b7c9d51903d9c",
+      "added_top_level": [
+        "opentelemetry"
+      ],
+      "file_sha256": "e69f7b89332778d9b52c02836a5cc4569621bcf66c6aa259cdd2ee0ffba949a4"
+    },
+    {
+      "distribution": "pydantic_core-2.50.5.dist-info",
+      "record_sha256": "2d713c4f87c4563a072590740c2859ea275d6682fea70e4d5a524a06209677df",
+      "added_top_level": [
+        "pydantic_core"
+      ],
+      "file_sha256": "065f9a07d9da429c916579c7d6d0e2415432c0cf15c31e4b2dfdc28d707bc134"
+    },
+    {
+      "distribution": "referencing-0.37.0.dist-info",
+      "record_sha256": "6bb85471519901d877804e8dc05f032e6fa362b72c8a73b21b7486517e36c90e",
+      "added_top_level": [
+        "referencing"
+      ],
+      "file_sha256": "be03a48bbc28e3067b9164f11affa21ce292863ccec5b23dfef02cf4a6c1ee05"
+    },
+    {
+      "distribution": "typing_inspection-0.4.5.dist-info",
+      "record_sha256": "fa15b5e00c35398f5d24ee80271f949af969570008abe6e8d316ae2d2563fdbe",
+      "added_top_level": [
+        "typing_inspection"
+      ],
+      "file_sha256": "031f7e96ac593327e99a662abc4172408fed94133efdadae262d0b69dfda8714"
+    },
+    {
+      "distribution": "uvicorn-0.56.0.dist-info",
+      "record_sha256": "05b63689a278c82b68be7806e91ddd925ef4a62e202914d01dce7dea4e132c55",
+      "added_top_level": [
+        "uvicorn"
+      ],
+      "file_sha256": "39b155675f5fc0f42f02cdab4644bcb49dfb772a20ac229ad8230c49c907c949"
+    },
+    {
+      "distribution": "agent_detector-2.0.0.dist-info",
+      "record_sha256": "059480c6e160001c28b21b313f3529cc1756919b2023d095fa91875758dc6ddc",
+      "added_top_level": [
+        "agent_detector"
+      ],
+      "file_sha256": "4c8bd09a060f44220eb799b50b18d7258c2923ab73feea3bf21f112b5ecb5c8f"
+    },
+    {
+      "distribution": "aiohappyeyeballs-2.7.1.dist-info",
+      "record_sha256": "0939cbd125f0904d6ae35ca9fd47c8aba9e9e9b91e850278ef953b375727cdfb",
+      "added_top_level": [
+        "aiohappyeyeballs"
+      ],
+      "file_sha256": "a505525ebeacca156fded69c34b9b8025635b1563f33ddd80bac919a0a46f480"
+    },
+    {
+      "distribution": "annotated_doc-0.0.7.dist-info",
+      "record_sha256": "8549ca71464330c4afe4be5c1fef204d87540873df18fed78a4411e473937a7d",
+      "added_top_level": [
+        "annotated_doc"
+      ],
+      "file_sha256": "7d45525774a40efb31c5f1b1bade2b26d2824b31b6bbc705ecfcaea785b85341"
+    },
+    {
+      "distribution": "annotated_types-0.8.0.dist-info",
+      "record_sha256": "906944aac6c7f85a4ebedde03e8fc1fcc2e4b99ec400b60bc088c9ae321d2c82",
+      "added_top_level": [
+        "annotated_types"
+      ],
+      "file_sha256": "fd2db2f12b3cea32122b1fe87fcbf9c89df1f5a2a39cee70eb36e438bcccf8b6"
+    },
+    {
+      "distribution": "attrs-26.1.0.dist-info",
+      "record_sha256": "a5151f0461f45abf44fdc57c2ccdb73151bb54a0abfd22133f7ea7ad48f8dc23",
+      "added_top_level": [
+        "attr",
+        "attrs"
+      ],
+      "file_sha256": "0066e62a73ad6297642d1b03450552048c1f2f7da9010e814a8d66b7e07123b3"
+    },
+    {
+      "distribution": "blake3-1.0.12.dist-info",
+      "record_sha256": "941aac1b563bc36bc7cf79d5b9dbeb295f6c8f08f381b3527308413652612a0d",
+      "added_top_level": [
+        "blake3"
+      ],
+      "file_sha256": "feefa0257f04e8a69ec300d084afe82985aa7402db50064608b9c21b4c812045"
+    },
+    {
+      "distribution": "click-8.5.1.dist-info",
+      "record_sha256": "89049fea3f534646f0f232cbd9e188f7e96e937cf80ec5b9fb420cbe04bd1725",
+      "added_top_level": [
+        "click"
+      ],
+      "file_sha256": "275650a206a5612e29a6163f94f102a0d31fc341f34d2ad98250b861fc28e310"
+    },
+    {
+      "distribution": "cloudpickle-3.1.3.dist-info",
+      "record_sha256": "fe23d5e87946f7c6f062158166b60188fa9e44cd775c5d4b51ab60440e3b89a1",
+      "added_top_level": [
+        "cloudpickle"
+      ],
+      "file_sha256": "cccbf080a89ad137a534a24fe8f6875a5c569849bad0aae250ef1b6f92d16655"
+    },
+    {
+      "distribution": "detect_installer-0.2.1.dist-info",
+      "record_sha256": "6f9663a4c4d475ae037622e346e24c7ad4afd5cc1ecffef2d7167005205e49cd",
+      "added_top_level": [
+        "detect_installer"
+      ],
+      "file_sha256": "3e4455ab7f7b4070427da3bc15790bbb24d3799f1b90b27cd05df1b62b1a38c9"
+    },
+    {
+      "distribution": "dnspython-2.9.2.dist-info",
+      "record_sha256": "e91b0da130e37c7d9b703b75d7b4254d3b54c6ccf53944efd8f964a673e5824a",
+      "added_top_level": [
+        "dns"
+      ],
+      "file_sha256": "a4d83335f568348754b1e07969c30f093994caeea6e9a1f8ee8954080cf3593a"
+    },
+    {
+      "distribution": "docstring_parser-0.18.0.dist-info",
+      "record_sha256": "01d98e9ef25d193809ed3b9e593bb7c4e2db9bb2f8375ed66f9154024b596220",
+      "added_top_level": [
+        "docstring_parser"
+      ],
+      "file_sha256": "4585814873c321520b24edea46b4677d9eb249133ee2a8099f55edb696e6b2c3"
+    },
+    {
+      "distribution": "einops-0.8.2.dist-info",
+      "record_sha256": "ef5944342d6deceec96f257c3e3821adc8f4194d0b35ba275e21e152cb092c9b",
+      "added_top_level": [
+        "einops"
+      ],
+      "file_sha256": "ce1f5c909e1050ff9f50148ee7e50a01c34abc2fe5ccc18c612ebf9e7a13e137"
+    },
+    {
+      "distribution": "fastar-0.12.0.dist-info",
+      "record_sha256": "9223674c19fb3aba8efdb2b071f1e82731161d60d80c54efd6ddeef0914de631",
+      "added_top_level": [
+        "fastar"
+      ],
+      "file_sha256": "fc81f5399e7b7a71190660b758ebb47711cb967a8f0f4973dcb6e99b4558f77c"
+    },
+    {
+      "distribution": "filelock-4.4.2.dist-info",
+      "record_sha256": "957807a0ec164c5fd489efff74e66ff955579d815fe2307b258f3d1724fd8994",
+      "added_top_level": [
+        "filelock"
+      ],
+      "file_sha256": "343adff62e41368833e2111db2be878bb5acdd395248a63843663dffe8b61b05"
+    },
+    {
+      "distribution": "fsspec-2026.9.0.dist-info",
+      "record_sha256": "ad06cc55ee7a2f52c7799fbd41788af9edbc1eba223e1df398998d44874924db",
+      "added_top_level": [
+        "fsspec"
+      ],
+      "file_sha256": "6e5b76a43ad00f03771a495cc35dc248f2d045de9a68e809f00c6aad6dfde4c2"
+    },
+    {
+      "distribution": "hf_xet-1.8.2.dist-info",
+      "record_sha256": "78137fb780c5e03f1c1287d7bc9f0ba0276f6f444247d9a098faa05354ed770e",
+      "added_top_level": [
+        "hf_xet"
+      ],
+      "file_sha256": "08d2697704df136114dfb649c1a4185ddc2ef4d8fa30ba2d6cc32658fc9fd228"
+    },
+    {
+      "distribution": "idna-3.21.dist-info",
+      "record_sha256": "0e5de24bfa64016b419908b3cbf020ec7236ef2ad7ed1d169ba35955d0b2a2fd",
+      "added_top_level": [
+        "idna"
+      ],
+      "file_sha256": "8d26a0f6c103aaf48f7edc4e432f8005f195fd14b2ee8161e33649a4e0d5f24d"
+    },
+    {
+      "distribution": "jiter-0.19.0.dist-info",
+      "record_sha256": "6459b4d654af96bf1f71dad4acff618296def5e67284dc79b4aee422b7fa9b02",
+      "added_top_level": [
+        "jiter"
+      ],
+      "file_sha256": "9162b3eb2918f8fede9f8a1bfe4b9c84977a9adce006300b8f35b8afc2260ac8"
+    },
+    {
+      "distribution": "llguidance-1.7.6.dist-info",
+      "record_sha256": "f9ea69a5e50f1be1ca61e35cae28d55eafca267e705b91c99768fb21d9290d47",
+      "added_top_level": [
+        "llguidance"
+      ],
+      "file_sha256": "1c93a59900dc7c58e1b0fac3dc4a7cd90901aac2679496eacc7f1decebbc6c11"
+    },
+    {
+      "distribution": "loguru-0.8.0.dist-info",
+      "record_sha256": "485b6de516929253371b7b71147dde777b044daeb2e036c597e2fea0063c2a58",
+      "added_top_level": [
+        "loguru"
+      ],
+      "file_sha256": "54af90fc858b97c24176510db4f0e30fe64822d71c5aff4e14bc0418989971f2"
+    },
+    {
+      "distribution": "mdurl-0.1.2.dist-info",
+      "record_sha256": "a3797f66c73175d124fc5a6bee5088b8da9437dc3a71d54d407cf8812bac0de1",
+      "added_top_level": [
+        "mdurl"
+      ],
+      "file_sha256": "0505f18119faaa506eb0df850d6450931109440934daa51ececa7b8b2cfac81e"
+    },
+    {
+      "distribution": "ninja-1.13.2.dist-info",
+      "record_sha256": "e704b5341b12aefe6333fd68a9f254e7a3ef6b72f1f9d1484c8100c0055d9a69",
+      "added_top_level": [
+        "ninja"
+      ],
+      "file_sha256": "01a3e58c9adacf2cf8decbf07b9204cab0889b331fd0831b527c0a4c4f69ae4d"
+    },
+    {
+      "distribution": "numpy-2.3.5.dist-info",
+      "record_sha256": "584cf752d83b81835391a167ee8a92e9c2db9b0ccf5337191f1b9fec2131f990",
+      "added_top_level": [
+        "numpy"
+      ],
+      "file_sha256": "e09f656c130b9c08b2c5ab7187c891295e449ed77febea2a6ceee9cc98ccb0fc"
+    },
+    {
+      "distribution": "outlines_core-0.2.14.dist-info",
+      "record_sha256": "6215e216b210652ed8385a27a60f5cc133daca6c895999477dd0edc50aae9011",
+      "added_top_level": [
+        "outlines_core"
+      ],
+      "file_sha256": "e39bc389340a3fea0cceec84bfdfd0344450ae906e774097675043885263c95e"
+    },
+    {
+      "distribution": "packaging-26.4.dist-info",
+      "record_sha256": "4f68b0e6378d58f09c1e27aeea6a002c00771d8772e5b1647d6d5bdb8603e843",
+      "added_top_level": [
+        "packaging"
+      ],
+      "file_sha256": "cc5747ae15a73ec973b223f8e791eeb50b2a3c1eafd0a0ad35432d52dade7c3c"
+    },
+    {
+      "distribution": "partial_json_parser-0.2.1.1.post7.dist-info",
+      "record_sha256": "3edd1603c38f5959b67aeddcd85c07391c3720e562eca7afb2a380652352504c",
+      "added_top_level": [
+        "partial_json_parser"
+      ],
+      "file_sha256": "b3b4956ac50de3b894bd69ae5593857fff073b63ada78a38f2196113633f6266"
+    },
+    {
+      "distribution": "protobuf-7.37.0.dist-info",
+      "record_sha256": "f0c6a24fd6c775a20715bba4e5efc9de500a421220deebd3d97ee2ddb4c314b3",
+      "added_top_level": [
+        "google"
+      ],
+      "file_sha256": "ff542f48922114019fc5befd0fa0e107b494c365fa4f8af09f3fcb2eb6dc0f77"
+    },
+    {
+      "distribution": "pycountry-26.2.16.dist-info",
+      "record_sha256": "e996763454904a50f667ac244f8a3862db75cb50414c5268a0edacdd6d23e5b4",
+      "added_top_level": [
+        "pycountry"
+      ],
+      "file_sha256": "e289220472543c05332cfd02d8cd1cff97e23bf4f065427fea7448198b55155e"
+    },
+    {
+      "distribution": "pygments-2.21.0.dist-info",
+      "record_sha256": "0169325d0d52e01ec70b7e281f7805afd1fa1284379d111de65ed467cd176a17",
+      "added_top_level": [
+        "pygments"
+      ],
+      "file_sha256": "46328aaab5484ada1e6cb1dd6ecd326762e4e2b4bb7311a0b97b0b098bd9d809"
+    },
+    {
+      "distribution": "python_multipart-0.0.34.dist-info",
+      "record_sha256": "4484c78ebc53d21d568b3cbfdbe9a5b991b32d431c933084eee2dd7e5e0671c3",
+      "added_top_level": [
+        "multipart",
+        "python_multipart"
+      ],
+      "file_sha256": "5e7bdca0af8ffeed4fb71a8a8fb826fcb880eb933181ee3294035c6da63b7c6c"
+    },
+    {
+      "distribution": "pyzmq-27.3.0.dist-info",
+      "record_sha256": "1774257f14fb5a4a5dc0ca96a3d58d6ab732262c6cb00f3dc3816ffa351b4b10",
+      "added_top_level": [
+        "zmq"
+      ],
+      "file_sha256": "e8fceb66e1871197b9599105ad5babe0fb5b0d0ae7db4400d9b3a43a7c67d994"
+    },
+    {
+      "distribution": "rignore-0.8.1.dist-info",
+      "record_sha256": "29c617edeafc92c98f89b49b778603b39f3c4d90fda8242fa135f3d4cb128345",
+      "added_top_level": [
+        "rignore"
+      ],
+      "file_sha256": "7288d253c6f00c8a2cdcc22921fc889d3a713c4a7bfec90e414f25bbaca5de10"
+    },
+    {
+      "distribution": "rpds_py-2026.9.1.dist-info",
+      "record_sha256": "9b3568b042cbe66f9a5338c10c131e1ec45876253f3f66ec0a46da905132d72b",
+      "added_top_level": [
+        "rpds"
+      ],
+      "file_sha256": "85ccd16629db1c01d6616cbf922295e78fefd69ab4180ca8dae825ae06deb1b6"
+    },
+    {
+      "distribution": "safetensors-0.8.0.dist-info",
+      "record_sha256": "a451159689dc91e9cf9419dcb19917bc9298c52f8e5c2f2cf01706fb98125a36",
+      "added_top_level": [
+        "safetensors"
+      ],
+      "file_sha256": "69e1aaf9bbd242259e8fe519050390b3557e2843f439aeffeccc8dd220f983c2"
+    },
+    {
+      "distribution": "torchcodec-1.0.0.dist-info",
+      "record_sha256": "c08489a5c6113c9bebd5397dd0c1702f9aa532326f010073904924f16ae1c4f6",
+      "added_top_level": [
+        "torchcodec"
+      ],
+      "file_sha256": "0235252c557954d6cd45a707c7f4accd9099689ac5e4f86ad37782f331471b55"
+    },
+    {
+      "distribution": "truststore-0.10.5.dist-info",
+      "record_sha256": "72c2f04a4df5dc7d38b1f31a4459ec193563a5d4a5662d88c6aebb5b1af6e44e",
+      "added_top_level": [
+        "truststore"
+      ],
+      "file_sha256": "e1be090d2df8a57ca9fdc7b7f97cd0efe66c80fffdbf4999e3c1a48853faff9b"
+    },
+    {
+      "distribution": "typing_extensions-4.16.0.dist-info",
+      "record_sha256": "78f74ed46a377d6e1debed78b3e994ff9cfe02a529d393d7c8ab80989bd25079",
+      "added_top_level": [
+        "__pycache__",
+        "typing_extensions"
+      ],
+      "file_sha256": "03281db013a5a14a5cfc3207739ba1195f43d88550b18a5259f57976871105e9"
+    },
+    {
+      "distribution": "urllib3-2.8.0.dist-info",
+      "record_sha256": "5d88c4832d0406a7fd3c000f924b00394c2d7f694b332bc441370d1a7f5fe392",
+      "added_top_level": [
+        "urllib3"
+      ],
+      "file_sha256": "10c8972f6b0aad3726accc481d3a9d737113e78a50236634ef62dec4511e9afa"
+    },
+    {
+      "distribution": "nvidia_cuda_crt-13.5.79.dist-info",
+      "record_sha256": "cfe6d6ab0ef1cbf9b31ed8dabde25a5f4654fd13146a6640a8d32785c0bd1732",
+      "added_top_level": [
+        "nvidia"
+      ],
+      "file_sha256": "7d3900b6216e2f5ea752b07dcad0c3b69cadcf6b7407836f6139d1cf00213b5e"
+    },
+    {
+      "distribution": "nvidia_nvjitlink-13.5.79.dist-info",
+      "record_sha256": "c7b420f7eb46772b26dd8424d612d939cdbe32f9abadff5f3776783253ad6f26",
+      "added_top_level": [
+        "nvidia"
+      ],
+      "file_sha256": "7d3900b6216e2f5ea752b07dcad0c3b69cadcf6b7407836f6139d1cf00213b5e"
+    },
+    {
+      "distribution": "nvidia_nvvm-13.5.79.dist-info",
+      "record_sha256": "e4b3b1d26128c083607b8acc194c3aac784a9efb0e0497532b3ef14baf65bef0",
+      "added_top_level": [
+        "nvidia"
+      ],
+      "file_sha256": "7d3900b6216e2f5ea752b07dcad0c3b69cadcf6b7407836f6139d1cf00213b5e"
+    }
+  ]
+}

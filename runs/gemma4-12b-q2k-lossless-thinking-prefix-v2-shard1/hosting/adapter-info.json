@@ -1,0 +1,19 @@
+{
+  "vllm_version": "0.32.0",
+  "source_hashes": {
+    "gemma4.py": "c974f47dc39ab7276da1e4ae38c4010e3f5411481f75e3879e29f47b2fd08df7",
+    "engine/__init__.py": "baf694adeb5222df1a3190bccbc376d7b61d9d893b988a1e84dc75a73c0bb63a",
+    "engine/adapters.py": "e236065b1da558383e3c48674737f40710e93cefefdf80063c94905df8dedf59",
+    "engine/events.py": "fc094827b5444dd7ec986a430fc26615f0b1a5de4fcd132a4d4e210a4c1c552d",
+    "engine/incremental_lexer.py": "2bc1c24768cba2e13420dd0802ff98a4a4f83e3b7337c8c3c0dc49f198eb0cc6",
+    "engine/parser_engine.py": "62b741a0557beff5e2d7ed630e907c0203102ab8fda26b06190ded0563f0e120",
+    "engine/parser_engine_config.py": "20f6629cda81f6f42e27621561ff2091cdaaab4c14dad68cb2aa7fac209bb703",
+    "engine/registered_adapters.py": "fd9e1f019e16103f7e15a07ee3706fdd9b66487bb2523dfb2f95cf50d0b41740",
+    "engine/streaming_parser_engine.py": "57cbafdc8586a33fb45b2a0e22dd04dd73ed8bb3c3fe71591d785d120e9f8a6e",
+    "engine/token_id_scanner.py": "5800a7db3ab9dd505f9f6dbdcdcda5b98a4c530e4417d2e0dfadc3b53a7c972e"
+  },
+  "context_capacity": 65536,
+  "shared_kv_pool_tokens": 589824,
+  "raw_message_preserved": true,
+  "json_or_state_repair": false
+}

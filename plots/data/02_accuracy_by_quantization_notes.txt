@@ -1,0 +1,2 @@
+All conditions: 964 authored turns per model. Context failures and subsequent unattempted turns count as incorrect.
+2-bit uses GGUF Q2_K / llama.cpp; 4/8-bit use AWQ / vLLM. Prefix cache: off at 4-bit, on at 2/8-bit. Bit width is not the only changed condition.

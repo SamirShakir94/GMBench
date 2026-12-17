@@ -1,0 +1,44 @@
+{
+  "player": {
+    "location": "hospital",
+    "knowledge": {
+      "cartridge_location_known": false,
+      "key_location_known": false,
+      "salma_trade_known": false,
+      "regulator_location_known": false,
+      "barrier_mechanism_known": false
+    }
+  },
+  "motorcycle": {
+    "location": "hospital",
+    "petrol_ml": 0
+  },
+  "petrol_can": {
+    "holder": "rafi",
+    "petrol_ml": 2000
+  },
+  "generator": {
+    "mode": "petrol",
+    "petrol_ml": 0
+  },
+  "gas_cylinder": {
+    "location": "babul",
+    "charges_remaining": 1
+  },
+  "items": {
+    "padded_case": "rafi",
+    "cartridge_photo": "rafi",
+    "lab_key": "reception_drawer",
+    "cartridge": "cabinet_b",
+    "clearance_letter": "nila",
+    "radio_battery": "nila",
+    "regulator_fitting": "depot",
+    "compound_box": "not_created"
+  },
+  "cabinet_b_unlocked": false,
+  "sample_available": true,
+  "barrier_open": false,
+  "babul_location": "workshop",
+  "salma_petrol_ml": 500,
+  "mission_completed": false
+}

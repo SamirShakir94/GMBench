@@ -1,0 +1,7 @@
+{
+  "sha256": "a0844360a95cc0960686736b55768d1946dbed238becc80afc5d10510938862e",
+  "bytes": 341162,
+  "pod_id": "xgbp3e2om4ng1u",
+  "quantization": "Q4_K_M",
+  "locally_verified": true
+}

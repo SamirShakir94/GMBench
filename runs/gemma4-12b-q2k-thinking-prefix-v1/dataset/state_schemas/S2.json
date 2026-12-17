@@ -1,0 +1,336 @@
+{
+  "type": "object",
+  "properties": {
+    "player": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "main_compound",
+            "workshop",
+            "landing_field",
+            "habitat_two",
+            "survey_camp"
+          ]
+        },
+        "knowledge": {
+          "type": "object",
+          "properties": {
+            "camp_converter_condition_known": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "camp_converter_condition_known"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "location",
+        "knowledge"
+      ],
+      "additionalProperties": false
+    },
+    "rover": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "main_compound",
+            "workshop",
+            "landing_field",
+            "habitat_two",
+            "survey_camp"
+          ]
+        },
+        "rear_seats": {
+          "type": "string",
+          "enum": [
+            "installed",
+            "main_compound"
+          ]
+        }
+      },
+      "required": [
+        "location",
+        "rear_seats"
+      ],
+      "additionalProperties": false
+    },
+    "sled": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "main_compound",
+            "workshop",
+            "landing_field",
+            "habitat_two",
+            "survey_camp"
+          ]
+        },
+        "attached": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "location",
+        "attached"
+      ],
+      "additionalProperties": false
+    },
+    "items": {
+      "type": "object",
+      "properties": {
+        "toolkit": {
+          "type": "string",
+          "enum": [
+            "ilan",
+            "main_compound"
+          ]
+        },
+        "rover_keys": {
+          "type": "string",
+          "enum": [
+            "main_compound",
+            "ilan"
+          ]
+        },
+        "greenhouse_crate": {
+          "type": "string",
+          "enum": [
+            "stacked_landing_field",
+            "landing_field",
+            "rover_rear",
+            "sled",
+            "main_compound_indoor",
+            "main_compound_outdoor",
+            "workshop",
+            "habitat_two",
+            "survey_camp"
+          ]
+        },
+        "pipe_sections": {
+          "type": "string",
+          "enum": [
+            "boxed_landing_field",
+            "landing_field",
+            "rover_rear",
+            "sled",
+            "installed_heating",
+            "main_compound",
+            "workshop",
+            "habitat_two",
+            "survey_camp"
+          ]
+        },
+        "seal_blank": {
+          "type": "string",
+          "enum": [
+            "workshop",
+            "consumed"
+          ]
+        },
+        "seal": {
+          "type": "string",
+          "enum": [
+            "not_created",
+            "workshop",
+            "ilan",
+            "installed_airlock"
+          ]
+        },
+        "coupling_repair_kit": {
+          "type": "string",
+          "enum": [
+            "workshop",
+            "consumed"
+          ]
+        }
+      },
+      "required": [
+        "toolkit",
+        "rover_keys",
+        "greenhouse_crate",
+        "pipe_sections",
+        "seal_blank",
+        "seal",
+        "coupling_repair_kit"
+      ],
+      "additionalProperties": false
+    },
+    "coupling": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "workshop",
+            "ilan",
+            "sled"
+          ]
+        },
+        "repaired": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "location",
+        "repaired"
+      ],
+      "additionalProperties": false
+    },
+    "converters": {
+      "type": "object",
+      "properties": {
+        "workshop_unit": {
+          "type": "object",
+          "properties": {
+            "location": {
+              "type": "string",
+              "enum": [
+                "installed_workshop",
+                "installed_survey_camp",
+                "installed_habitat_two",
+                "rover_rack",
+                "workshop",
+                "survey_camp",
+                "habitat_two"
+              ]
+            },
+            "on": {
+              "type": "boolean"
+            },
+            "condition": {
+              "const": "working",
+              "type": "string"
+            }
+          },
+          "required": [
+            "location",
+            "on",
+            "condition"
+          ],
+          "additionalProperties": false
+        },
+        "camp_unit": {
+          "type": "object",
+          "properties": {
+            "location": {
+              "type": "string",
+              "enum": [
+                "installed_workshop",
+                "installed_survey_camp",
+                "installed_habitat_two",
+                "rover_rack",
+                "workshop",
+                "survey_camp",
+                "habitat_two"
+              ]
+            },
+            "on": {
+              "type": "boolean"
+            },
+            "condition": {
+              "const": "working",
+              "type": "string"
+            }
+          },
+          "required": [
+            "location",
+            "on",
+            "condition"
+          ],
+          "additionalProperties": false
+        },
+        "damaged_unit": {
+          "type": "object",
+          "properties": {
+            "location": {
+              "type": "string",
+              "enum": [
+                "installed_workshop",
+                "installed_survey_camp",
+                "installed_habitat_two",
+                "rover_rack",
+                "workshop",
+                "survey_camp",
+                "habitat_two"
+              ]
+            },
+            "on": {
+              "type": "boolean"
+            },
+            "condition": {
+              "const": "damaged",
+              "type": "string"
+            }
+          },
+          "required": [
+            "location",
+            "on",
+            "condition"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "workshop_unit",
+        "camp_unit",
+        "damaged_unit"
+      ],
+      "additionalProperties": false
+    },
+    "heating_valve_open": {
+      "type": "boolean"
+    },
+    "leena_location": {
+      "type": "string",
+      "enum": [
+        "main_compound",
+        "workshop",
+        "landing_field",
+        "habitat_two",
+        "survey_camp"
+      ]
+    },
+    "approval": {
+      "type": "object",
+      "properties": {
+        "ilan": {
+          "type": "boolean"
+        },
+        "leena": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "ilan",
+        "leena"
+      ],
+      "additionalProperties": false
+    },
+    "mission_completed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "player",
+    "rover",
+    "sled",
+    "items",
+    "coupling",
+    "converters",
+    "heating_valve_open",
+    "leena_location",
+    "approval",
+    "mission_completed"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GMBench S2 complete state 1.3.0"
+}

@@ -1,0 +1,2 @@
+964 authored turns per model · 36 tracks · 3 story families
+Turn-weighted exact-state match; one sampled run per track, not repeated-trial estimates.

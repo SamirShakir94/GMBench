@@ -1,0 +1,1 @@
+{"label": "gemma4-12b-awq-int8-thinking-prefix-v1", "status": "ready_for_user_review", "issues": [], "checked_at": 1796892350.5787673, "real_input_pilot_turns": 6, "correct_pilot_turns": 6, "pilot_output_limit_hits": 0, "concurrency_test_requests": 9, "long_context_input_tokens": 31900, "cached_tokens_in_real_pilot": 11968, "full_benchmark_started": false}

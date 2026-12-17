@@ -1,0 +1,20 @@
+{
+  "scope": "Diagnostic only, excluded from full benchmark model scores",
+  "purpose": "Check native Gemma12B at higher precision after unusually weak Q2_K pilot",
+  "checkpoint": "bartowski/gemma-4-12B-it-GGUF",
+  "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+  "file": {
+    "name": "gemma-4-12B-it-Q8_0.gguf",
+    "bytes": 12669647328,
+    "sha256": "929bd294cbdc59e41450488bea524a174f1c6ddc43f140fdb5905a5fd1e41969"
+  },
+  "correct": 6,
+  "turns": 6,
+  "schema_valid": 6,
+  "caps": 0,
+  "concurrency": 3,
+  "native_q2k_pilot_correct": 0,
+  "interpretation": "Higher-precision Gemma12B produces coherent, correct states in this backend and format. Retain the weak Q2_K outcomes rather than treating them as an API failure. This tiny control is not a full benchmark or a controlled estimate of the quantization effect.",
+  "local_raw_control_path": "runs/gemma4-12b-q2k-thinking-prefix-v1/hosting/backend-control-q8/",
+  "completed_at": "2026-12-10T11:21:58.629374+00:00"
+}

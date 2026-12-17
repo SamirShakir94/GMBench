@@ -1,0 +1,84 @@
+{
+  "label": "qwen35-2b-int8-thinking-prefix-v1",
+  "status": "ready_for_user_review",
+  "issues": [],
+  "checked_at": 1796892351.3565698,
+  "real_input_pilot_turns": 6,
+  "correct_pilot_turns": 1,
+  "pilot_output_limit_hits": 0,
+  "concurrency_test_requests": 36,
+  "long_context_input_tokens": 48462,
+  "cached_tokens_in_real_pilot": 10336,
+  "rows": [
+    {
+      "track": "S1T1",
+      "turn": 1,
+      "status": "state_mismatch",
+      "finish": "stop",
+      "seconds": 213.08772613699693,
+      "reasoning_tokens": 5768,
+      "output_tokens": 6234,
+      "cached_tokens": 0,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S1T1",
+      "turn": 2,
+      "status": "state_mismatch",
+      "finish": "stop",
+      "seconds": 288.85539993300335,
+      "reasoning_tokens": 8798,
+      "output_tokens": 9220,
+      "cached_tokens": 3264,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S2T1",
+      "turn": 1,
+      "status": "invalid_json",
+      "finish": "stop",
+      "seconds": 143.32814649699867,
+      "reasoning_tokens": 3774,
+      "output_tokens": 4085,
+      "cached_tokens": 0,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S2T1",
+      "turn": 2,
+      "status": "invalid_json",
+      "finish": "stop",
+      "seconds": 18.823373315004574,
+      "reasoning_tokens": 258,
+      "output_tokens": 568,
+      "cached_tokens": 3808,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S3T1",
+      "turn": 1,
+      "status": "correct",
+      "finish": "stop",
+      "seconds": 127.74421979600447,
+      "reasoning_tokens": 3251,
+      "output_tokens": 3605,
+      "cached_tokens": 0,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S3T1",
+      "turn": 2,
+      "status": "invalid_json",
+      "finish": "stop",
+      "seconds": 138.0233662690007,
+      "reasoning_tokens": 3897,
+      "output_tokens": 4257,
+      "cached_tokens": 3264,
+      "reasoning_nonempty": true
+    }
+  ],
+  "full_benchmark_started": false,
+  "maximum_observed_engine_requests_running": 36.0,
+  "server_healthy": true,
+  "thinking_marker_in_all_prompts": true
+}

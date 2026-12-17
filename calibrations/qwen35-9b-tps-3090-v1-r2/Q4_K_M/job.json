@@ -1,0 +1,14 @@
+{
+  "label": "qwen35-9b-tps-3090-v1-r2-q4_k_m",
+  "quantization": "Q4_K_M",
+  "pod_id": "3pco35fvdgbqai",
+  "model": "bartowski/Qwen_Qwen3.5-9B-GGUF",
+  "revision": "182be2fd6c7bc44887d88a91cb03ff009cc9f549",
+  "base_model": "Qwen/Qwen3.5-9B",
+  "served_model": "qwen35-9b-tps-calibration",
+  "gguf": {
+    "name": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+    "bytes": 6169341984,
+    "sha256": "d784ce9eda1a5a7b51e8f705a9e6310844bf4f173654d115823c775fdea56d43"
+  }
+}

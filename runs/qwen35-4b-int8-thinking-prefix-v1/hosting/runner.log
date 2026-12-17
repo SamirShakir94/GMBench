@@ -1,0 +1,39 @@
+Run: /workspace/benchmark/repo/runs/qwen35-4b-int8-thinking-prefix-v1
+Tracks: 36; maximum simultaneous requests: 36
+S1T10: 6/15 correct; 15 responses
+S1T1: 4/15 correct; 15 responses
+S1T7: 5/15 correct; 15 responses
+S2T3: 8/24 correct; 24 responses
+S1T3: 8/20 correct; 20 responses
+S3T1: 11/29 correct; 29 responses
+S1T11: 3/18 correct; 18 responses
+S2T1: 24/25 correct; 25 responses
+S3T3: 5/30 correct; 30 responses
+S3T5: 22/32 correct; 32 responses
+S3T4: 16/34 correct; 34 responses
+S3T11: 2/29 correct; 29 responses
+S1T2: 13/21 correct; 21 responses
+S2T7: 20/25 correct; 25 responses
+S3T10: 8/32 correct; 32 responses
+S2T5: 13/26 correct; 26 responses
+S3T8: 11/32 correct; 32 responses
+S2T10: 21/30 correct; 30 responses
+S3T2: 20/31 correct; 31 responses
+S1T12: 3/21 correct; 21 responses
+S3T6: 11/33 correct; 33 responses
+S2T8: 18/25 correct; 25 responses
+S2T11: 19/26 correct; 26 responses
+S3T7: 20/31 correct; 31 responses
+S2T12: 13/34 correct; 34 responses
+S1T6: 10/21 correct; 21 responses
+S2T4: 22/28 correct; 28 responses
+S1T5: 2/16 correct; 16 responses
+S1T4: 6/21 correct; 21 responses
+S3T9: 15/36 correct; 36 responses
+S2T6: 1/31 correct; 31 responses
+S2T2: 17/26 correct; 26 responses
+S3T12: 6/37 correct; 37 responses
+S2T9: 9/34 correct; 34 responses
+S1T8: 8/30 correct; 30 responses
+S1T9: 5/31 correct; 31 responses
+complete: 405/964 correct; story accuracy 41.9%; records: /workspace/benchmark/repo/runs/qwen35-4b-int8-thinking-prefix-v1/summary.json

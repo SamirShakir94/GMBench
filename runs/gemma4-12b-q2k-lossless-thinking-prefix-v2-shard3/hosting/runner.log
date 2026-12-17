@@ -1,0 +1,10 @@
+Run: /workspace/benchmark/repo/runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3
+Tracks: 7; maximum simultaneous requests: 7
+S1T12: 2/21 correct; 21 responses
+S1T3: 0/20 correct; 20 responses
+S3T1: 0/29 correct; 29 responses
+S2T1: 0/25 correct; 25 responses
+S3T2: 0/31 correct; 31 responses
+S3T5: 0/32 correct; 32 responses
+S3T4: 0/34 correct; 34 responses
+complete: 2/192 correct; story accuracy 1.6%; records: /workspace/benchmark/repo/runs/gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3/summary.json

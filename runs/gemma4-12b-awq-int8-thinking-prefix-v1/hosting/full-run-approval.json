@@ -1,0 +1,6 @@
+{
+  "approved_at": 1796892945.3188434,
+  "authorization": "User explicitly authorized all five INT8 full runs, followed by validated 2-bit collection; no GPU pod stopping/deletion.",
+  "label": "gemma4-12b-awq-int8-thinking-prefix-v1",
+  "prefix_caching": true
+}

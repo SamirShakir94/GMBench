@@ -19,3 +19,6 @@
 
 # Raw run records and their frozen source snapshots must retain exact bytes.
 /runs/** -text
+
+# Preserve the SHA-256 inventory of throughput measurements.
+/calibrations/** -text

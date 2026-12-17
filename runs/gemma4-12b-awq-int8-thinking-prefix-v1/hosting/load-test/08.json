@@ -1,0 +1,157 @@
+{
+  "index": 8,
+  "request": {
+    "model": "gemma4-12b-awq-int8-thinking-prefix-v1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant."
+      },
+      {
+        "role": "user",
+        "content": "Calculate 11 plus 2. Give a short answer."
+      }
+    ],
+    "temperature": 1.0,
+    "max_tokens": 128,
+    "seed": 123,
+    "top_p": 0.95,
+    "top_k": 64,
+    "presence_penalty": 0.0,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "min_p": 0.0,
+    "repetition_penalty": 1.0,
+    "cache_salt": "gemma4-12b-awq-int8-thinking-prefix-v1-load-test",
+    "return_token_ids": true,
+    "return_prompt_text": true
+  },
+  "http_status": 200,
+  "elapsed_s": 3.259299690995249,
+  "response": {
+    "id": "chatcmpl-af58ad24ca2e3847",
+    "object": "chat.completion",
+    "created": 1796891559,
+    "model": "gemma4-12b-awq-int8-thinking-prefix-v1",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "13",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": "The user wants to add 11 and 2.\n11 + 2 = 13.\n\"Give a short answer.\"\n13."
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": 106,
+        "token_ids": [
+          100,
+          45518,
+          107,
+          818,
+          2430,
+          8150,
+          531,
+          1138,
+          236743,
+          236770,
+          236770,
+          532,
+          236743,
+          236778,
+          236761,
+          107,
+          236770,
+          236770,
+          900,
+          236743,
+          236778,
+          578,
+          236743,
+          236770,
+          236800,
+          236761,
+          107,
+          236775,
+          46762,
+          496,
+          2822,
+          3890,
+          1781,
+          107,
+          236770,
+          236800,
+          236761,
+          101,
+          236770,
+          236800,
+          106
+        ],
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.32.0-3c08893e",
+    "usage": {
+      "prompt_tokens": 36,
+      "total_tokens": 77,
+      "completion_tokens": 41,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "created_cache_tokens": 0,
+        "multimodal_tokens": null
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": [
+      2,
+      105,
+      9731,
+      107,
+      98,
+      107,
+      3048,
+      659,
+      496,
+      11045,
+      16326,
+      236761,
+      236743,
+      106,
+      107,
+      105,
+      2364,
+      107,
+      50702,
+      236743,
+      236770,
+      236770,
+      2915,
+      236743,
+      236778,
+      236761,
+      23097,
+      496,
+      2822,
+      3890,
+      236761,
+      106,
+      107,
+      105,
+      4368,
+      107
+    ],
+    "prompt_text": "<bos><|turn>system\n<|think|>\nYou are a helpful assistant. <turn|>\n<|turn>user\nCalculate 11 plus 2. Give a short answer.<turn|>\n<|turn>model\n",
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  }
+}

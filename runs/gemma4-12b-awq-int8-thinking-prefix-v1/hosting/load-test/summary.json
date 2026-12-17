@@ -1,0 +1,136 @@
+{
+  "purpose": "Concurrent infrastructure load test; intentional 128-token limit, excluded from benchmark scores",
+  "requests": 9,
+  "target_concurrency": 9,
+  "http_errors": 0,
+  "elapsed_s": 4.073351555001864,
+  "responses": [
+    {
+      "index": 0,
+      "seconds": 2.2409906280008727,
+      "completion_tokens": 40
+    },
+    {
+      "index": 1,
+      "seconds": 3.4567859380040318,
+      "completion_tokens": 49
+    },
+    {
+      "index": 2,
+      "seconds": 3.2324536430023727,
+      "completion_tokens": 40
+    },
+    {
+      "index": 3,
+      "seconds": 3.2330686080022133,
+      "completion_tokens": 40
+    },
+    {
+      "index": 4,
+      "seconds": 3.677166175999446,
+      "completion_tokens": 58
+    },
+    {
+      "index": 5,
+      "seconds": 2.2410401809975156,
+      "completion_tokens": 39
+    },
+    {
+      "index": 6,
+      "seconds": 3.3589918360012234,
+      "completion_tokens": 45
+    },
+    {
+      "index": 7,
+      "seconds": 3.3345975819975138,
+      "completion_tokens": 44
+    },
+    {
+      "index": 8,
+      "seconds": 3.259299690995249,
+      "completion_tokens": 41
+    }
+  ],
+  "engine_samples": [
+    {
+      "elapsed_s": 0.03395706300216261,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 0.5406439159996808,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 1.0459155249991454,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 1.5512930120021338,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 9.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 2.0563982509993366,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 9.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 2.5623713259992655,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 7.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 3.067591799997899,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 7.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 3.5720578399996157,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 1.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"gemma4-12b-awq-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    }
+  ]
+}

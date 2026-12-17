@@ -1,0 +1,434 @@
+{
+  "scope": "Integration only;128output-token cap, excluded from formal scores",
+  "records": [
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Calculate42 plus1. Give the answer."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 128,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "42 + 1 = 43",
+              "reasoning_content": "The user wants to calculate the sum of 42 and 1.\n42 + 1 = 43."
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\nThe user wants to calculate the sum of 42 and 1.\n42 + 1 = 43.<channel|>42 + 1 = 43"
+            }
+          }
+        ],
+        "created": 1796910616,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 40,
+          "prompt_tokens": 26,
+          "total_tokens": 66,
+          "prompt_tokens_details": {
+            "cached_tokens": 21
+          }
+        },
+        "id": "chatcmpl-JEfmCGX5dcL169R8V5ykX8guGTNhdMxT",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\nThe user wants to calculate the sum of 42 and 1.\n42 + 1 = 43.<channel|>42 + 1 = 43",
+          "tokens": [
+            100,
+            45518,
+            107,
+            818,
+            2430,
+            8150,
+            531,
+            9279,
+            506,
+            2324,
+            529,
+            236743,
+            236812,
+            236778,
+            532,
+            236743,
+            236770,
+            236761,
+            107,
+            236812,
+            236778,
+            900,
+            236743,
+            236770,
+            578,
+            236743,
+            236812,
+            236800,
+            236761,
+            101,
+            236812,
+            236778,
+            900,
+            236743,
+            236770,
+            578,
+            236743,
+            236812,
+            236800,
+            106
+          ],
+          "id_slot": 0,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 40,
+          "tokens_evaluated": 26,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 128,
+            "n_predict": 128,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nCalculate42 plus1. Give the answer.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "eos",
+          "stopping_word": "",
+          "tokens_cached": 65,
+          "timings": {
+            "cache_n": 21,
+            "prompt_n": 5,
+            "prompt_ms": 34.814,
+            "prompt_per_token_ms": 6.9628,
+            "prompt_per_second": 143.62038260469927,
+            "predicted_n": 40,
+            "predicted_ms": 378.97,
+            "predicted_per_token_ms": 9.717179487179488,
+            "predicted_per_second": 102.91052062168508
+          }
+        },
+        "timings": {
+          "cache_n": 21,
+          "prompt_n": 5,
+          "prompt_ms": 34.814,
+          "prompt_per_token_ms": 6.9628,
+          "prompt_per_second": 143.62038260469927,
+          "predicted_n": 40,
+          "predicted_ms": 378.97,
+          "predicted_per_token_ms": 9.717179487179488,
+          "predicted_per_second": 102.91052062168508
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 2.990000939462334e-05,
+          "reserved_tokens": 130,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gemma4-12b-q2k-thinking",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Calculate42 plus1. Give the answer."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 128,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 64,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "reasoning_format": "deepseek",
+        "reasoning_budget": -1
+      },
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "42 + 1 = 43",
+              "reasoning_content": "The user wants to calculate the sum of 42 and 1.\n42 + 1 = 43."
+            },
+            "native_unparsed_message": {
+              "role": "assistant",
+              "content": "<|channel>thought\nThe user wants to calculate the sum of 42 and 1.\n42 + 1 = 43.<channel|>42 + 1 = 43"
+            }
+          }
+        ],
+        "created": 1796910616,
+        "model": "gemma4-12b-q2k-thinking",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 40,
+          "prompt_tokens": 26,
+          "total_tokens": 66,
+          "prompt_tokens_details": {
+            "cached_tokens": 21
+          }
+        },
+        "id": "chatcmpl-rjCJgEKJBQRTxQnkKk7g8k2gd6uHNsv7",
+        "__verbose": {
+          "index": 0,
+          "content": "<|channel>thought\nThe user wants to calculate the sum of 42 and 1.\n42 + 1 = 43.<channel|>42 + 1 = 43",
+          "tokens": [
+            100,
+            45518,
+            107,
+            818,
+            2430,
+            8150,
+            531,
+            9279,
+            506,
+            2324,
+            529,
+            236743,
+            236812,
+            236778,
+            532,
+            236743,
+            236770,
+            236761,
+            107,
+            236812,
+            236778,
+            900,
+            236743,
+            236770,
+            578,
+            236743,
+            236812,
+            236800,
+            236761,
+            101,
+            236812,
+            236778,
+            900,
+            236743,
+            236770,
+            578,
+            236743,
+            236812,
+            236800,
+            106
+          ],
+          "id_slot": 0,
+          "stop": true,
+          "model": "gemma4-12b-q2k-thinking",
+          "tokens_predicted": 40,
+          "tokens_evaluated": 26,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 64,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 128,
+            "n_predict": 128,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "logit_bias": [],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|turn>model\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<bos><|turn>system\n<|think|>\n<turn|>\n<|turn>user\nCalculate42 plus1. Give the answer.<turn|>\n<|turn>model\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "eos",
+          "stopping_word": "",
+          "tokens_cached": 65,
+          "timings": {
+            "cache_n": 21,
+            "prompt_n": 5,
+            "prompt_ms": 42.363,
+            "prompt_per_token_ms": 8.4726,
+            "prompt_per_second": 118.02752401860113,
+            "predicted_n": 40,
+            "predicted_ms": 377.331,
+            "predicted_per_token_ms": 9.675153846153847,
+            "predicted_per_second": 103.35752959603107
+          }
+        },
+        "timings": {
+          "cache_n": 21,
+          "prompt_n": 5,
+          "prompt_ms": 42.363,
+          "prompt_per_token_ms": 8.4726,
+          "prompt_per_second": 118.02752401860113,
+          "predicted_n": 40,
+          "predicted_ms": 377.331,
+          "predicted_per_token_ms": 9.675153846153847,
+          "predicted_per_second": 103.35752959603107
+        },
+        "serving_adapter": {
+          "version": "gemma-native-lossless-v1",
+          "reasoning_parser": "vllm.parser.gemma4.Gemma4Parser (installed vLLM0.32.0), skip_tool_parsing=True",
+          "json_or_state_repair": false,
+          "admission_wait_seconds": 2.0050007151439786e-05,
+          "reserved_tokens": 130,
+          "rendered_prompt_tokens": 2,
+          "native_context_capacity": 65536
+        }
+      }
+    }
+  ],
+  "malformed_output_parser_tests_passed": true
+}

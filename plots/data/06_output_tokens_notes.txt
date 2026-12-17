@@ -1,0 +1,3 @@
+Thinking counts use explicit API usage or audited token spans; conventions differ across backends, so the split is approximate.
+Other includes final text, control tokens and unclassified malformed output. Labels show total output, including capped replies.
+Averages: 964 returned turns per condition, except Gemma 12B 2-bit (808). Missing replies are not treated as zero-token outputs.

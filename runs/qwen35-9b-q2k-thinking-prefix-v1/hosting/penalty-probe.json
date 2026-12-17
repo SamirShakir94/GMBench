@@ -1,0 +1,6 @@
+{
+  "purpose": "Sampling infrastructure check, excluded from benchmark scores",
+  "first_generated_distribution_identical": true,
+  "second_generated_distribution_differs": true,
+  "all_requests_http_200": true
+}

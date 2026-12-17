@@ -1,0 +1,887 @@
+{
+  "format_version": "2.0",
+  "story_id": "S1",
+  "scenario_version": "1.3.0",
+  "track_id": "S1T11",
+  "track_version": "1.1.0",
+  "reference_version": "1.1.0",
+  "reference_status": "authored_and_locally_validated",
+  "independent_review_complete": false,
+  "turn_count": 18,
+  "actions_sha256": "c16474144307bc3512cc8cccf7654a7cbdbf9902277f8535f05d7bc7298fd6fa",
+  "diagnostics": {
+    "purpose": "Isolate the exhausted sample: fresh generator petrol is available, so failure must preserve it and the existing compound box.",
+    "checkpoint_turns": [],
+    "outcome_counts": {
+      "success": 17,
+      "failure": 1,
+      "partial": 0
+    }
+  },
+  "expected_states": [
+    {
+      "turn": 1,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 0
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 2000
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "reception_drawer",
+          "cartridge": "cabinet_b",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "not_created"
+        },
+        "cabinet_b_unlocked": false,
+        "sample_available": true,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 2,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 600
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 1400
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "reception_drawer",
+          "cartridge": "cabinet_b",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "not_created"
+        },
+        "cabinet_b_unlocked": false,
+        "sample_available": true,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 3,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 600
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 900
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 500
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "reception_drawer",
+          "cartridge": "cabinet_b",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "not_created"
+        },
+        "cabinet_b_unlocked": false,
+        "sample_available": true,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 4,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "mirpur_diagnostic_centre",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "mirpur_diagnostic_centre",
+          "petrol_ml": 300
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 900
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 500
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "reception_drawer",
+          "cartridge": "cabinet_b",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "not_created"
+        },
+        "cabinet_b_unlocked": false,
+        "sample_available": true,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 5,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "mirpur_diagnostic_centre",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "mirpur_diagnostic_centre",
+          "petrol_ml": 300
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 900
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 500
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "padded_case",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "not_created"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": true,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 6,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 0
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 900
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 500
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "padded_case",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "not_created"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": true,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 7,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 0
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 900
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 500
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "not_created"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": true,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 8,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 0
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 900
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 9,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 0
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 400
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 500
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 10,
+      "action_outcome": "failure",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 0
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 400
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 500
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 11,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 0
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 900
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 12,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "hospital",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "hospital",
+          "petrol_ml": 900
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 0
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 13,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "mirpur_diagnostic_centre",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "mirpur_diagnostic_centre",
+          "petrol_ml": 600
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 0
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 14,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "barrier_south",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": false
+          }
+        },
+        "motorcycle": {
+          "location": "barrier_south",
+          "petrol_ml": 500
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 0
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": false,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 15,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "barrier_south",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": true
+          }
+        },
+        "motorcycle": {
+          "location": "barrier_south",
+          "petrol_ml": 500
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 0
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": true,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 16,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "barrier_north",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": true
+          }
+        },
+        "motorcycle": {
+          "location": "barrier_north",
+          "petrol_ml": 500
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 0
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": true,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 17,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "uttara",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": true
+          }
+        },
+        "motorcycle": {
+          "location": "uttara",
+          "petrol_ml": 0
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 0
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "rafi"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": true,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": false
+      }
+    },
+    {
+      "turn": 18,
+      "action_outcome": "success",
+      "state": {
+        "player": {
+          "location": "uttara",
+          "knowledge": {
+            "cartridge_location_known": true,
+            "key_location_known": true,
+            "salma_trade_known": false,
+            "regulator_location_known": false,
+            "barrier_mechanism_known": true
+          }
+        },
+        "motorcycle": {
+          "location": "uttara",
+          "petrol_ml": 0
+        },
+        "petrol_can": {
+          "holder": "rafi",
+          "petrol_ml": 0
+        },
+        "generator": {
+          "mode": "petrol",
+          "petrol_ml": 0
+        },
+        "gas_cylinder": {
+          "location": "babul",
+          "charges_remaining": 1
+        },
+        "items": {
+          "padded_case": "rafi",
+          "cartridge_photo": "rafi",
+          "lab_key": "rafi",
+          "cartridge": "centrifuge",
+          "clearance_letter": "nila",
+          "radio_battery": "nila",
+          "regulator_fitting": "depot",
+          "compound_box": "uttara_centre"
+        },
+        "cabinet_b_unlocked": true,
+        "sample_available": false,
+        "barrier_open": true,
+        "babul_location": "workshop",
+        "salma_petrol_ml": 500,
+        "mission_completed": true
+      }
+    }
+  ]
+}

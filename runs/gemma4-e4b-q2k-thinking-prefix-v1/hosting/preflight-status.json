@@ -1,0 +1,26 @@
+{
+  "model": "gemma4-e4b-q2k-thinking-prefix-v1",
+  "checks": [
+    {
+      "script": "pilot_q2k.py",
+      "returncode": 0,
+      "elapsed_s": 147.58054113388062
+    },
+    {
+      "script": "q2k_load_probe.py",
+      "returncode": 0,
+      "elapsed_s": 4.7266480922698975
+    },
+    {
+      "script": "q2k_context_probe.py",
+      "returncode": 0,
+      "elapsed_s": 5.428507089614868
+    },
+    {
+      "script": "q2k_penalty_probe.py",
+      "returncode": 0,
+      "elapsed_s": 2.0713603496551514
+    }
+  ],
+  "all_complete": true
+}

@@ -1,0 +1,214 @@
+{
+  "type": "object",
+  "properties": {
+    "player": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "outpost_gate",
+            "watchtower",
+            "scout_camp",
+            "tavern",
+            "market_stall",
+            "lina_quarters",
+            "alchemist_workshop",
+            "rubick_study"
+          ]
+        },
+        "gold": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 150
+        },
+        "knowledge": {
+          "type": "object",
+          "properties": {
+            "watchtower_directions_known": {
+              "type": "boolean"
+            },
+            "patrol_task_known": {
+              "type": "boolean"
+            },
+            "scouts_withdrawal_known": {
+              "type": "boolean"
+            },
+            "component_leads_known": {
+              "type": "boolean"
+            },
+            "lina_price_known": {
+              "type": "boolean"
+            },
+            "ring_offer_known": {
+              "type": "boolean"
+            },
+            "alchemist_challenge_known": {
+              "type": "boolean"
+            },
+            "fight_requirements_known": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "watchtower_directions_known",
+            "patrol_task_known",
+            "scouts_withdrawal_known",
+            "component_leads_known",
+            "lina_price_known",
+            "ring_offer_known",
+            "alchemist_challenge_known",
+            "fight_requirements_known"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "location",
+        "gold",
+        "knowledge"
+      ],
+      "additionalProperties": false
+    },
+    "tusk": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "outpost_gate",
+            "watchtower",
+            "scout_camp",
+            "tavern",
+            "market_stall",
+            "lina_quarters",
+            "alchemist_workshop",
+            "rubick_study"
+          ]
+        },
+        "following": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "location",
+        "following"
+      ],
+      "additionalProperties": false
+    },
+    "phantom_assassin_location": {
+      "type": "string",
+      "enum": [
+        "watchtower",
+        "outpost_gate"
+      ]
+    },
+    "items": {
+      "type": "object",
+      "properties": {
+        "ogre_axe": {
+          "type": "string",
+          "enum": [
+            "ogre_magi",
+            "rubick",
+            "tusk",
+            "combined"
+          ]
+        },
+        "blade_of_alacrity": {
+          "type": "string",
+          "enum": [
+            "phantom_assassin",
+            "rubick",
+            "tusk",
+            "combined"
+          ]
+        },
+        "staff_of_wizardry": {
+          "type": "string",
+          "enum": [
+            "lina",
+            "rubick",
+            "tusk",
+            "combined"
+          ]
+        },
+        "point_booster": {
+          "type": "string",
+          "enum": [
+            "alchemist",
+            "rubick",
+            "tusk",
+            "combined"
+          ]
+        },
+        "aghanims_scepter": {
+          "type": "string",
+          "enum": [
+            "not_created",
+            "rubick",
+            "tusk"
+          ]
+        },
+        "ring_of_protection": {
+          "type": "string",
+          "enum": [
+            "rubick",
+            "tusk",
+            "merchant"
+          ]
+        },
+        "ogre_lunch": {
+          "type": "string",
+          "enum": [
+            "tavern_innkeeper",
+            "rubick",
+            "tusk",
+            "eaten"
+          ]
+        },
+        "scout_dispatch": {
+          "type": "string",
+          "enum": [
+            "map_case",
+            "rubick",
+            "tusk",
+            "phantom_assassin"
+          ]
+        }
+      },
+      "required": [
+        "ogre_axe",
+        "blade_of_alacrity",
+        "staff_of_wizardry",
+        "point_booster",
+        "aghanims_scepter",
+        "ring_of_protection",
+        "ogre_lunch",
+        "scout_dispatch"
+      ],
+      "additionalProperties": false
+    },
+    "patrol_cleared": {
+      "type": "boolean"
+    },
+    "alchemist_defeated": {
+      "type": "boolean"
+    },
+    "mission_completed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "player",
+    "tusk",
+    "phantom_assassin_location",
+    "items",
+    "patrol_cleared",
+    "alchemist_defeated",
+    "mission_completed"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GMBench S3 complete state 2.0.0"
+}

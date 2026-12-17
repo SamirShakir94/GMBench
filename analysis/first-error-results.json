@@ -1,0 +1,172 @@
+{
+  "definition": "Mean observed correct turns before first error across all36tracks; first-turn error contributes0. A perfect track contributes its full authored length and is right-censored, not assigned a fictional failure. This is an observed prefix-length measure, not an uncensored mean time-to-failure.",
+  "additional_metric": "Mean first-error turn among failed tracks is1-based and excludes perfect tracks; always report the perfect-track count with it.",
+  "notes": "Uses canonical primary4-bit,8-bit andQ2_K manifests only; excludes retired parents, pilots and the separate4090 caching experiment. Unattempted turns after a terminal context failure count0; they cannot move the first error earlier than the recorded capacity failure.",
+  "models": [
+    {
+      "model": "Qwen3.5 2B",
+      "condition": "4-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 0.6944444444444444,
+      "median_correct_turns_before_first_error": 0.0,
+      "mean_first_error_turn_among_failed_tracks": 1.6944444444444444,
+      "failed_tracks": 36,
+      "perfect_tracks": 0,
+      "first_turn_errors": 24
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "condition": "4-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 3.7777777777777777,
+      "median_correct_turns_before_first_error": 2.0,
+      "mean_first_error_turn_among_failed_tracks": 4.777777777777778,
+      "failed_tracks": 36,
+      "perfect_tracks": 0,
+      "first_turn_errors": 8
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "condition": "4-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 8.027777777777779,
+      "median_correct_turns_before_first_error": 6.0,
+      "mean_first_error_turn_among_failed_tracks": 9.027777777777779,
+      "failed_tracks": 36,
+      "perfect_tracks": 0,
+      "first_turn_errors": 3
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "condition": "4-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 8.277777777777779,
+      "median_correct_turns_before_first_error": 6.0,
+      "mean_first_error_turn_among_failed_tracks": 8.323529411764707,
+      "failed_tracks": 34,
+      "perfect_tracks": 2,
+      "first_turn_errors": 1
+    },
+    {
+      "model": "Gemma 4 12B",
+      "condition": "4-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 17.305555555555557,
+      "median_correct_turns_before_first_error": 15.0,
+      "mean_first_error_turn_among_failed_tracks": 14.296296296296296,
+      "failed_tracks": 27,
+      "perfect_tracks": 9,
+      "first_turn_errors": 2
+    },
+    {
+      "model": "Qwen3.5 2B",
+      "condition": "8-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 1.1944444444444444,
+      "median_correct_turns_before_first_error": 1.0,
+      "mean_first_error_turn_among_failed_tracks": 2.1944444444444446,
+      "failed_tracks": 36,
+      "perfect_tracks": 0,
+      "first_turn_errors": 13
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "condition": "8-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 5.611111111111111,
+      "median_correct_turns_before_first_error": 3.5,
+      "mean_first_error_turn_among_failed_tracks": 6.611111111111111,
+      "failed_tracks": 36,
+      "perfect_tracks": 0,
+      "first_turn_errors": 1
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "condition": "8-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 9.5,
+      "median_correct_turns_before_first_error": 7.0,
+      "mean_first_error_turn_among_failed_tracks": 8.40625,
+      "failed_tracks": 32,
+      "perfect_tracks": 4,
+      "first_turn_errors": 4
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "condition": "8-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 9.416666666666666,
+      "median_correct_turns_before_first_error": 8.5,
+      "mean_first_error_turn_among_failed_tracks": 9.441176470588236,
+      "failed_tracks": 34,
+      "perfect_tracks": 2,
+      "first_turn_errors": 7
+    },
+    {
+      "model": "Gemma 4 12B",
+      "condition": "8-bit",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 17.916666666666668,
+      "median_correct_turns_before_first_error": 14.5,
+      "mean_first_error_turn_among_failed_tracks": 16.96551724137931,
+      "failed_tracks": 29,
+      "perfect_tracks": 7,
+      "first_turn_errors": 0
+    },
+    {
+      "model": "Qwen3.5 2B",
+      "condition": "Q2_K",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 0,
+      "median_correct_turns_before_first_error": 0.0,
+      "mean_first_error_turn_among_failed_tracks": 1,
+      "failed_tracks": 36,
+      "perfect_tracks": 0,
+      "first_turn_errors": 36
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "condition": "Q2_K",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 1.75,
+      "median_correct_turns_before_first_error": 1.0,
+      "mean_first_error_turn_among_failed_tracks": 2.75,
+      "failed_tracks": 36,
+      "perfect_tracks": 0,
+      "first_turn_errors": 13
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "condition": "Q2_K",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 5.75,
+      "median_correct_turns_before_first_error": 4.5,
+      "mean_first_error_turn_among_failed_tracks": 6.2,
+      "failed_tracks": 35,
+      "perfect_tracks": 1,
+      "first_turn_errors": 5
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "condition": "Q2_K",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 1.3055555555555556,
+      "median_correct_turns_before_first_error": 0.0,
+      "mean_first_error_turn_among_failed_tracks": 2.3055555555555554,
+      "failed_tracks": 36,
+      "perfect_tracks": 0,
+      "first_turn_errors": 20
+    },
+    {
+      "model": "Gemma 4 12B",
+      "condition": "Q2_K",
+      "tracks": 36,
+      "mean_correct_turns_before_first_error": 0.6944444444444444,
+      "median_correct_turns_before_first_error": 0.0,
+      "mean_first_error_turn_among_failed_tracks": 1.6944444444444444,
+      "failed_tracks": 36,
+      "perfect_tracks": 0,
+      "first_turn_errors": 24
+    }
+  ]
+}

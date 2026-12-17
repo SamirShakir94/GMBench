@@ -1,0 +1,107 @@
+{
+  "purpose": "GGUF integration pilot, excluded from formal scores",
+  "results": [
+    [
+      {
+        "track": "S1T1",
+        "turn": 1,
+        "status": "invalid_json",
+        "finish": "stop",
+        "usage": {
+          "completion_tokens": 396,
+          "prompt_tokens": 3886,
+          "total_tokens": 4282,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "has_reasoning": true,
+        "seconds": 7.167684317995736
+      },
+      {
+        "track": "S1T1",
+        "turn": 2,
+        "status": "state_mismatch",
+        "finish": "stop",
+        "usage": {
+          "completion_tokens": 435,
+          "prompt_tokens": 3917,
+          "total_tokens": 4352,
+          "prompt_tokens_details": {
+            "cached_tokens": 3886
+          }
+        },
+        "has_reasoning": true,
+        "seconds": 6.2927156730002025
+      }
+    ],
+    [
+      {
+        "track": "S2T1",
+        "turn": 1,
+        "status": "invalid_json",
+        "finish": "stop",
+        "usage": {
+          "completion_tokens": 452,
+          "prompt_tokens": 4145,
+          "total_tokens": 4597,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "has_reasoning": true,
+        "seconds": 8.147917960006453
+      },
+      {
+        "track": "S2T1",
+        "turn": 2,
+        "status": "invalid_json",
+        "finish": "length",
+        "usage": {
+          "completion_tokens": 16384,
+          "prompt_tokens": 4176,
+          "total_tokens": 20560,
+          "prompt_tokens_details": {
+            "cached_tokens": 4140
+          }
+        },
+        "has_reasoning": true,
+        "seconds": 150.21755624700018
+      }
+    ],
+    [
+      {
+        "track": "S3T1",
+        "turn": 1,
+        "status": "state_mismatch",
+        "finish": "stop",
+        "usage": {
+          "completion_tokens": 452,
+          "prompt_tokens": 3814,
+          "total_tokens": 4266,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "has_reasoning": false,
+        "seconds": 8.15991415100143
+      },
+      {
+        "track": "S3T1",
+        "turn": 2,
+        "status": "state_mismatch",
+        "finish": "stop",
+        "usage": {
+          "completion_tokens": 443,
+          "prompt_tokens": 4259,
+          "total_tokens": 4702,
+          "prompt_tokens_details": {
+            "cached_tokens": 3814
+          }
+        },
+        "has_reasoning": false,
+        "seconds": 5.990957684000023
+      }
+    ]
+  ]
+}

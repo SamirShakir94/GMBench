@@ -1,0 +1,1028 @@
+[
+  {
+    "request": {
+      "model": "gemma4-12b-q2k-thinking",
+      "prompt": "Repeat the word tree. tree tree tree tree",
+      "max_tokens": 2,
+      "temperature": 1.0,
+      "seed": 123,
+      "top_k": 20,
+      "top_p": 0.95,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "repeat_penalty": 1.0,
+      "repeat_last_n": 16384,
+      "samplers": [
+        "penalties",
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "cache_prompt": false,
+      "return_tokens": true,
+      "verbose": true,
+      "logprobs": 20,
+      "post_sampling_probs": true
+    },
+    "response": {
+      "choices": [
+        {
+          "text": " trees of",
+          "index": 0,
+          "logprobs": {
+            "content": [
+              {
+                "id": 7146,
+                "token": " trees",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101,
+                  115
+                ],
+                "prob": 0.16851341724395752,
+                "top_probs": [
+                  {
+                    "id": 5028,
+                    "token": " tree",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101
+                    ],
+                    "prob": 0.5881949067115784
+                  },
+                  {
+                    "id": 7146,
+                    "token": " trees",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101,
+                      115
+                    ],
+                    "prob": 0.16851341724395752
+                  },
+                  {
+                    "id": 236761,
+                    "token": ".",
+                    "bytes": [
+                      46
+                    ],
+                    "prob": 0.0861477181315422
+                  },
+                  {
+                    "id": 108,
+                    "token": "\n\n",
+                    "bytes": [
+                      10,
+                      10
+                    ],
+                    "prob": 0.0708080604672432
+                  },
+                  {
+                    "id": 107,
+                    "token": "\n",
+                    "bytes": [
+                      10
+                    ],
+                    "prob": 0.05577508732676506
+                  },
+                  {
+                    "id": 6426,
+                    "token": " forest",
+                    "bytes": [
+                      32,
+                      102,
+                      111,
+                      114,
+                      101,
+                      115,
+                      116
+                    ],
+                    "prob": 0.020812906324863434
+                  },
+                  {
+                    "id": 106,
+                    "token": "",
+                    "bytes": [],
+                    "prob": 0.009747921489179134
+                  }
+                ]
+              },
+              {
+                "id": 529,
+                "token": " of",
+                "bytes": [
+                  32,
+                  111,
+                  102
+                ],
+                "prob": 0.807624101638794,
+                "top_probs": [
+                  {
+                    "id": 529,
+                    "token": " of",
+                    "bytes": [
+                      32,
+                      111,
+                      102
+                    ],
+                    "prob": 0.807624101638794
+                  },
+                  {
+                    "id": 7146,
+                    "token": " trees",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101,
+                      115
+                    ],
+                    "prob": 0.08322001993656158
+                  },
+                  {
+                    "id": 872,
+                    "token": " up",
+                    "bytes": [
+                      32,
+                      117,
+                      112
+                    ],
+                    "prob": 0.03191005811095238
+                  },
+                  {
+                    "id": 236761,
+                    "token": ".",
+                    "bytes": [
+                      46
+                    ],
+                    "prob": 0.02529112622141838
+                  },
+                  {
+                    "id": 568,
+                    "token": " (",
+                    "bytes": [
+                      32,
+                      40
+                    ],
+                    "prob": 0.016324181109666824
+                  },
+                  {
+                    "id": 1531,
+                    "token": " let",
+                    "bytes": [
+                      32,
+                      108,
+                      101,
+                      116
+                    ],
+                    "prob": 0.012564918957650661
+                  },
+                  {
+                    "id": 975,
+                    "token": "ps",
+                    "bytes": [
+                      112,
+                      115
+                    ],
+                    "prob": 0.011590015143156052
+                  },
+                  {
+                    "id": 1826,
+                    "token": "ters",
+                    "bytes": [
+                      116,
+                      101,
+                      114,
+                      115
+                    ],
+                    "prob": 0.01147557608783245
+                  }
+                ]
+              }
+            ]
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "created": 1796900994,
+      "model": "gemma4-12b-q2k-thinking",
+      "system_fingerprint": "b0-unknown",
+      "object": "text_completion",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 10,
+        "total_tokens": 12,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-TdTW8ONK65c5Wlbw8bjtlLhVL3qYhZyv",
+      "__verbose": {
+        "index": 0,
+        "content": " trees of",
+        "tokens": [
+          7146,
+          529
+        ],
+        "id_slot": 5,
+        "stop": true,
+        "model": "gemma4-12b-q2k-thinking",
+        "tokens_predicted": 2,
+        "tokens_evaluated": 10,
+        "generation_settings": {
+          "seed": 123,
+          "temperature": 1.0,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 20,
+          "top_p": 0.949999988079071,
+          "min_p": 0.0,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 16384,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "dry_sequence_breakers": [
+            "\n",
+            ":",
+            "\"",
+            "*"
+          ],
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "stop": [],
+          "max_tokens": 2,
+          "n_predict": 2,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "logit_bias": [],
+          "n_probs": 20,
+          "min_keep": 0,
+          "grammar": "",
+          "grammar_lazy": false,
+          "grammar_triggers": [],
+          "preserved_tokens": [],
+          "chat_format": "Content-only",
+          "reasoning_format": "deepseek",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "temperature",
+            "top_k",
+            "top_p"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": true,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "prompt": "<bos>Repeat the word tree. tree tree tree tree",
+        "has_new_line": false,
+        "truncated": false,
+        "stop_type": "limit",
+        "stopping_word": "",
+        "tokens_cached": 11,
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 10,
+          "prompt_ms": 21.723,
+          "prompt_per_token_ms": 2.1723,
+          "prompt_per_second": 460.3415734474981,
+          "predicted_n": 2,
+          "predicted_ms": 9.007,
+          "predicted_per_token_ms": 9.007,
+          "predicted_per_second": 111.02475852115022
+        },
+        "completion_probabilities": [
+          {
+            "id": 7146,
+            "token": " trees",
+            "bytes": [
+              32,
+              116,
+              114,
+              101,
+              101,
+              115
+            ],
+            "prob": 0.16851341724395752,
+            "top_probs": [
+              {
+                "id": 5028,
+                "token": " tree",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101
+                ],
+                "prob": 0.5881949067115784
+              },
+              {
+                "id": 7146,
+                "token": " trees",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101,
+                  115
+                ],
+                "prob": 0.16851341724395752
+              },
+              {
+                "id": 236761,
+                "token": ".",
+                "bytes": [
+                  46
+                ],
+                "prob": 0.0861477181315422
+              },
+              {
+                "id": 108,
+                "token": "\n\n",
+                "bytes": [
+                  10,
+                  10
+                ],
+                "prob": 0.0708080604672432
+              },
+              {
+                "id": 107,
+                "token": "\n",
+                "bytes": [
+                  10
+                ],
+                "prob": 0.05577508732676506
+              },
+              {
+                "id": 6426,
+                "token": " forest",
+                "bytes": [
+                  32,
+                  102,
+                  111,
+                  114,
+                  101,
+                  115,
+                  116
+                ],
+                "prob": 0.020812906324863434
+              },
+              {
+                "id": 106,
+                "token": "",
+                "bytes": [],
+                "prob": 0.009747921489179134
+              }
+            ]
+          },
+          {
+            "id": 529,
+            "token": " of",
+            "bytes": [
+              32,
+              111,
+              102
+            ],
+            "prob": 0.807624101638794,
+            "top_probs": [
+              {
+                "id": 529,
+                "token": " of",
+                "bytes": [
+                  32,
+                  111,
+                  102
+                ],
+                "prob": 0.807624101638794
+              },
+              {
+                "id": 7146,
+                "token": " trees",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101,
+                  115
+                ],
+                "prob": 0.08322001993656158
+              },
+              {
+                "id": 872,
+                "token": " up",
+                "bytes": [
+                  32,
+                  117,
+                  112
+                ],
+                "prob": 0.03191005811095238
+              },
+              {
+                "id": 236761,
+                "token": ".",
+                "bytes": [
+                  46
+                ],
+                "prob": 0.02529112622141838
+              },
+              {
+                "id": 568,
+                "token": " (",
+                "bytes": [
+                  32,
+                  40
+                ],
+                "prob": 0.016324181109666824
+              },
+              {
+                "id": 1531,
+                "token": " let",
+                "bytes": [
+                  32,
+                  108,
+                  101,
+                  116
+                ],
+                "prob": 0.012564918957650661
+              },
+              {
+                "id": 975,
+                "token": "ps",
+                "bytes": [
+                  112,
+                  115
+                ],
+                "prob": 0.011590015143156052
+              },
+              {
+                "id": 1826,
+                "token": "ters",
+                "bytes": [
+                  116,
+                  101,
+                  114,
+                  115
+                ],
+                "prob": 0.01147557608783245
+              }
+            ]
+          }
+        ]
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 10,
+        "prompt_ms": 21.723,
+        "prompt_per_token_ms": 2.1723,
+        "prompt_per_second": 460.3415734474981,
+        "predicted_n": 2,
+        "predicted_ms": 9.007,
+        "predicted_per_token_ms": 9.007,
+        "predicted_per_second": 111.02475852115022
+      }
+    }
+  },
+  {
+    "request": {
+      "model": "gemma4-12b-q2k-thinking",
+      "prompt": "Repeat the word tree. tree tree tree tree",
+      "max_tokens": 2,
+      "temperature": 1.0,
+      "seed": 123,
+      "top_k": 20,
+      "top_p": 0.95,
+      "min_p": 0.0,
+      "presence_penalty": 1.5,
+      "frequency_penalty": 0.0,
+      "repeat_penalty": 1.0,
+      "repeat_last_n": 16384,
+      "samplers": [
+        "penalties",
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "cache_prompt": false,
+      "return_tokens": true,
+      "verbose": true,
+      "logprobs": 20,
+      "post_sampling_probs": true
+    },
+    "response": {
+      "choices": [
+        {
+          "text": " trees of",
+          "index": 0,
+          "logprobs": {
+            "content": [
+              {
+                "id": 7146,
+                "token": " trees",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101,
+                  115
+                ],
+                "prob": 0.16851341724395752,
+                "top_probs": [
+                  {
+                    "id": 5028,
+                    "token": " tree",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101
+                    ],
+                    "prob": 0.5881949067115784
+                  },
+                  {
+                    "id": 7146,
+                    "token": " trees",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101,
+                      115
+                    ],
+                    "prob": 0.16851341724395752
+                  },
+                  {
+                    "id": 236761,
+                    "token": ".",
+                    "bytes": [
+                      46
+                    ],
+                    "prob": 0.0861477181315422
+                  },
+                  {
+                    "id": 108,
+                    "token": "\n\n",
+                    "bytes": [
+                      10,
+                      10
+                    ],
+                    "prob": 0.0708080604672432
+                  },
+                  {
+                    "id": 107,
+                    "token": "\n",
+                    "bytes": [
+                      10
+                    ],
+                    "prob": 0.05577508732676506
+                  },
+                  {
+                    "id": 6426,
+                    "token": " forest",
+                    "bytes": [
+                      32,
+                      102,
+                      111,
+                      114,
+                      101,
+                      115,
+                      116
+                    ],
+                    "prob": 0.020812906324863434
+                  },
+                  {
+                    "id": 106,
+                    "token": "",
+                    "bytes": [],
+                    "prob": 0.009747921489179134
+                  }
+                ]
+              },
+              {
+                "id": 529,
+                "token": " of",
+                "bytes": [
+                  32,
+                  111,
+                  102
+                ],
+                "prob": 0.8634468913078308,
+                "top_probs": [
+                  {
+                    "id": 529,
+                    "token": " of",
+                    "bytes": [
+                      32,
+                      111,
+                      102
+                    ],
+                    "prob": 0.8634468913078308
+                  },
+                  {
+                    "id": 872,
+                    "token": " up",
+                    "bytes": [
+                      32,
+                      117,
+                      112
+                    ],
+                    "prob": 0.03411567583680153
+                  },
+                  {
+                    "id": 236761,
+                    "token": ".",
+                    "bytes": [
+                      46
+                    ],
+                    "prob": 0.027039244771003723
+                  },
+                  {
+                    "id": 7146,
+                    "token": " trees",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101,
+                      115
+                    ],
+                    "prob": 0.019852373749017715
+                  },
+                  {
+                    "id": 568,
+                    "token": " (",
+                    "bytes": [
+                      32,
+                      40
+                    ],
+                    "prob": 0.017452506348490715
+                  },
+                  {
+                    "id": 1531,
+                    "token": " let",
+                    "bytes": [
+                      32,
+                      108,
+                      101,
+                      116
+                    ],
+                    "prob": 0.013433404266834259
+                  },
+                  {
+                    "id": 975,
+                    "token": "ps",
+                    "bytes": [
+                      112,
+                      115
+                    ],
+                    "prob": 0.012391114607453346
+                  },
+                  {
+                    "id": 1826,
+                    "token": "ters",
+                    "bytes": [
+                      116,
+                      101,
+                      114,
+                      115
+                    ],
+                    "prob": 0.012268765829503536
+                  }
+                ]
+              }
+            ]
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "created": 1796900994,
+      "model": "gemma4-12b-q2k-thinking",
+      "system_fingerprint": "b0-unknown",
+      "object": "text_completion",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 10,
+        "total_tokens": 12,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-Th4dUwYLurNu7cxK6Ms4sp28rr18AUoE",
+      "__verbose": {
+        "index": 0,
+        "content": " trees of",
+        "tokens": [
+          7146,
+          529
+        ],
+        "id_slot": 5,
+        "stop": true,
+        "model": "gemma4-12b-q2k-thinking",
+        "tokens_predicted": 2,
+        "tokens_evaluated": 10,
+        "generation_settings": {
+          "seed": 123,
+          "temperature": 1.0,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 20,
+          "top_p": 0.949999988079071,
+          "min_p": 0.0,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 16384,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 1.5,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "dry_sequence_breakers": [
+            "\n",
+            ":",
+            "\"",
+            "*"
+          ],
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "stop": [],
+          "max_tokens": 2,
+          "n_predict": 2,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "logit_bias": [],
+          "n_probs": 20,
+          "min_keep": 0,
+          "grammar": "",
+          "grammar_lazy": false,
+          "grammar_triggers": [],
+          "preserved_tokens": [],
+          "chat_format": "Content-only",
+          "reasoning_format": "deepseek",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "temperature",
+            "top_k",
+            "top_p"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": true,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "prompt": "<bos>Repeat the word tree. tree tree tree tree",
+        "has_new_line": false,
+        "truncated": false,
+        "stop_type": "limit",
+        "stopping_word": "",
+        "tokens_cached": 11,
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 10,
+          "prompt_ms": 23.303,
+          "prompt_per_token_ms": 2.3303000000000003,
+          "prompt_per_second": 429.12929665708276,
+          "predicted_n": 2,
+          "predicted_ms": 9.279,
+          "predicted_per_token_ms": 9.279,
+          "predicted_per_second": 107.77023386140748
+        },
+        "completion_probabilities": [
+          {
+            "id": 7146,
+            "token": " trees",
+            "bytes": [
+              32,
+              116,
+              114,
+              101,
+              101,
+              115
+            ],
+            "prob": 0.16851341724395752,
+            "top_probs": [
+              {
+                "id": 5028,
+                "token": " tree",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101
+                ],
+                "prob": 0.5881949067115784
+              },
+              {
+                "id": 7146,
+                "token": " trees",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101,
+                  115
+                ],
+                "prob": 0.16851341724395752
+              },
+              {
+                "id": 236761,
+                "token": ".",
+                "bytes": [
+                  46
+                ],
+                "prob": 0.0861477181315422
+              },
+              {
+                "id": 108,
+                "token": "\n\n",
+                "bytes": [
+                  10,
+                  10
+                ],
+                "prob": 0.0708080604672432
+              },
+              {
+                "id": 107,
+                "token": "\n",
+                "bytes": [
+                  10
+                ],
+                "prob": 0.05577508732676506
+              },
+              {
+                "id": 6426,
+                "token": " forest",
+                "bytes": [
+                  32,
+                  102,
+                  111,
+                  114,
+                  101,
+                  115,
+                  116
+                ],
+                "prob": 0.020812906324863434
+              },
+              {
+                "id": 106,
+                "token": "",
+                "bytes": [],
+                "prob": 0.009747921489179134
+              }
+            ]
+          },
+          {
+            "id": 529,
+            "token": " of",
+            "bytes": [
+              32,
+              111,
+              102
+            ],
+            "prob": 0.8634468913078308,
+            "top_probs": [
+              {
+                "id": 529,
+                "token": " of",
+                "bytes": [
+                  32,
+                  111,
+                  102
+                ],
+                "prob": 0.8634468913078308
+              },
+              {
+                "id": 872,
+                "token": " up",
+                "bytes": [
+                  32,
+                  117,
+                  112
+                ],
+                "prob": 0.03411567583680153
+              },
+              {
+                "id": 236761,
+                "token": ".",
+                "bytes": [
+                  46
+                ],
+                "prob": 0.027039244771003723
+              },
+              {
+                "id": 7146,
+                "token": " trees",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101,
+                  115
+                ],
+                "prob": 0.019852373749017715
+              },
+              {
+                "id": 568,
+                "token": " (",
+                "bytes": [
+                  32,
+                  40
+                ],
+                "prob": 0.017452506348490715
+              },
+              {
+                "id": 1531,
+                "token": " let",
+                "bytes": [
+                  32,
+                  108,
+                  101,
+                  116
+                ],
+                "prob": 0.013433404266834259
+              },
+              {
+                "id": 975,
+                "token": "ps",
+                "bytes": [
+                  112,
+                  115
+                ],
+                "prob": 0.012391114607453346
+              },
+              {
+                "id": 1826,
+                "token": "ters",
+                "bytes": [
+                  116,
+                  101,
+                  114,
+                  115
+                ],
+                "prob": 0.012268765829503536
+              }
+            ]
+          }
+        ]
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 10,
+        "prompt_ms": 23.303,
+        "prompt_per_token_ms": 2.3303000000000003,
+        "prompt_per_second": 429.12929665708276,
+        "predicted_n": 2,
+        "predicted_ms": 9.279,
+        "predicted_per_token_ms": 9.279,
+        "predicted_per_second": 107.77023386140748
+      }
+    }
+  }
+]

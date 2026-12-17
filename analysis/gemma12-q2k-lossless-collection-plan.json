@@ -1,0 +1,416 @@
+{
+  "jobs": [
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard1",
+      "model": "bartowski/gemma-4-12B-it-GGUF",
+      "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+      "base_model": "google/gemma-4-12B-it",
+      "gguf": {
+        "name": "gemma-4-12B-it-Q2_K.gguf",
+        "bytes": 5077875168,
+        "sha256": "5006b410902f522dbd71654493f567ac34b17f55815ddba56a66a1e782742d7a"
+      },
+      "pod_id": "a5bhz7gssyqdet",
+      "concurrency": 9,
+      "served_model": "gemma4-12b-q2k-thinking",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "presence_penalty": 0.0,
+      "template_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/tokenizer",
+      "int8_label": "gemma4-12b-awq-int8-thinking-prefix-v1",
+      "weight_layout": {
+        "stored_parameter_elements": 11907350576,
+        "file_effective_bits_per_stored_element": 3.4115902681053303,
+        "tensor_counts_by_type": {
+          "F32": 338,
+          "Q6_K": 25,
+          "Q2_K": 168,
+          "Q3_K": 136
+        },
+        "parameter_elements_by_type": {
+          "F32": 770096,
+          "Q6_K": 1509949440,
+          "Q2_K": 6370099200,
+          "Q3_K": 4026531840
+        }
+      },
+      "actual_template_sha256": "0b470f0ad19726b9ead5902d36348cf37c4b5ee70e741b536bea4ca0dfdca3b7",
+      "backend_control": {
+        "scope": "Diagnostic only, excluded from full benchmark model scores",
+        "purpose": "Check native Gemma12B at higher precision after unusually weak Q2_K pilot",
+        "checkpoint": "bartowski/gemma-4-12B-it-GGUF",
+        "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+        "file": {
+          "name": "gemma-4-12B-it-Q8_0.gguf",
+          "bytes": 12669647328,
+          "sha256": "929bd294cbdc59e41450488bea524a174f1c6ddc43f140fdb5905a5fd1e41969"
+        },
+        "correct": 6,
+        "turns": 6,
+        "schema_valid": 6,
+        "caps": 0,
+        "concurrency": 3,
+        "native_q2k_pilot_correct": 0,
+        "interpretation": "Higher-precision Gemma12B produces coherent, correct states in this backend and format. Retain the weak Q2_K outcomes rather than treating them as an API failure. This tiny control is not a full benchmark or a controlled estimate of the quantization effect.",
+        "local_raw_control_path": "runs/gemma4-12b-q2k-thinking-prefix-v1/hosting/backend-control-q8/",
+        "completed_at": "2026-12-10T11:21:58.629374+00:00"
+      },
+      "formal_gate_released_at": "2026-12-10T11:28:17.925581+00:00",
+      "infrastructure_recovery": {
+        "cause": "Host RAM OOM; cgroup oom_kill1 with45999996928-byte limit",
+        "preserved_completed_turns": 39,
+        "cache_ram_mib_after": 1024,
+        "ctx_checkpoints_after": 2,
+        "prefix_cache_enabled": true,
+        "formal_answers_resampled": false,
+        "evidence": "hosting/infrastructure-recovery/host-oom-1/recovery-plan.json"
+      },
+      "tracks": [
+        "S2T12",
+        "S3T6",
+        "S3T7",
+        "S2T11",
+        "S2T2",
+        "S2T3",
+        "S1T10"
+      ],
+      "expected_turns": 189,
+      "cache_ram_mib": 1024,
+      "ctx_checkpoints": 2,
+      "max_model_len": 65536
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard2",
+      "model": "bartowski/gemma-4-12B-it-GGUF",
+      "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+      "base_model": "google/gemma-4-12B-it",
+      "gguf": {
+        "name": "gemma-4-12B-it-Q2_K.gguf",
+        "bytes": 5077875168,
+        "sha256": "5006b410902f522dbd71654493f567ac34b17f55815ddba56a66a1e782742d7a"
+      },
+      "pod_id": "3pco35fvdgbqai",
+      "concurrency": 9,
+      "served_model": "gemma4-12b-q2k-thinking",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "presence_penalty": 0.0,
+      "template_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/tokenizer",
+      "int8_label": "gemma4-12b-awq-int8-thinking-prefix-v1",
+      "weight_layout": {
+        "stored_parameter_elements": 11907350576,
+        "file_effective_bits_per_stored_element": 3.4115902681053303,
+        "tensor_counts_by_type": {
+          "F32": 338,
+          "Q6_K": 25,
+          "Q2_K": 168,
+          "Q3_K": 136
+        },
+        "parameter_elements_by_type": {
+          "F32": 770096,
+          "Q6_K": 1509949440,
+          "Q2_K": 6370099200,
+          "Q3_K": 4026531840
+        }
+      },
+      "actual_template_sha256": "0b470f0ad19726b9ead5902d36348cf37c4b5ee70e741b536bea4ca0dfdca3b7",
+      "backend_control": {
+        "scope": "Diagnostic only, excluded from full benchmark model scores",
+        "purpose": "Check native Gemma12B at higher precision after unusually weak Q2_K pilot",
+        "checkpoint": "bartowski/gemma-4-12B-it-GGUF",
+        "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+        "file": {
+          "name": "gemma-4-12B-it-Q8_0.gguf",
+          "bytes": 12669647328,
+          "sha256": "929bd294cbdc59e41450488bea524a174f1c6ddc43f140fdb5905a5fd1e41969"
+        },
+        "correct": 6,
+        "turns": 6,
+        "schema_valid": 6,
+        "caps": 0,
+        "concurrency": 3,
+        "native_q2k_pilot_correct": 0,
+        "interpretation": "Higher-precision Gemma12B produces coherent, correct states in this backend and format. Retain the weak Q2_K outcomes rather than treating them as an API failure. This tiny control is not a full benchmark or a controlled estimate of the quantization effect.",
+        "local_raw_control_path": "runs/gemma4-12b-q2k-thinking-prefix-v1/hosting/backend-control-q8/",
+        "completed_at": "2026-12-10T11:21:58.629374+00:00"
+      },
+      "formal_gate_released_at": "2026-12-10T11:28:17.925581+00:00",
+      "infrastructure_recovery": {
+        "cause": "Host RAM OOM; cgroup oom_kill1 with45999996928-byte limit",
+        "preserved_completed_turns": 39,
+        "cache_ram_mib_after": 1024,
+        "ctx_checkpoints_after": 2,
+        "prefix_cache_enabled": true,
+        "formal_answers_resampled": false,
+        "evidence": "hosting/infrastructure-recovery/host-oom-1/recovery-plan.json"
+      },
+      "tracks": [
+        "S3T12",
+        "S1T9",
+        "S1T8",
+        "S3T11",
+        "S2T7",
+        "S1T2",
+        "S1T11"
+      ],
+      "expected_turns": 191,
+      "cache_ram_mib": 1024,
+      "ctx_checkpoints": 2,
+      "max_model_len": 65536
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard3",
+      "model": "bartowski/gemma-4-12B-it-GGUF",
+      "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+      "base_model": "google/gemma-4-12B-it",
+      "gguf": {
+        "name": "gemma-4-12B-it-Q2_K.gguf",
+        "bytes": 5077875168,
+        "sha256": "5006b410902f522dbd71654493f567ac34b17f55815ddba56a66a1e782742d7a"
+      },
+      "pod_id": "xgbp3e2om4ng1u",
+      "concurrency": 9,
+      "served_model": "gemma4-12b-q2k-thinking",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "presence_penalty": 0.0,
+      "template_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/tokenizer",
+      "int8_label": "gemma4-12b-awq-int8-thinking-prefix-v1",
+      "weight_layout": {
+        "stored_parameter_elements": 11907350576,
+        "file_effective_bits_per_stored_element": 3.4115902681053303,
+        "tensor_counts_by_type": {
+          "F32": 338,
+          "Q6_K": 25,
+          "Q2_K": 168,
+          "Q3_K": 136
+        },
+        "parameter_elements_by_type": {
+          "F32": 770096,
+          "Q6_K": 1509949440,
+          "Q2_K": 6370099200,
+          "Q3_K": 4026531840
+        }
+      },
+      "actual_template_sha256": "0b470f0ad19726b9ead5902d36348cf37c4b5ee70e741b536bea4ca0dfdca3b7",
+      "backend_control": {
+        "scope": "Diagnostic only, excluded from full benchmark model scores",
+        "purpose": "Check native Gemma12B at higher precision after unusually weak Q2_K pilot",
+        "checkpoint": "bartowski/gemma-4-12B-it-GGUF",
+        "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+        "file": {
+          "name": "gemma-4-12B-it-Q8_0.gguf",
+          "bytes": 12669647328,
+          "sha256": "929bd294cbdc59e41450488bea524a174f1c6ddc43f140fdb5905a5fd1e41969"
+        },
+        "correct": 6,
+        "turns": 6,
+        "schema_valid": 6,
+        "caps": 0,
+        "concurrency": 3,
+        "native_q2k_pilot_correct": 0,
+        "interpretation": "Higher-precision Gemma12B produces coherent, correct states in this backend and format. Retain the weak Q2_K outcomes rather than treating them as an API failure. This tiny control is not a full benchmark or a controlled estimate of the quantization effect.",
+        "local_raw_control_path": "runs/gemma4-12b-q2k-thinking-prefix-v1/hosting/backend-control-q8/",
+        "completed_at": "2026-12-10T11:21:58.629374+00:00"
+      },
+      "formal_gate_released_at": "2026-12-10T11:28:17.925581+00:00",
+      "infrastructure_recovery": {
+        "cause": "Host RAM OOM; cgroup oom_kill1 with45999996928-byte limit",
+        "preserved_completed_turns": 39,
+        "cache_ram_mib_after": 1024,
+        "ctx_checkpoints_after": 2,
+        "prefix_cache_enabled": true,
+        "formal_answers_resampled": false,
+        "evidence": "hosting/infrastructure-recovery/host-oom-1/recovery-plan.json"
+      },
+      "tracks": [
+        "S3T4",
+        "S3T5",
+        "S3T2",
+        "S3T1",
+        "S2T1",
+        "S1T12",
+        "S1T3"
+      ],
+      "expected_turns": 192,
+      "cache_ram_mib": 1024,
+      "ctx_checkpoints": 2,
+      "max_model_len": 65536
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard4",
+      "model": "bartowski/gemma-4-12B-it-GGUF",
+      "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+      "base_model": "google/gemma-4-12B-it",
+      "gguf": {
+        "name": "gemma-4-12B-it-Q2_K.gguf",
+        "bytes": 5077875168,
+        "sha256": "5006b410902f522dbd71654493f567ac34b17f55815ddba56a66a1e782742d7a"
+      },
+      "pod_id": "fk0r0vs5q3vhs3",
+      "concurrency": 9,
+      "served_model": "gemma4-12b-q2k-thinking",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "presence_penalty": 0.0,
+      "template_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/tokenizer",
+      "int8_label": "gemma4-12b-awq-int8-thinking-prefix-v1",
+      "weight_layout": {
+        "stored_parameter_elements": 11907350576,
+        "file_effective_bits_per_stored_element": 3.4115902681053303,
+        "tensor_counts_by_type": {
+          "F32": 338,
+          "Q6_K": 25,
+          "Q2_K": 168,
+          "Q3_K": 136
+        },
+        "parameter_elements_by_type": {
+          "F32": 770096,
+          "Q6_K": 1509949440,
+          "Q2_K": 6370099200,
+          "Q3_K": 4026531840
+        }
+      },
+      "actual_template_sha256": "0b470f0ad19726b9ead5902d36348cf37c4b5ee70e741b536bea4ca0dfdca3b7",
+      "backend_control": {
+        "scope": "Diagnostic only, excluded from full benchmark model scores",
+        "purpose": "Check native Gemma12B at higher precision after unusually weak Q2_K pilot",
+        "checkpoint": "bartowski/gemma-4-12B-it-GGUF",
+        "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+        "file": {
+          "name": "gemma-4-12B-it-Q8_0.gguf",
+          "bytes": 12669647328,
+          "sha256": "929bd294cbdc59e41450488bea524a174f1c6ddc43f140fdb5905a5fd1e41969"
+        },
+        "correct": 6,
+        "turns": 6,
+        "schema_valid": 6,
+        "caps": 0,
+        "concurrency": 3,
+        "native_q2k_pilot_correct": 0,
+        "interpretation": "Higher-precision Gemma12B produces coherent, correct states in this backend and format. Retain the weak Q2_K outcomes rather than treating them as an API failure. This tiny control is not a full benchmark or a controlled estimate of the quantization effect.",
+        "local_raw_control_path": "runs/gemma4-12b-q2k-thinking-prefix-v1/hosting/backend-control-q8/",
+        "completed_at": "2026-12-10T11:21:58.629374+00:00"
+      },
+      "formal_gate_released_at": "2026-12-10T11:28:17.925581+00:00",
+      "infrastructure_recovery": {
+        "cause": "Host RAM OOM; cgroup oom_kill1 with45999996928-byte limit",
+        "preserved_completed_turns": 39,
+        "cache_ram_mib_after": 1024,
+        "ctx_checkpoints_after": 2,
+        "prefix_cache_enabled": true,
+        "formal_answers_resampled": false,
+        "evidence": "hosting/infrastructure-recovery/host-oom-1/recovery-plan.json"
+      },
+      "tracks": [
+        "S2T9",
+        "S3T10",
+        "S2T6",
+        "S3T3",
+        "S2T8",
+        "S1T6",
+        "S1T1",
+        "S1T7"
+      ],
+      "expected_turns": 203,
+      "cache_ram_mib": 1024,
+      "ctx_checkpoints": 2,
+      "max_model_len": 65536
+    },
+    {
+      "label": "gemma4-12b-q2k-lossless-thinking-prefix-v2-shard5",
+      "model": "bartowski/gemma-4-12B-it-GGUF",
+      "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+      "base_model": "google/gemma-4-12B-it",
+      "gguf": {
+        "name": "gemma-4-12B-it-Q2_K.gguf",
+        "bytes": 5077875168,
+        "sha256": "5006b410902f522dbd71654493f567ac34b17f55815ddba56a66a1e782742d7a"
+      },
+      "pod_id": "72hc4sfoksel6j",
+      "concurrency": 9,
+      "served_model": "gemma4-12b-q2k-thinking",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64,
+      "presence_penalty": 0.0,
+      "template_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/chat-template.txt",
+      "tokenizer_path": "/workspace/benchmark/shared-tokenizers/gemma4-12b-lossless/tokenizer",
+      "int8_label": "gemma4-12b-awq-int8-thinking-prefix-v1",
+      "weight_layout": {
+        "stored_parameter_elements": 11907350576,
+        "file_effective_bits_per_stored_element": 3.4115902681053303,
+        "tensor_counts_by_type": {
+          "F32": 338,
+          "Q6_K": 25,
+          "Q2_K": 168,
+          "Q3_K": 136
+        },
+        "parameter_elements_by_type": {
+          "F32": 770096,
+          "Q6_K": 1509949440,
+          "Q2_K": 6370099200,
+          "Q3_K": 4026531840
+        }
+      },
+      "actual_template_sha256": "0b470f0ad19726b9ead5902d36348cf37c4b5ee70e741b536bea4ca0dfdca3b7",
+      "backend_control": {
+        "scope": "Diagnostic only, excluded from full benchmark model scores",
+        "purpose": "Check native Gemma12B at higher precision after unusually weak Q2_K pilot",
+        "checkpoint": "bartowski/gemma-4-12B-it-GGUF",
+        "revision": "2ae7d41be21ca62de00a2d320ee9cec50daa3aa6",
+        "file": {
+          "name": "gemma-4-12B-it-Q8_0.gguf",
+          "bytes": 12669647328,
+          "sha256": "929bd294cbdc59e41450488bea524a174f1c6ddc43f140fdb5905a5fd1e41969"
+        },
+        "correct": 6,
+        "turns": 6,
+        "schema_valid": 6,
+        "caps": 0,
+        "concurrency": 3,
+        "native_q2k_pilot_correct": 0,
+        "interpretation": "Higher-precision Gemma12B produces coherent, correct states in this backend and format. Retain the weak Q2_K outcomes rather than treating them as an API failure. This tiny control is not a full benchmark or a controlled estimate of the quantization effect.",
+        "local_raw_control_path": "runs/gemma4-12b-q2k-thinking-prefix-v1/hosting/backend-control-q8/",
+        "completed_at": "2026-12-10T11:21:58.629374+00:00"
+      },
+      "formal_gate_released_at": "2026-12-10T11:28:17.925581+00:00",
+      "infrastructure_recovery": {
+        "cause": "Host RAM OOM; cgroup oom_kill1 with45999996928-byte limit",
+        "preserved_completed_turns": 39,
+        "cache_ram_mib_after": 1024,
+        "ctx_checkpoints_after": 2,
+        "prefix_cache_enabled": true,
+        "formal_answers_resampled": false,
+        "evidence": "hosting/infrastructure-recovery/host-oom-1/recovery-plan.json"
+      },
+      "tracks": [
+        "S3T9",
+        "S3T8",
+        "S2T10",
+        "S2T4",
+        "S2T5",
+        "S1T4",
+        "S1T5"
+      ],
+      "expected_turns": 189,
+      "cache_ram_mib": 1024,
+      "ctx_checkpoints": 2,
+      "max_model_len": 65536
+    }
+  ],
+  "reason": "Prior native PEG parser discarded malformed outputs; retire partial condition and collect losslessly. Preserve the64K limit per user instruction; terminal context exhaustion and remaining turns count as failures.",
+  "old_run": "runs/gemma4-12b-q2k-thinking-prefix-v1",
+  "all_old_answers_retained_as_excluded_provenance": true,
+  "prefix_caching": true,
+  "tracks": 36,
+  "turns": 964
+}

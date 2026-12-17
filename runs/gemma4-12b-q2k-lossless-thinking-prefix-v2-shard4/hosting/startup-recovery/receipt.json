@@ -1,0 +1,7 @@
+{
+  "scope": "Before any formal C requests. Two adapter startups exited withSIGSEGV while the diagnostic traceback dumper wrote partial stacks. Disable only optional faulthandler dumper; parser/API/tokenization/model behavior unchanged.",
+  "old_sha256": "c725b7638fe34bcda120cbc8de0a97d5094048cd6db8166f4cbc2feae3fea621",
+  "new_sha256": "a9e7e6e02be5c1ec022ae6ac20c702b7b8dc95943b3c4bda824b14ad4a36f007",
+  "pods_left_running": true,
+  "formal_answers_resampled": 0
+}

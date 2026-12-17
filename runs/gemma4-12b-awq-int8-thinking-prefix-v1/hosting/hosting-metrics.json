@@ -1,0 +1,10 @@
+{
+  "source": "nvidia-smi samples; 30-second interval during inference",
+  "started_at": "2026-12-10T08:29:13.875647+00:00",
+  "completed_at": "2026-12-10T10:06:30.807289+00:00",
+  "samples": 247,
+  "first_ready_reserved_memory_mib": 21676.0,
+  "peak_sampled_memory_mib": 23260.0,
+  "rental_cost_per_hour": 0.89,
+  "note": "Memory includes reserved KV cache. Sampled peak may miss brief peaks. Rental cost excludes separately billed storage; model interval excludes earlier setup and later idle time."
+}

@@ -1,0 +1,114 @@
+{
+  "status": "disjoint_checkpoint_import",
+  "scope": "Source checkpoint only, excluded from pooled model score after disjoint shards are created",
+  "reason": "Use completed-model GPUs for disjoint remaining tracks; retain every completed reply, never resample it.",
+  "preserved_completed_turns": [
+    {
+      "track": "S1T12",
+      "turn": 1,
+      "request_id": "019e196fa51c4be0a6518b802b3b149c",
+      "sha256": "9382dc6db589b4bc3eddb92dcefde9e91393d33a37f000f413576c4198369a5d"
+    },
+    {
+      "track": "S1T12",
+      "turn": 2,
+      "request_id": "1dcf516033634b04bcd6ace6218fdce3",
+      "sha256": "6f03b3bb27b34a2ef51047a4c47eaa9f8537897989010328b8544b7d7143d81e"
+    },
+    {
+      "track": "S1T12",
+      "turn": 3,
+      "request_id": "ed03bcaf83794b059d135c27149b97cf",
+      "sha256": "b0770ebe6b6f0d9efbb54db94ce147948beea6c082fd692db1a83c7736add129"
+    },
+    {
+      "track": "S1T12",
+      "turn": 4,
+      "request_id": "110ee2dafbf440a58a5ddf9fd3b5f928",
+      "sha256": "e267324b1fe059c346c70d2e6c2e48e9fc60e3a23d51195b2ee06c1f50c0978e"
+    },
+    {
+      "track": "S1T12",
+      "turn": 5,
+      "request_id": "c518a183d44e486b960c3e531a3f704b",
+      "sha256": "a0654a89da1d0f9d7165eb3a609ae9934db111d685c656c033eca24f83fe16da"
+    },
+    {
+      "track": "S1T12",
+      "turn": 6,
+      "request_id": "4677a3875ebf4ccca82294d305269d08",
+      "sha256": "cccd07042d5b8e420ecfc1d0b3a0a218f55df0cd00e20b2229bde54594ecafbd"
+    },
+    {
+      "track": "S1T12",
+      "turn": 7,
+      "request_id": "c8c74ee20969477982ae1580bc5ea97f",
+      "sha256": "03b1ae6e2d3f0c783010452fb50346ed5ee0c46c3aa6778ef3fb6ae57c8c2040"
+    },
+    {
+      "track": "S1T12",
+      "turn": 8,
+      "request_id": "e9d4d4e8db904d5b8657ca2aaa96523e",
+      "sha256": "7404e3540abc4cf9b9c83b5cedb5a65402f028d1f3799bc07f94f42e0a2d86a3"
+    },
+    {
+      "track": "S1T12",
+      "turn": 9,
+      "request_id": "392347ec55ca4db0bde19d5fbb12f8ab",
+      "sha256": "274eeb41cb6004f585bce38171c2abbf266d5527c72c0b163a5ac0b4ab1c7e19"
+    },
+    {
+      "track": "S1T12",
+      "turn": 10,
+      "request_id": "781ec17ed09d4deb8520440983ca37cf",
+      "sha256": "fe440d965205e09b9056dff72f8dc3fb776326c3a0506ecc6b6cfe530a779f76"
+    },
+    {
+      "track": "S1T12",
+      "turn": 11,
+      "request_id": "a3867e73214b49c68f84dd9704e9de4d",
+      "sha256": "4f9d7d076ac2e433583db2edf46cd8a6027f68c2b5874d599ef76fa7fcc41fcb"
+    },
+    {
+      "track": "S1T12",
+      "turn": 12,
+      "request_id": "f099bc72a99b4b86b5055517a2f737a5",
+      "sha256": "2b7a40e5e990a184a8066178e57febd977f54d28ca000fbb16f951a98ce7f2ac"
+    },
+    {
+      "track": "S1T12",
+      "turn": 13,
+      "request_id": "daf3bcea330a48409cb382b34b746950",
+      "sha256": "821d7614f849346cce61b71e79cf1c3b48ed0e98c8c7b41e23b857c04e37272e"
+    },
+    {
+      "track": "S1T12",
+      "turn": 14,
+      "request_id": "07835b03a67d401e9837da7433dd2506",
+      "sha256": "da7bf3e152a2ef503784e0983ec784836ea0faf9b06836a3d0c1b8c97efb5d9d"
+    },
+    {
+      "track": "S1T12",
+      "turn": 15,
+      "request_id": "ed57337f40b548ff9c907d5db05170dc",
+      "sha256": "7df8346cb842917de5c15649cf8a289555782ba28ff2f69ea670597c43d0dada"
+    }
+  ],
+  "completed_turns": 15,
+  "source_run_json_sha256": "c7601cb672fec37b039fd376e93d1fe2022adc0870f883173ffdfecfac51f77b",
+  "gpu_pod_lifecycle_changed": false,
+  "timestamp": 1796906199.3263545,
+  "source_pod_id": "3pco35fvdgbqai",
+  "target_pod_id": "3pco35fvdgbqai",
+  "assigned_tracks": [
+    "S1T12",
+    "S2T3",
+    "S2T11",
+    "S3T5",
+    "S3T7",
+    "S3T11",
+    "S3T12"
+  ],
+  "source_run": "runs/qwen35-4b-q2k-thinking-prefix-v1",
+  "model_answers_resampled": false
+}

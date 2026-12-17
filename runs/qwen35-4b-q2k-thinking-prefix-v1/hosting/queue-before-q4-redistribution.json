@@ -1,0 +1,24 @@
+[
+  {
+    "label": "qwen35-4b-q2k-thinking-prefix-v1",
+    "model": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+    "revision": "4168f45a16a1290d65a4ec0fa312ae917a4c15d6",
+    "base_model": "Qwen/Qwen3.5-4B",
+    "gguf": {
+      "name": "Qwen_Qwen3.5-4B-Q2_K.gguf",
+      "bytes": 2191779808,
+      "sha256": "8875934081d3b9b51b41de628e34d964a15d3fac5b5592baf2c01c5a04460c9a"
+    },
+    "pod_id": "3pco35fvdgbqai",
+    "concurrency": 8,
+    "served_model": "qwen35-4b-q2k-thinking",
+    "run": "runs/qwen35-4b-q2k-thinking-prefix-v1",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "template_path": "/workspace/benchmark/deployments/qwen35-4b-int8-thinking-prefix-v1/chat-template.txt",
+    "tokenizer_path": "/workspace/benchmark/deployments/qwen35-4b-int8-thinking-prefix-v1/tokenizer",
+    "int8_label": "qwen35-4b-int8-thinking-prefix-v1"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "purpose": "Add frozen repo to sys.path in finalization-only terminal-context receipt helper. No inference code, sampling, inputs, responses or scores changed.",
+  "original_sha256": "046c16cc3ec410e088bbcdf882ade1690d439aa4acc4d4bc8ffcc6b95d432ecd",
+  "corrected_sha256": "e008c5ce6081e26efe01d283b2a40d2f063e5138ee63e93f02ce7a4861cb3ac1",
+  "journal_sha256_before": {
+    "tracks/S3T12/turns.jsonl": "4545f379b2b94f0e978aadde7a9efe68f88c483d54c7a035a83ea7e2f8d5c6d9",
+    "tracks/S3T12/responses.jsonl": "05cd9e08ba7351c42b09e3e4c6bd6165c6904d73d277e967eef52590dc0fc56c",
+    "tracks/S3T12/requests.jsonl": "d95c7567e529785949fe0483da0132c907f3a43eebcc1bbf2719803a0a82dcd7",
+    "tracks/S3T11/turns.jsonl": "b4c0cec21fb96b4e2ac42b3ebdaf98f110427a5c4aa331a195b3b7e2f981adbe",
+    "tracks/S3T11/responses.jsonl": "ae5bf7677b11ea2b6c60469bcbc69d12cc5cd8135900ac8ae4d2e4eafc3d5c20",
+    "tracks/S3T11/requests.jsonl": "ed45687dfd590e8ce217f497ee86fbe37e9e1b7ef74dc7a34bd7b24edb534114",
+    "tracks/S2T7/turns.jsonl": "984265bc8e0250c17008c4383d977ffe24db56ff6c77bff5bdf88c2d6acab108",
+    "tracks/S2T7/responses.jsonl": "f2f6411d19514814183c5c3a805ce47338cca81f8e5084501fb0a1607d8d9584",
+    "tracks/S2T7/requests.jsonl": "5fd7a4285145925a45c4a4be5f1a4787dcca902cc5c464515eca1ca416f0df61",
+    "tracks/S1T11/turns.jsonl": "37f138f9836ea306c7e028971c80fc19220a6b14a600ae6d694149578f607d00",
+    "tracks/S1T11/responses.jsonl": "93dec018c59853307545664b9065a01fde60bc794284e41b54adf2ab193f75f0",
+    "tracks/S1T11/requests.jsonl": "912d8b87604dff7b1dbda83730930bf4a44e29b5662b5c1d9dac2278181416ed",
+    "tracks/S1T9/turns.jsonl": "5e0f4e89dd69ef23e0371ed60fff56831331eb3bc7149db07a1216d3abc9aa1f",
+    "tracks/S1T9/responses.jsonl": "a7dde26bdf3d592c51647308b6c911117b0a5d4734c44bc3c0a89d477e1ef20d",
+    "tracks/S1T9/requests.jsonl": "74eb4d19249feda5b77d6be5295239fadbab0812400127238af7eadf2e37ed31",
+    "tracks/S1T8/turns.jsonl": "175b35076fee731c182005cab41cfbf706968ff2fd138ecabff025bb9ba75c00",
+    "tracks/S1T8/responses.jsonl": "40dd6ad2ab31368ab0543f82d177275a265d68a2d074d8cfd456813c141e2b79",
+    "tracks/S1T8/requests.jsonl": "ddd0b8b1bc86fe6393135488bb9d634610b0260a337378a0a61fbae8da8b767a",
+    "tracks/S1T2/turns.jsonl": "562d9ba7a1de0fd2d40cb41d62d85caa02763957cdf047c4c486f4a273d85fdf",
+    "tracks/S1T2/responses.jsonl": "7af621369d7f10fa561a01d289805fba34cdc127fcd93b7c2e16feb9343f71f8",
+    "tracks/S1T2/requests.jsonl": "2a617f458105ae3e267ae008b57aee1cc2e6f729bf3f0b463aa9264dcf354332"
+  },
+  "model_requests_rerun": 0,
+  "pod_lifecycle_changed": false,
+  "journal_bytes_unchanged": true
+}

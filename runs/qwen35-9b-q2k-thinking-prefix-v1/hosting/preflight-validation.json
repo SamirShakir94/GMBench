@@ -1,0 +1,111 @@
+{
+  "model": "qwen35-9b-q2k-thinking-prefix-v1",
+  "passed": true,
+  "pilot_turns": [
+    {
+      "track": "S1T1",
+      "turn": 1,
+      "correct": 1,
+      "finish": "stop",
+      "prompt_tokens": 3758,
+      "cached_tokens": 0,
+      "output_tokens": 581,
+      "reasoning_exposed": true,
+      "decoded_output_exact": true,
+      "input_exact": true
+    },
+    {
+      "track": "S1T1",
+      "turn": 2,
+      "correct": 1,
+      "finish": "stop",
+      "prompt_tokens": 4241,
+      "cached_tokens": 3754,
+      "output_tokens": 594,
+      "reasoning_exposed": true,
+      "decoded_output_exact": true,
+      "input_exact": true
+    },
+    {
+      "track": "S2T1",
+      "turn": 1,
+      "correct": 1,
+      "finish": "stop",
+      "prompt_tokens": 4031,
+      "cached_tokens": 0,
+      "output_tokens": 587,
+      "reasoning_exposed": true,
+      "decoded_output_exact": true,
+      "input_exact": true
+    },
+    {
+      "track": "S2T1",
+      "turn": 2,
+      "correct": 1,
+      "finish": "stop",
+      "prompt_tokens": 4509,
+      "cached_tokens": 4027,
+      "output_tokens": 683,
+      "reasoning_exposed": true,
+      "decoded_output_exact": true,
+      "input_exact": true
+    },
+    {
+      "track": "S3T1",
+      "turn": 1,
+      "correct": 1,
+      "finish": "stop",
+      "prompt_tokens": 3681,
+      "cached_tokens": 0,
+      "output_tokens": 549,
+      "reasoning_exposed": true,
+      "decoded_output_exact": true,
+      "input_exact": true
+    },
+    {
+      "track": "S3T1",
+      "turn": 2,
+      "correct": 1,
+      "finish": "stop",
+      "prompt_tokens": 3940,
+      "cached_tokens": 3677,
+      "output_tokens": 355,
+      "reasoning_exposed": true,
+      "decoded_output_exact": true,
+      "input_exact": true
+    }
+  ],
+  "target_concurrency": 8,
+  "observed_processing_peak": 8.0,
+  "configured_server_slots": 8,
+  "long_context_tokens": 23081,
+  "prior_vllm_rendered_text_and_token_ids_exact": [
+    "context-probe.json",
+    "pilot/S1T1-turn1.json",
+    "pilot/S1T1-turn2.json",
+    "pilot/S2T1-turn1.json",
+    "pilot/S2T1-turn2.json",
+    "pilot/S3T1-turn1.json",
+    "pilot/S3T1-turn2.json"
+  ],
+  "penalty_compatibility": {
+    "purpose": "Sampling infrastructure check, excluded from benchmark scores",
+    "first_generated_distribution_identical": true,
+    "second_generated_distribution_differs": true,
+    "all_requests_http_200": true
+  },
+  "source_hashes": {
+    "validate_q2k_preflight.py": "4cfcdc3f5bf9d7a185f3d5e9deaca5d1d83fd6f2c981b28c654e43dd7ee6f485",
+    "wait_q2k_preflight.py": "efa8a57edc9fe567e0eb1009a407773839da1970f002ee5677b1399e6a69cf70",
+    "q2k_penalty_probe.py": "80f357e4eb2b1f57e5479bc8123b3a59aaa9c19e7e4c13669eafc3bcadb1e796",
+    "q2k_context_probe.py": "281ff83da23406e2bdcf91202dd462215743be2fefd26eeabd1ff558cb0b9d73",
+    "q2k_load_probe.py": "d847246a4750e5988f380617b625b442281362b2a1674363a59fe6f70292d4c1",
+    "pilot_q2k.py": "a5b5c85a9b31d4d22afb859fc8cacf11b3139b4b579d55592b94d0de2a508fdd"
+  },
+  "notes": [
+    "Gemma /apply-template omits automatic BOS; actual input includes the same BOS as vLLM. Its adapted template reproduces the space that vLLM inserts after system text.",
+    "Cache enabled with measured hits; a fresh-slot request can legitimately have zero reused tokens.",
+    "Completed unchanged raw pilot responses were reused when correcting validator assumptions, without resampling; earlier different-rendering Gemma probes are archived separately.",
+    "Processing peak is sampled every 0.5 seconds and can miss a brief maximum."
+  ]
+}

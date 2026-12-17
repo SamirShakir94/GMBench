@@ -1,0 +1,580 @@
+[
+  {
+    "request": {
+      "model": "gemma4-e4b-q2k-thinking",
+      "prompt": "Repeat the word tree. tree tree tree tree",
+      "max_tokens": 2,
+      "temperature": 1.0,
+      "seed": 123,
+      "top_k": 20,
+      "top_p": 0.95,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "repeat_penalty": 1.0,
+      "repeat_last_n": 16384,
+      "samplers": [
+        "penalties",
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "cache_prompt": false,
+      "return_tokens": true,
+      "verbose": true,
+      "logprobs": 20,
+      "post_sampling_probs": true
+    },
+    "response": {
+      "choices": [
+        {
+          "text": " tree tree",
+          "index": 0,
+          "logprobs": {
+            "content": [
+              {
+                "id": 5028,
+                "token": " tree",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101
+                ],
+                "prob": 0.4026246666908264,
+                "top_probs": [
+                  {
+                    "id": 236761,
+                    "token": ".",
+                    "bytes": [
+                      46
+                    ],
+                    "prob": 0.5973753333091736
+                  },
+                  {
+                    "id": 5028,
+                    "token": " tree",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101
+                    ],
+                    "prob": 0.4026246666908264
+                  }
+                ]
+              },
+              {
+                "id": 5028,
+                "token": " tree",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101
+                ],
+                "prob": 0.7669358849525452,
+                "top_probs": [
+                  {
+                    "id": 5028,
+                    "token": " tree",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101
+                    ],
+                    "prob": 0.7669358849525452
+                  },
+                  {
+                    "id": 236761,
+                    "token": ".",
+                    "bytes": [
+                      46
+                    ],
+                    "prob": 0.23306411504745483
+                  }
+                ]
+              }
+            ]
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "created": 1796900970,
+      "model": "gemma4-e4b-q2k-thinking",
+      "system_fingerprint": "b0-unknown",
+      "object": "text_completion",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 10,
+        "total_tokens": 12,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-oMqV79oavb0gLAEAzuBa3XQ7nxLE4inb",
+      "__verbose": {
+        "index": 0,
+        "content": " tree tree",
+        "tokens": [
+          5028,
+          5028
+        ],
+        "id_slot": 2,
+        "stop": true,
+        "model": "gemma4-e4b-q2k-thinking",
+        "tokens_predicted": 2,
+        "tokens_evaluated": 10,
+        "generation_settings": {
+          "seed": 123,
+          "temperature": 1.0,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 20,
+          "top_p": 0.949999988079071,
+          "min_p": 0.0,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 16384,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 0.0,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "dry_sequence_breakers": [
+            "\n",
+            ":",
+            "\"",
+            "*"
+          ],
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "stop": [],
+          "max_tokens": 2,
+          "n_predict": 2,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "logit_bias": [],
+          "n_probs": 20,
+          "min_keep": 0,
+          "grammar": "",
+          "grammar_lazy": false,
+          "grammar_triggers": [],
+          "preserved_tokens": [],
+          "chat_format": "Content-only",
+          "reasoning_format": "deepseek",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "temperature",
+            "top_k",
+            "top_p"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": true,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "prompt": "<bos>Repeat the word tree. tree tree tree tree",
+        "has_new_line": false,
+        "truncated": false,
+        "stop_type": "limit",
+        "stopping_word": "",
+        "tokens_cached": 11,
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 10,
+          "prompt_ms": 14.692,
+          "prompt_per_token_ms": 1.4692,
+          "prompt_per_second": 680.6425265450584,
+          "predicted_n": 2,
+          "predicted_ms": 7.103,
+          "predicted_per_token_ms": 7.103,
+          "predicted_per_second": 140.78558355624384
+        },
+        "completion_probabilities": [
+          {
+            "id": 5028,
+            "token": " tree",
+            "bytes": [
+              32,
+              116,
+              114,
+              101,
+              101
+            ],
+            "prob": 0.4026246666908264,
+            "top_probs": [
+              {
+                "id": 236761,
+                "token": ".",
+                "bytes": [
+                  46
+                ],
+                "prob": 0.5973753333091736
+              },
+              {
+                "id": 5028,
+                "token": " tree",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101
+                ],
+                "prob": 0.4026246666908264
+              }
+            ]
+          },
+          {
+            "id": 5028,
+            "token": " tree",
+            "bytes": [
+              32,
+              116,
+              114,
+              101,
+              101
+            ],
+            "prob": 0.7669358849525452,
+            "top_probs": [
+              {
+                "id": 5028,
+                "token": " tree",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101
+                ],
+                "prob": 0.7669358849525452
+              },
+              {
+                "id": 236761,
+                "token": ".",
+                "bytes": [
+                  46
+                ],
+                "prob": 0.23306411504745483
+              }
+            ]
+          }
+        ]
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 10,
+        "prompt_ms": 14.692,
+        "prompt_per_token_ms": 1.4692,
+        "prompt_per_second": 680.6425265450584,
+        "predicted_n": 2,
+        "predicted_ms": 7.103,
+        "predicted_per_token_ms": 7.103,
+        "predicted_per_second": 140.78558355624384
+      }
+    }
+  },
+  {
+    "request": {
+      "model": "gemma4-e4b-q2k-thinking",
+      "prompt": "Repeat the word tree. tree tree tree tree",
+      "max_tokens": 2,
+      "temperature": 1.0,
+      "seed": 123,
+      "top_k": 20,
+      "top_p": 0.95,
+      "min_p": 0.0,
+      "presence_penalty": 1.5,
+      "frequency_penalty": 0.0,
+      "repeat_penalty": 1.0,
+      "repeat_last_n": 16384,
+      "samplers": [
+        "penalties",
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "cache_prompt": false,
+      "return_tokens": true,
+      "verbose": true,
+      "logprobs": 20,
+      "post_sampling_probs": true
+    },
+    "response": {
+      "choices": [
+        {
+          "text": " tree.",
+          "index": 0,
+          "logprobs": {
+            "content": [
+              {
+                "id": 5028,
+                "token": " tree",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101
+                ],
+                "prob": 0.4026246666908264,
+                "top_probs": [
+                  {
+                    "id": 236761,
+                    "token": ".",
+                    "bytes": [
+                      46
+                    ],
+                    "prob": 0.5973753333091736
+                  },
+                  {
+                    "id": 5028,
+                    "token": " tree",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101
+                    ],
+                    "prob": 0.4026246666908264
+                  }
+                ]
+              },
+              {
+                "id": 236761,
+                "token": ".",
+                "bytes": [
+                  46
+                ],
+                "prob": 0.5766192674636841,
+                "top_probs": [
+                  {
+                    "id": 236761,
+                    "token": ".",
+                    "bytes": [
+                      46
+                    ],
+                    "prob": 0.5766192674636841
+                  },
+                  {
+                    "id": 5028,
+                    "token": " tree",
+                    "bytes": [
+                      32,
+                      116,
+                      114,
+                      101,
+                      101
+                    ],
+                    "prob": 0.4233807325363159
+                  }
+                ]
+              }
+            ]
+          },
+          "finish_reason": "length"
+        }
+      ],
+      "created": 1796900970,
+      "model": "gemma4-e4b-q2k-thinking",
+      "system_fingerprint": "b0-unknown",
+      "object": "text_completion",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 10,
+        "total_tokens": 12,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-8ieaL1HjpJ4xPdxh8U1Uhtr09rw482k6",
+      "__verbose": {
+        "index": 0,
+        "content": " tree.",
+        "tokens": [
+          5028,
+          236761
+        ],
+        "id_slot": 2,
+        "stop": true,
+        "model": "gemma4-e4b-q2k-thinking",
+        "tokens_predicted": 2,
+        "tokens_evaluated": 10,
+        "generation_settings": {
+          "seed": 123,
+          "temperature": 1.0,
+          "dynatemp_range": 0.0,
+          "dynatemp_exponent": 1.0,
+          "top_k": 20,
+          "top_p": 0.949999988079071,
+          "min_p": 0.0,
+          "top_n_sigma": -1.0,
+          "xtc_probability": 0.0,
+          "xtc_threshold": 0.10000000149011612,
+          "typical_p": 1.0,
+          "repeat_last_n": 16384,
+          "repeat_penalty": 1.0,
+          "presence_penalty": 1.5,
+          "frequency_penalty": 0.0,
+          "dry_multiplier": 0.0,
+          "dry_base": 1.75,
+          "dry_allowed_length": 2,
+          "dry_penalty_last_n": 64,
+          "dry_sequence_breakers": [
+            "\n",
+            ":",
+            "\"",
+            "*"
+          ],
+          "mirostat": 0,
+          "mirostat_tau": 5.0,
+          "mirostat_eta": 0.10000000149011612,
+          "adaptive_target": -1.0,
+          "adaptive_decay": 0.8999999761581421,
+          "stop": [],
+          "max_tokens": 2,
+          "n_predict": 2,
+          "n_keep": 0,
+          "n_discard": 0,
+          "ignore_eos": false,
+          "stream": false,
+          "logit_bias": [],
+          "n_probs": 20,
+          "min_keep": 0,
+          "grammar": "",
+          "grammar_lazy": false,
+          "grammar_triggers": [],
+          "preserved_tokens": [],
+          "chat_format": "Content-only",
+          "reasoning_format": "deepseek",
+          "reasoning_in_content": false,
+          "generation_prompt": "",
+          "samplers": [
+            "penalties",
+            "temperature",
+            "top_k",
+            "top_p"
+          ],
+          "speculative.types": "none",
+          "timings_per_token": false,
+          "post_sampling_probs": true,
+          "backend_sampling": false,
+          "lora": []
+        },
+        "prompt": "<bos>Repeat the word tree. tree tree tree tree",
+        "has_new_line": false,
+        "truncated": false,
+        "stop_type": "limit",
+        "stopping_word": "",
+        "tokens_cached": 11,
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 10,
+          "prompt_ms": 17.338,
+          "prompt_per_token_ms": 1.7338,
+          "prompt_per_second": 576.7677932864228,
+          "predicted_n": 2,
+          "predicted_ms": 7.657,
+          "predicted_per_token_ms": 7.657,
+          "predicted_per_second": 130.59945148230378
+        },
+        "completion_probabilities": [
+          {
+            "id": 5028,
+            "token": " tree",
+            "bytes": [
+              32,
+              116,
+              114,
+              101,
+              101
+            ],
+            "prob": 0.4026246666908264,
+            "top_probs": [
+              {
+                "id": 236761,
+                "token": ".",
+                "bytes": [
+                  46
+                ],
+                "prob": 0.5973753333091736
+              },
+              {
+                "id": 5028,
+                "token": " tree",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101
+                ],
+                "prob": 0.4026246666908264
+              }
+            ]
+          },
+          {
+            "id": 236761,
+            "token": ".",
+            "bytes": [
+              46
+            ],
+            "prob": 0.5766192674636841,
+            "top_probs": [
+              {
+                "id": 236761,
+                "token": ".",
+                "bytes": [
+                  46
+                ],
+                "prob": 0.5766192674636841
+              },
+              {
+                "id": 5028,
+                "token": " tree",
+                "bytes": [
+                  32,
+                  116,
+                  114,
+                  101,
+                  101
+                ],
+                "prob": 0.4233807325363159
+              }
+            ]
+          }
+        ]
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 10,
+        "prompt_ms": 17.338,
+        "prompt_per_token_ms": 1.7338,
+        "prompt_per_second": 576.7677932864228,
+        "predicted_n": 2,
+        "predicted_ms": 7.657,
+        "predicted_per_token_ms": 7.657,
+        "predicted_per_second": 130.59945148230378
+      }
+    }
+  }
+]

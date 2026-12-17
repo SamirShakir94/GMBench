@@ -1,0 +1,156 @@
+{
+  "definition": "Generation work=N_effective*total generated tokens. Report mean per returned response in trillion parameter-tokens. Rounded model-size assumptions are explicit. All output tokens, including reasoning, final text, control tokens, repetition and output-capped failures, contribute. No bit-width multiplier is applied.",
+  "limitations": "A coarse model-work proxy, not measured FLOPs, energy, latency or money. Omits input/prefill work, attention and backend overhead. Twice the index is a rough TFLOP-equivalent under the2NT approximation. Gemma12B Q2_K averages808 returned replies; other conditions average964. Missing context-failure replies are not invented as zero-token generations.",
+  "models": [
+    {
+      "model": "Qwen3.5 2B",
+      "condition": "4-bit",
+      "assumed_effective_parameters_billions": 2.0,
+      "returned_responses": 964,
+      "total_output_tokens": 3464790,
+      "mean_output_tokens_per_returned_response": 3594.180497925311,
+      "mean_work_trillion_parameter_tokens_per_response": 7.188360995850622,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 14.376721991701244
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "condition": "4-bit",
+      "assumed_effective_parameters_billions": 4.0,
+      "returned_responses": 964,
+      "total_output_tokens": 705974,
+      "mean_output_tokens_per_returned_response": 732.338174273859,
+      "mean_work_trillion_parameter_tokens_per_response": 2.9293526970954358,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 5.8587053941908716
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "condition": "4-bit",
+      "assumed_effective_parameters_billions": 9.0,
+      "returned_responses": 964,
+      "total_output_tokens": 780605,
+      "mean_output_tokens_per_returned_response": 809.75622406639,
+      "mean_work_trillion_parameter_tokens_per_response": 7.287806016597511,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 14.575612033195021
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "condition": "4-bit",
+      "assumed_effective_parameters_billions": 4.5,
+      "returned_responses": 964,
+      "total_output_tokens": 365494,
+      "mean_output_tokens_per_returned_response": 379.14315352697093,
+      "mean_work_trillion_parameter_tokens_per_response": 1.706144190871369,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 3.412288381742738
+    },
+    {
+      "model": "Gemma 4 12B",
+      "condition": "4-bit",
+      "assumed_effective_parameters_billions": 12.0,
+      "returned_responses": 964,
+      "total_output_tokens": 905820,
+      "mean_output_tokens_per_returned_response": 939.6473029045643,
+      "mean_work_trillion_parameter_tokens_per_response": 11.275767634854772,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 22.551535269709543
+    },
+    {
+      "model": "Qwen3.5 2B",
+      "condition": "8-bit",
+      "assumed_effective_parameters_billions": 2.0,
+      "returned_responses": 964,
+      "total_output_tokens": 3918404,
+      "mean_output_tokens_per_returned_response": 4064.7344398340247,
+      "mean_work_trillion_parameter_tokens_per_response": 8.12946887966805,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 16.2589377593361
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "condition": "8-bit",
+      "assumed_effective_parameters_billions": 4.0,
+      "returned_responses": 964,
+      "total_output_tokens": 775136,
+      "mean_output_tokens_per_returned_response": 804.0829875518672,
+      "mean_work_trillion_parameter_tokens_per_response": 3.2163319502074685,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 6.432663900414937
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "condition": "8-bit",
+      "assumed_effective_parameters_billions": 9.0,
+      "returned_responses": 964,
+      "total_output_tokens": 747560,
+      "mean_output_tokens_per_returned_response": 775.4771784232365,
+      "mean_work_trillion_parameter_tokens_per_response": 6.9792946058091285,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 13.958589211618257
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "condition": "8-bit",
+      "assumed_effective_parameters_billions": 4.5,
+      "returned_responses": 964,
+      "total_output_tokens": 354238,
+      "mean_output_tokens_per_returned_response": 367.4668049792531,
+      "mean_work_trillion_parameter_tokens_per_response": 1.6536006224066389,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 3.3072012448132777
+    },
+    {
+      "model": "Gemma 4 12B",
+      "condition": "8-bit",
+      "assumed_effective_parameters_billions": 12.0,
+      "returned_responses": 964,
+      "total_output_tokens": 775178,
+      "mean_output_tokens_per_returned_response": 804.1265560165975,
+      "mean_work_trillion_parameter_tokens_per_response": 9.64951867219917,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 19.29903734439834
+    },
+    {
+      "model": "Qwen3.5 2B",
+      "condition": "Q2_K",
+      "assumed_effective_parameters_billions": 2.0,
+      "returned_responses": 964,
+      "total_output_tokens": 1420847,
+      "mean_output_tokens_per_returned_response": 1473.9076763485477,
+      "mean_work_trillion_parameter_tokens_per_response": 2.9478153526970954,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 5.895630705394191
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "condition": "Q2_K",
+      "assumed_effective_parameters_billions": 4.0,
+      "returned_responses": 964,
+      "total_output_tokens": 2952725,
+      "mean_output_tokens_per_returned_response": 3062.9927385892115,
+      "mean_work_trillion_parameter_tokens_per_response": 12.251970954356846,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 24.503941908713692
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "condition": "Q2_K",
+      "assumed_effective_parameters_billions": 9.0,
+      "returned_responses": 964,
+      "total_output_tokens": 683528,
+      "mean_output_tokens_per_returned_response": 709.0539419087137,
+      "mean_work_trillion_parameter_tokens_per_response": 6.381485477178423,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 12.762970954356845
+    },
+    {
+      "model": "Gemma 4 E4B",
+      "condition": "Q2_K",
+      "assumed_effective_parameters_billions": 4.5,
+      "returned_responses": 964,
+      "total_output_tokens": 401539,
+      "mean_output_tokens_per_returned_response": 416.5342323651452,
+      "mean_work_trillion_parameter_tokens_per_response": 1.8744040456431534,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 3.748808091286307
+    },
+    {
+      "model": "Gemma 4 12B",
+      "condition": "Q2_K",
+      "assumed_effective_parameters_billions": 12.0,
+      "returned_responses": 808,
+      "total_output_tokens": 5284705,
+      "mean_output_tokens_per_returned_response": 6540.476485148515,
+      "mean_work_trillion_parameter_tokens_per_response": 78.48571782178217,
+      "mean_generation_TFLOP_equivalent_ignoring_attention": 156.97143564356435
+    }
+  ]
+}

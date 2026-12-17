@@ -1,0 +1,501 @@
+{
+  "scope": "Excluded from formal TPS replay; fixed64tokens, unrelated input",
+  "records": [
+    {
+      "request": {
+        "model": "qwen35-9b-tps-calibration",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic: name a prime greater than10."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 64,
+        "stream": false,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 1.5,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "ignore_eos": true
+      },
+      "http_status": 200,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: \"Diagnostic: name a prime greater than10.\"\n    *   Task: Name a prime number that is greater than 10.\n    *   Constraint: The response should be direct and accurate.\n\n2"
+            }
+          }
+        ],
+        "created": 1796928155,
+        "model": "qwen35-9b-tps-calibration",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 64,
+          "prompt_tokens": 20,
+          "total_tokens": 84,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "id": "chatcmpl-Z6vNpytkJEMI2SFRSC4yhElfIrw1xlID",
+        "__verbose": {
+          "index": 0,
+          "content": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: \"Diagnostic: name a prime greater than10.\"\n    *   Task: Name a prime number that is greater than 10.\n    *   Constraint: The response should be direct and accurate.\n\n2",
+          "tokens": [
+            90700,
+            8340,
+            25,
+            271,
+            16,
+            13,
+            220,
+            2972,
+            2014,
+            53983,
+            279,
+            5952,
+            64700,
+            198,
+            262,
+            348,
+            256,
+            5396,
+            25,
+            328,
+            76660,
+            25,
+            803,
+            264,
+            9944,
+            6826,
+            1056,
+            16,
+            15,
+            1149,
+            198,
+            262,
+            348,
+            256,
+            5261,
+            25,
+            3855,
+            264,
+            9944,
+            1324,
+            421,
+            369,
+            6826,
+            1056,
+            220,
+            16,
+            15,
+            13,
+            198,
+            262,
+            348,
+            256,
+            42794,
+            25,
+            561,
+            1965,
+            1220,
+            381,
+            2050,
+            321,
+            12995,
+            13,
+            271,
+            17
+          ],
+          "id_slot": 0,
+          "stop": true,
+          "model": "qwen35-9b-tps-calibration",
+          "tokens_predicted": 64,
+          "tokens_evaluated": 20,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 20,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 1.5,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 64,
+            "n_predict": 64,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": true,
+            "stream": false,
+            "logit_bias": [
+              {
+                "bias": null,
+                "token": 248044
+              },
+              {
+                "bias": null,
+                "token": 248046
+              },
+              {
+                "bias": null,
+                "token": 248063
+              },
+              {
+                "bias": null,
+                "token": 248064
+              },
+              {
+                "bias": null,
+                "token": 248065
+              }
+            ],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|im_start|>assistant\n<think>\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<|im_start|>user\nDiagnostic: name a prime greater than10.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 83,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 20,
+            "prompt_ms": 212.945,
+            "prompt_per_token_ms": 10.64725,
+            "prompt_per_second": 93.92096550752542,
+            "predicted_n": 64,
+            "predicted_ms": 719.71,
+            "predicted_per_token_ms": 11.423968253968255,
+            "predicted_per_second": 87.53525725639494
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 20,
+          "prompt_ms": 212.945,
+          "prompt_per_token_ms": 10.64725,
+          "prompt_per_second": 93.92096550752542,
+          "predicted_n": 64,
+          "predicted_ms": 719.71,
+          "predicted_per_token_ms": 11.423968253968255,
+          "predicted_per_second": 87.53525725639494
+        }
+      },
+      "elapsed_s": 0.9796791769913398,
+      "timestamp": "2026-12-10T18:42:35.988787+00:00"
+    },
+    {
+      "request": {
+        "model": "qwen35-9b-tps-calibration",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Diagnostic: name a prime greater than10."
+          }
+        ],
+        "temperature": 1.0,
+        "max_tokens": 64,
+        "stream": false,
+        "seed": 123,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 1.5,
+        "frequency_penalty": 0.0,
+        "repeat_penalty": 1.0,
+        "repeat_last_n": 16384,
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        },
+        "cache_prompt": true,
+        "return_tokens": true,
+        "verbose": true,
+        "ignore_eos": true
+      },
+      "http_status": 200,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: \"Diagnostic: name a prime greater than10.\"\n    *   Task: Name a prime number that is greater than 10.\n    *   Constraint: The response should be direct and accurate.\n\n2"
+            }
+          }
+        ],
+        "created": 1796928156,
+        "model": "qwen35-9b-tps-calibration",
+        "system_fingerprint": "b0-unknown",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 64,
+          "prompt_tokens": 20,
+          "total_tokens": 84,
+          "prompt_tokens_details": {
+            "cached_tokens": 16
+          }
+        },
+        "id": "chatcmpl-iVecfyncg5kOsWvAvcA7Q1LNtDQD8dRF",
+        "__verbose": {
+          "index": 0,
+          "content": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   Input: \"Diagnostic: name a prime greater than10.\"\n    *   Task: Name a prime number that is greater than 10.\n    *   Constraint: The response should be direct and accurate.\n\n2",
+          "tokens": [
+            90700,
+            8340,
+            25,
+            271,
+            16,
+            13,
+            220,
+            2972,
+            2014,
+            53983,
+            279,
+            5952,
+            64700,
+            198,
+            262,
+            348,
+            256,
+            5396,
+            25,
+            328,
+            76660,
+            25,
+            803,
+            264,
+            9944,
+            6826,
+            1056,
+            16,
+            15,
+            1149,
+            198,
+            262,
+            348,
+            256,
+            5261,
+            25,
+            3855,
+            264,
+            9944,
+            1324,
+            421,
+            369,
+            6826,
+            1056,
+            220,
+            16,
+            15,
+            13,
+            198,
+            262,
+            348,
+            256,
+            42794,
+            25,
+            561,
+            1965,
+            1220,
+            381,
+            2050,
+            321,
+            12995,
+            13,
+            271,
+            17
+          ],
+          "id_slot": 0,
+          "stop": true,
+          "model": "qwen35-9b-tps-calibration",
+          "tokens_predicted": 64,
+          "tokens_evaluated": 20,
+          "generation_settings": {
+            "seed": 123,
+            "temperature": 1.0,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 20,
+            "top_p": 0.949999988079071,
+            "min_p": 0.0,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 16384,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 1.5,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "dry_sequence_breakers": [
+              "\n",
+              ":",
+              "\"",
+              "*"
+            ],
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "stop": [],
+            "max_tokens": 64,
+            "n_predict": 64,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": true,
+            "stream": false,
+            "logit_bias": [
+              {
+                "bias": null,
+                "token": 248044
+              },
+              {
+                "bias": null,
+                "token": 248046
+              },
+              {
+                "bias": null,
+                "token": 248063
+              },
+              {
+                "bias": null,
+                "token": 248064
+              },
+              {
+                "bias": null,
+                "token": 248065
+              }
+            ],
+            "n_probs": 0,
+            "min_keep": 0,
+            "grammar": "",
+            "grammar_lazy": false,
+            "grammar_triggers": [],
+            "preserved_tokens": [],
+            "chat_format": "peg-native",
+            "reasoning_format": "deepseek",
+            "reasoning_in_content": false,
+            "generation_prompt": "<|im_start|>assistant\n<think>\n",
+            "samplers": [
+              "penalties",
+              "temperature",
+              "top_k",
+              "top_p"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "prompt": "<|im_start|>user\nDiagnostic: name a prime greater than10.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+          "has_new_line": true,
+          "truncated": false,
+          "stop_type": "limit",
+          "stopping_word": "",
+          "tokens_cached": 83,
+          "timings": {
+            "cache_n": 16,
+            "prompt_n": 4,
+            "prompt_ms": 60.967,
+            "prompt_per_token_ms": 15.24175,
+            "prompt_per_second": 65.60926402808077,
+            "predicted_n": 64,
+            "predicted_ms": 664.247,
+            "predicted_per_token_ms": 10.543603174603174,
+            "predicted_per_second": 94.84423715876775
+          }
+        },
+        "timings": {
+          "cache_n": 16,
+          "prompt_n": 4,
+          "prompt_ms": 60.967,
+          "prompt_per_token_ms": 15.24175,
+          "prompt_per_second": 65.60926402808077,
+          "predicted_n": 64,
+          "predicted_ms": 664.247,
+          "predicted_per_token_ms": 10.543603174603174,
+          "predicted_per_second": 94.84423715876775
+        }
+      },
+      "elapsed_s": 0.7961242810124531,
+      "timestamp": "2026-12-10T18:42:36.785140+00:00"
+    }
+  ]
+}

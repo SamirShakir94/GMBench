@@ -1,0 +1,2 @@
+Mean over 36 tracks per model. A first-turn error contributes 0; a perfect track contributes its full observed length.
+This measures the observed correct prefix, not an uncensored time to failure. Track lengths vary; same tracks across all models.

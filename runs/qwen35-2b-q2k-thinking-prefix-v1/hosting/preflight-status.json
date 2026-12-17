@@ -1,0 +1,26 @@
+{
+  "model": "qwen35-2b-q2k-thinking-prefix-v1",
+  "checks": [
+    {
+      "script": "pilot_q2k.py",
+      "returncode": 0,
+      "elapsed_s": 43.92385387420654
+    },
+    {
+      "script": "q2k_load_probe.py",
+      "returncode": 0,
+      "elapsed_s": 5.184573650360107
+    },
+    {
+      "script": "q2k_context_probe.py",
+      "returncode": 0,
+      "elapsed_s": 11.049998760223389
+    },
+    {
+      "script": "q2k_penalty_probe.py",
+      "returncode": 0,
+      "elapsed_s": 1.067211389541626
+    }
+  ],
+  "all_complete": true
+}

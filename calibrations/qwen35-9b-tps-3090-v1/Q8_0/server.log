@@ -1,0 +1,204 @@
+0.01.279.813 I srv  llama_server: initializing ...
+0.01.279.846 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.01.286.654 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.01.311.282 I srv    load_model: loading model '/workspace/models-q2k/Qwen_Qwen3.5-9B-Q8_0.gguf'
+0.02.258.220 W model has unused tensor blk.32.attn_norm.weight (size = 16384 bytes) -- ignoring
+0.02.258.239 W model has unused tensor blk.32.post_attention_norm.weight (size = 16384 bytes) -- ignoring
+0.02.258.259 W model has unused tensor blk.32.attn_q.weight (size = 35651584 bytes) -- ignoring
+0.02.258.274 W model has unused tensor blk.32.attn_k.weight (size = 4456448 bytes) -- ignoring
+0.02.258.288 W model has unused tensor blk.32.attn_v.weight (size = 4456448 bytes) -- ignoring
+0.02.258.310 W model has unused tensor blk.32.attn_output.weight (size = 17825792 bytes) -- ignoring
+0.02.258.325 W model has unused tensor blk.32.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.02.258.328 W model has unused tensor blk.32.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.02.258.332 W model has unused tensor blk.32.ffn_gate.weight (size = 53477376 bytes) -- ignoring
+0.02.258.355 W model has unused tensor blk.32.ffn_down.weight (size = 53477376 bytes) -- ignoring
+0.02.258.370 W model has unused tensor blk.32.ffn_up.weight (size = 53477376 bytes) -- ignoring
+0.02.258.384 W model has unused tensor blk.32.nextn.eh_proj.weight (size = 35651584 bytes) -- ignoring
+0.02.258.399 W model has unused tensor blk.32.nextn.enorm.weight (size = 16384 bytes) -- ignoring
+0.02.258.403 W model has unused tensor blk.32.nextn.hnorm.weight (size = 16384 bytes) -- ignoring
+0.02.258.423 W model has unused tensor blk.32.nextn.shared_head_norm.weight (size = 16384 bytes) -- ignoring
+0.05.770.200 I cmn          init: llama threadpool init, n_threads = 8
+0.06.081.805 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 65536, kv_unified = 'true'
+0.06.085.638 I srv  server_run_i: model loaded
+0.06.087.692 I srv  server_on_li: listening on http://127.0.0.1:8000
+0.07.677.783 W Forcing pure content template, will not render reasoning or tools separately.0.07.678.814 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.07.679.104 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.08.673.626 I slot print_timing: id  0 | task 0 | prompt eval time =     159.19 ms /    20 tokens (    7.96 ms per token,   125.64 tokens per second)
+0.08.673.635 I slot print_timing: id  0 | task 0 |        eval time =     835.22 ms /    64 tokens (   13.26 ms per token,    75.43 tokens per second)
+0.08.673.644 I slot print_timing: id  0 | task 0 |       total time =     994.41 ms /    84 tokens
+0.08.673.674 I slot print_timing: id  0 | task 0 |    graphs reused =         63
+0.08.673.675 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.08.673.744 I slot      release: id  0 | task 0 | stop processing: n_tokens = 83, truncated = 0
+0.08.711.844 W Forcing pure content template, will not render reasoning or tools separately.0.08.712.635 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.241
+0.08.749.569 I slot launch_slot_: id  0 | task 66 | processing task, is_child = 0
+0.09.602.687 I slot print_timing: id  0 | task 66 | prompt eval time =      60.63 ms /     4 tokens (   15.16 ms per token,    65.97 tokens per second)
+0.09.602.697 I slot print_timing: id  0 | task 66 |        eval time =     792.43 ms /    64 tokens (   12.58 ms per token,    79.50 tokens per second)
+0.09.602.697 I slot print_timing: id  0 | task 66 |       total time =     853.06 ms /    68 tokens
+0.09.602.699 I slot print_timing: id  0 | task 66 |    graphs reused =        125
+0.09.602.700 I slot print_timing: id  0 | task 66 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.09.602.740 I slot      release: id  0 | task 66 | stop processing: n_tokens = 83, truncated = 0
+0.18.658.715 W Forcing pure content template, will not render reasoning or tools separately.0.18.672.098 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 83, t_last = 85316001984
+0.18.672.410 I slot launch_slot_: id  0 | task 131 | processing task, is_child = 0
+0.22.774.531 I slot print_timing: id  0 | task 131 | n_gen =    234, tg =  77.37 t/s, tg_3s =  77.71 t/s
+0.25.786.744 I slot print_timing: id  0 | task 131 | n_gen =    467, tg =  77.36 t/s, tg_3s =  77.35 t/s
+0.26.372.198 I slot print_timing: id  0 | task 131 | prompt eval time =    1090.72 ms /  3758 tokens (    0.29 ms per token,  3445.42 tokens per second)
+0.26.372.206 I slot print_timing: id  0 | task 131 |        eval time =    6609.03 ms /   512 tokens (   12.93 ms per token,    77.32 tokens per second)
+0.26.372.206 I slot print_timing: id  0 | task 131 |       total time =    7699.75 ms /  4270 tokens
+0.26.372.207 I slot print_timing: id  0 | task 131 |    graphs reused =        633
+0.26.372.208 I slot print_timing: id  0 | task 131 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.26.373.364 I slot      release: id  0 | task 131 | stop processing: n_tokens = 4269, truncated = 0
+0.26.408.680 W Forcing pure content template, will not render reasoning or tools separately.0.26.449.062 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.862 (> 0.100 thold), f_keep = 0.880
+0.26.449.741 I slot launch_slot_: id  0 | task 646 | processing task, is_child = 0
+0.26.542.156 W slot create_check: id  0 | task 646 | erasing old context checkpoint (pos_min = 2729, pos_max = 2729, n_tokens = 2730, size = 50.251 MiB)
+0.29.708.547 I slot print_timing: id  0 | task 646 | n_gen =    235, tg =  77.70 t/s, tg_3s =  78.03 t/s
+0.32.715.311 I slot print_timing: id  0 | task 646 | n_gen =    467, tg =  77.43 t/s, tg_3s =  77.16 t/s
+0.33.305.626 I slot print_timing: id  0 | task 646 | prompt eval time =     247.20 ms /   605 tokens (    0.41 ms per token,  2447.38 tokens per second)
+0.33.305.635 I slot print_timing: id  0 | task 646 |        eval time =    6608.62 ms /   512 tokens (   12.93 ms per token,    77.32 tokens per second)
+0.33.305.636 I slot print_timing: id  0 | task 646 |       total time =    6855.82 ms /  1117 tokens
+0.33.305.638 I slot print_timing: id  0 | task 646 |    graphs reused =       1141
+0.33.305.638 I slot print_timing: id  0 | task 646 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.33.307.198 I slot      release: id  0 | task 646 | stop processing: n_tokens = 4870, truncated = 0
+0.33.359.863 W Forcing pure content template, will not render reasoning or tools separately.0.33.383.788 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.897 (> 0.100 thold), f_keep = 0.895
+0.33.384.316 I slot launch_slot_: id  0 | task 1160 | processing task, is_child = 0
+0.33.468.135 W slot create_check: id  0 | task 1160 | erasing old context checkpoint (pos_min = 3753, pos_max = 3753, n_tokens = 3754, size = 50.251 MiB)
+0.36.620.426 I slot print_timing: id  0 | task 1160 | n_gen =    234, tg =  77.45 t/s, tg_3s =  77.78 t/s
+0.39.627.773 I slot print_timing: id  0 | task 1160 | n_gen =    466, tg =  77.30 t/s, tg_3s =  77.14 t/s
+0.40.225.277 I slot print_timing: id  0 | task 1160 | prompt eval time =     227.64 ms /   504 tokens (    0.45 ms per token,  2214.03 tokens per second)
+0.40.225.284 I slot print_timing: id  0 | task 1160 |        eval time =    6613.29 ms /   512 tokens (   12.94 ms per token,    77.27 tokens per second)
+0.40.225.285 I slot print_timing: id  0 | task 1160 |       total time =    6840.93 ms /  1016 tokens
+0.40.225.308 I slot print_timing: id  0 | task 1160 |    graphs reused =       1649
+0.40.225.312 I slot print_timing: id  0 | task 1160 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.40.226.481 I slot      release: id  0 | task 1160 | stop processing: n_tokens = 5370, truncated = 0
+0.40.266.888 W Forcing pure content template, will not render reasoning or tools separately.0.40.285.552 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.908 (> 0.100 thold), f_keep = 0.904
+0.40.285.866 I slot launch_slot_: id  0 | task 1674 | processing task, is_child = 0
+0.40.458.568 W slot create_check: id  0 | task 1674 | erasing old context checkpoint (pos_min = 4354, pos_max = 4354, n_tokens = 4355, size = 50.251 MiB)
+0.43.608.164 I slot print_timing: id  0 | task 1674 | n_gen =    234, tg =  77.44 t/s, tg_3s =  77.78 t/s
+0.46.616.173 I slot print_timing: id  0 | task 1674 | n_gen =    464, tg =  76.95 t/s, tg_3s =  76.46 t/s
+0.47.244.489 I slot print_timing: id  0 | task 1674 | prompt eval time =     313.65 ms /   494 tokens (    0.63 ms per token,  1575.01 tokens per second)
+0.47.244.497 I slot print_timing: id  0 | task 1674 |        eval time =    6644.95 ms /   512 tokens (   13.00 ms per token,    76.90 tokens per second)
+0.47.244.497 I slot print_timing: id  0 | task 1674 |       total time =    6958.60 ms /  1006 tokens
+0.47.244.498 I slot print_timing: id  0 | task 1674 |    graphs reused =       2157
+0.47.244.499 I slot print_timing: id  0 | task 1674 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.47.245.698 I slot      release: id  0 | task 1674 | stop processing: n_tokens = 5860, truncated = 0
+0.47.286.442 W Forcing pure content template, will not render reasoning or tools separately.0.47.306.946 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.914 (> 0.100 thold), f_keep = 0.912
+0.47.307.191 I slot launch_slot_: id  0 | task 2188 | processing task, is_child = 0
+0.47.367.045 W slot create_check: id  0 | task 2188 | erasing old context checkpoint (pos_min = 4854, pos_max = 4854, n_tokens = 4855, size = 50.251 MiB)
+0.50.513.203 I slot print_timing: id  0 | task 2188 | n_gen =    233, tg =  77.26 t/s, tg_3s =  77.60 t/s
+0.53.513.751 I slot print_timing: id  0 | task 2188 | n_gen =    463, tg =  76.96 t/s, tg_3s =  76.65 t/s
+0.54.160.861 I slot print_timing: id  0 | task 2188 | prompt eval time =     203.31 ms /   506 tokens (    0.40 ms per token,  2488.86 tokens per second)
+0.54.160.878 I slot print_timing: id  0 | task 2188 |        eval time =    6650.31 ms /   512 tokens (   13.01 ms per token,    76.84 tokens per second)
+0.54.160.879 I slot print_timing: id  0 | task 2188 |       total time =    6853.62 ms /  1018 tokens
+0.54.160.880 I slot print_timing: id  0 | task 2188 |    graphs reused =       2665
+0.54.160.881 I slot print_timing: id  0 | task 2188 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.54.161.215 I slot      release: id  0 | task 2188 | stop processing: n_tokens = 6362, truncated = 0
+0.54.208.282 W Forcing pure content template, will not render reasoning or tools separately.0.54.220.311 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.910 (> 0.100 thold), f_keep = 0.919
+0.54.220.561 I slot launch_slot_: id  0 | task 2702 | processing task, is_child = 0
+0.54.303.889 W slot create_check: id  0 | task 2702 | erasing old context checkpoint (pos_min = 5344, pos_max = 5344, n_tokens = 5345, size = 50.251 MiB)
+0.57.472.273 I slot print_timing: id  0 | task 2702 | n_gen =    233, tg =  77.06 t/s, tg_3s =  77.39 t/s
+1.00.478.087 I slot print_timing: id  0 | task 2702 | n_gen =    464, tg =  76.95 t/s, tg_3s =  76.85 t/s
+1.01.112.171 I slot print_timing: id  0 | task 2702 | prompt eval time =     240.91 ms /   578 tokens (    0.42 ms per token,  2399.29 tokens per second)
+1.01.112.177 I slot print_timing: id  0 | task 2702 |        eval time =    6650.68 ms /   512 tokens (   13.02 ms per token,    76.83 tokens per second)
+1.01.112.178 I slot print_timing: id  0 | task 2702 |       total time =    6891.59 ms /  1090 tokens
+1.01.112.179 I slot print_timing: id  0 | task 2702 |    graphs reused =       3173
+1.01.112.180 I slot print_timing: id  0 | task 2702 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.01.112.513 I slot      release: id  0 | task 2702 | stop processing: n_tokens = 6936, truncated = 0
+1.01.151.654 W Forcing pure content template, will not render reasoning or tools separately.1.01.165.110 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.929 (> 0.100 thold), f_keep = 0.926
+1.01.165.390 I slot launch_slot_: id  0 | task 3216 | processing task, is_child = 0
+1.01.225.347 W slot create_check: id  0 | task 3216 | erasing old context checkpoint (pos_min = 5846, pos_max = 5846, n_tokens = 5847, size = 50.251 MiB)
+1.04.385.637 I slot print_timing: id  0 | task 3216 | n_gen =    233, tg =  76.98 t/s, tg_3s =  77.32 t/s
+1.07.393.126 I slot print_timing: id  0 | task 3216 | n_gen =    463, tg =  76.73 t/s, tg_3s =  76.48 t/s
+1.08.039.266 I slot print_timing: id  0 | task 3216 | prompt eval time =     206.56 ms /   496 tokens (    0.42 ms per token,  2401.19 tokens per second)
+1.08.039.273 I slot print_timing: id  0 | task 3216 |        eval time =    6667.27 ms /   512 tokens (   13.05 ms per token,    76.64 tokens per second)
+1.08.039.274 I slot print_timing: id  0 | task 3216 |       total time =    6873.83 ms /  1008 tokens
+1.08.039.275 I slot print_timing: id  0 | task 3216 |    graphs reused =       3681
+1.08.039.276 I slot print_timing: id  0 | task 3216 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.08.039.582 I slot      release: id  0 | task 3216 | stop processing: n_tokens = 7428, truncated = 0
+1.08.096.357 W Forcing pure content template, will not render reasoning or tools separately.1.08.119.377 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.922 (> 0.100 thold), f_keep = 0.931
+1.08.119.539 I slot launch_slot_: id  0 | task 3730 | processing task, is_child = 0
+1.08.183.093 W slot create_check: id  0 | task 3730 | erasing old context checkpoint (pos_min = 6420, pos_max = 6420, n_tokens = 6421, size = 50.251 MiB)
+1.11.347.884 I slot print_timing: id  0 | task 3730 | n_gen =    231, tg =  76.51 t/s, tg_3s =  76.84 t/s
+1.14.358.722 I slot print_timing: id  0 | task 3730 | n_gen =    460, tg =  76.28 t/s, tg_3s =  76.06 t/s
+1.15.044.949 I slot print_timing: id  0 | task 3730 | prompt eval time =     222.25 ms /   588 tokens (    0.38 ms per token,  2645.63 tokens per second)
+1.15.044.955 I slot print_timing: id  0 | task 3730 |        eval time =    6703.14 ms /   512 tokens (   13.12 ms per token,    76.23 tokens per second)
+1.15.044.956 I slot print_timing: id  0 | task 3730 |       total time =    6925.39 ms /  1100 tokens
+1.15.044.984 I slot print_timing: id  0 | task 3730 |    graphs reused =       4189
+1.15.044.986 I slot print_timing: id  0 | task 3730 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.15.045.297 I slot      release: id  0 | task 3730 | stop processing: n_tokens = 8012, truncated = 0
+1.15.118.431 W Forcing pure content template, will not render reasoning or tools separately.1.15.139.337 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.925 (> 0.100 thold), f_keep = 0.936
+1.15.139.625 I slot launch_slot_: id  0 | task 4244 | processing task, is_child = 0
+1.15.289.554 W slot create_check: id  0 | task 4244 | erasing old context checkpoint (pos_min = 6912, pos_max = 6912, n_tokens = 6913, size = 50.251 MiB)
+1.18.453.730 I slot print_timing: id  0 | task 4244 | n_gen =    231, tg =  76.53 t/s, tg_3s =  76.87 t/s
+1.21.461.083 I slot print_timing: id  0 | task 4244 | n_gen =    460, tg =  76.34 t/s, tg_3s =  76.15 t/s
+1.22.145.832 I slot print_timing: id  0 | task 4244 | prompt eval time =     308.90 ms /   609 tokens (    0.51 ms per token,  1971.52 tokens per second)
+1.22.145.838 I slot print_timing: id  0 | task 4244 |        eval time =    6697.29 ms /   512 tokens (   13.11 ms per token,    76.30 tokens per second)
+1.22.145.838 I slot print_timing: id  0 | task 4244 |       total time =    7006.19 ms /  1121 tokens
+1.22.145.840 I slot print_timing: id  0 | task 4244 |    graphs reused =       4697
+1.22.145.840 I slot print_timing: id  0 | task 4244 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.22.146.191 I slot      release: id  0 | task 4244 | stop processing: n_tokens = 8617, truncated = 0
+1.22.195.715 W Forcing pure content template, will not render reasoning or tools separately.1.22.224.726 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.939 (> 0.100 thold), f_keep = 0.940
+1.22.225.048 I slot launch_slot_: id  0 | task 4758 | processing task, is_child = 0
+1.22.287.001 W slot create_check: id  0 | task 4758 | erasing old context checkpoint (pos_min = 7496, pos_max = 7496, n_tokens = 7497, size = 50.251 MiB)
+1.25.444.939 I slot print_timing: id  0 | task 4758 | n_gen =    230, tg =  76.11 t/s, tg_3s =  76.44 t/s
+1.28.457.216 I slot print_timing: id  0 | task 4758 | n_gen =    459, tg =  76.07 t/s, tg_3s =  76.02 t/s
+1.29.161.662 I slot print_timing: id  0 | task 4758 | prompt eval time =     211.08 ms /   530 tokens (    0.40 ms per token,  2510.85 tokens per second)
+1.29.161.669 I slot print_timing: id  0 | task 4758 |        eval time =    6725.51 ms /   512 tokens (   13.16 ms per token,    75.98 tokens per second)
+1.29.161.669 I slot print_timing: id  0 | task 4758 |       total time =    6936.59 ms /  1042 tokens
+1.29.161.670 I slot print_timing: id  0 | task 4758 |    graphs reused =       5205
+1.29.161.671 I slot print_timing: id  0 | task 4758 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.29.162.058 I slot      release: id  0 | task 4758 | stop processing: n_tokens = 9143, truncated = 0
+1.29.236.136 W Forcing pure content template, will not render reasoning or tools separately.1.29.264.006 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.942 (> 0.100 thold), f_keep = 0.944
+1.29.264.337 I slot launch_slot_: id  0 | task 5272 | processing task, is_child = 0
+1.29.330.664 W slot create_check: id  0 | task 5272 | erasing old context checkpoint (pos_min = 8101, pos_max = 8101, n_tokens = 8102, size = 50.251 MiB)
+1.32.487.901 I slot print_timing: id  0 | task 5272 | n_gen =    228, tg =  75.50 t/s, tg_3s =  75.83 t/s
+1.35.492.497 I slot print_timing: id  0 | task 5272 | n_gen =    455, tg =  75.53 t/s, tg_3s =  75.55 t/s
+1.36.252.885 I slot print_timing: id  0 | task 5272 | prompt eval time =     216.96 ms /   536 tokens (    0.40 ms per token,  2470.55 tokens per second)
+1.36.252.892 I slot print_timing: id  0 | task 5272 |        eval time =    6771.56 ms /   512 tokens (   13.25 ms per token,    75.46 tokens per second)
+1.36.252.893 I slot print_timing: id  0 | task 5272 |       total time =    6988.52 ms /  1048 tokens
+1.36.252.894 I slot print_timing: id  0 | task 5272 |    graphs reused =       5713
+1.36.252.895 I slot print_timing: id  0 | task 5272 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.36.253.286 I slot      release: id  0 | task 5272 | stop processing: n_tokens = 9675, truncated = 0
+1.36.311.026 W Forcing pure content template, will not render reasoning or tools separately.1.36.340.014 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.944 (> 0.100 thold), f_keep = 0.947
+1.36.340.204 I slot launch_slot_: id  0 | task 5786 | processing task, is_child = 0
+1.36.405.505 W slot create_check: id  0 | task 5786 | erasing old context checkpoint (pos_min = 8627, pos_max = 8627, n_tokens = 8628, size = 50.251 MiB)
+1.39.560.728 I slot print_timing: id  0 | task 5786 | n_gen =    228, tg =  75.52 t/s, tg_3s =  75.85 t/s
+1.42.566.740 I slot print_timing: id  0 | task 5786 | n_gen =    453, tg =  75.19 t/s, tg_3s =  74.85 t/s
+1.43.356.448 I slot print_timing: id  0 | task 5786 | prompt eval time =     214.70 ms /   543 tokens (    0.40 ms per token,  2529.15 tokens per second)
+1.43.356.455 I slot print_timing: id  0 | task 5786 |        eval time =    6801.49 ms /   512 tokens (   13.31 ms per token,    75.13 tokens per second)
+1.43.356.456 I slot print_timing: id  0 | task 5786 |       total time =    7016.19 ms /  1055 tokens
+1.43.356.457 I slot print_timing: id  0 | task 5786 |    graphs reused =       6221
+1.43.356.457 I slot print_timing: id  0 | task 5786 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.43.356.850 I slot      release: id  0 | task 5786 | stop processing: n_tokens = 10214, truncated = 0
+1.43.411.314 W Forcing pure content template, will not render reasoning or tools separately.1.43.433.228 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.950 (> 0.100 thold), f_keep = 0.950
+1.43.433.413 I slot launch_slot_: id  0 | task 6300 | processing task, is_child = 0
+1.43.492.744 W slot create_check: id  0 | task 6300 | erasing old context checkpoint (pos_min = 9159, pos_max = 9159, n_tokens = 9160, size = 50.251 MiB)
+1.46.650.512 I slot print_timing: id  0 | task 6300 | n_gen =    227, tg =  75.32 t/s, tg_3s =  75.65 t/s
+1.49.653.319 I slot print_timing: id  0 | task 6300 | n_gen =    451, tg =  74.96 t/s, tg_3s =  74.60 t/s
+1.50.473.545 I slot print_timing: id  0 | task 6300 | prompt eval time =     216.50 ms /   513 tokens (    0.42 ms per token,  2369.47 tokens per second)
+1.50.473.555 I slot print_timing: id  0 | task 6300 |        eval time =    6823.60 ms /   512 tokens (   13.35 ms per token,    74.89 tokens per second)
+1.50.473.555 I slot print_timing: id  0 | task 6300 |       total time =    7040.10 ms /  1025 tokens
+1.50.473.557 I slot print_timing: id  0 | task 6300 |    graphs reused =       6729
+1.50.473.606 I slot print_timing: id  0 | task 6300 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.50.474.102 I slot      release: id  0 | task 6300 | stop processing: n_tokens = 10723, truncated = 0
+1.50.517.306 W Forcing pure content template, will not render reasoning or tools separately.1.50.537.179 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.951 (> 0.100 thold), f_keep = 0.952
+1.50.537.335 I slot launch_slot_: id  0 | task 6814 | processing task, is_child = 0
+1.50.597.716 W slot create_check: id  0 | task 6814 | erasing old context checkpoint (pos_min = 9698, pos_max = 9698, n_tokens = 9699, size = 50.251 MiB)
+1.53.756.531 I slot print_timing: id  0 | task 6814 | n_gen =    228, tg =  75.43 t/s, tg_3s =  75.76 t/s
+1.56.761.911 I slot print_timing: id  0 | task 6814 | n_gen =    453, tg =  75.15 t/s, tg_3s =  74.87 t/s
+1.57.554.511 I slot print_timing: id  0 | task 6814 | prompt eval time =     209.65 ms /   523 tokens (    0.40 ms per token,  2494.65 tokens per second)
+1.57.554.517 I slot print_timing: id  0 | task 6814 |        eval time =    6807.51 ms /   512 tokens (   13.32 ms per token,    75.06 tokens per second)
+1.57.554.518 I slot print_timing: id  0 | task 6814 |       total time =    7017.16 ms /  1035 tokens
+1.57.554.519 I slot print_timing: id  0 | task 6814 |    graphs reused =       7237
+1.57.554.520 I slot print_timing: id  0 | task 6814 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.57.554.942 I slot      release: id  0 | task 6814 | stop processing: n_tokens = 11242, truncated = 0
+1.57.620.142 W Forcing pure content template, will not render reasoning or tools separately.1.57.643.848 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.946 (> 0.100 thold), f_keep = 0.954
+1.57.644.122 I slot launch_slot_: id  0 | task 7328 | processing task, is_child = 0
+1.57.708.873 W slot create_check: id  0 | task 7328 | erasing old context checkpoint (pos_min = 10207, pos_max = 10207, n_tokens = 10208, size = 50.251 MiB)
+2.00.876.323 I slot print_timing: id  0 | task 7328 | n_gen =    226, tg =  74.99 t/s, tg_3s =  75.33 t/s
+2.03.883.695 I slot print_timing: id  0 | task 7328 | n_gen =    451, tg =  74.90 t/s, tg_3s =  74.82 t/s
+2.04.705.563 I slot print_timing: id  0 | task 7328 | prompt eval time =     231.93 ms /   618 tokens (    0.38 ms per token,  2664.64 tokens per second)
+2.04.705.571 I slot print_timing: id  0 | task 7328 |        eval time =    6829.48 ms /   512 tokens (   13.36 ms per token,    74.82 tokens per second)
+2.04.705.572 I slot print_timing: id  0 | task 7328 |       total time =    7061.41 ms /  1130 tokens
+2.04.705.573 I slot print_timing: id  0 | task 7328 |    graphs reused =       7745
+2.04.705.574 I slot print_timing: id  0 | task 7328 |   graph reallocs =          0    /     0        (same size) / (changed size)
+2.04.707.063 I slot      release: id  0 | task 7328 | stop processing: n_tokens = 11856, truncated = 0
+2.04.749.879 I srv    operator(): operator(): cleaning up before exit...

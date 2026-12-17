@@ -1,0 +1,391 @@
+{
+  "purpose": "Concurrent infrastructure load test; intentional 128-token limit, excluded from benchmark scores",
+  "requests": 36,
+  "target_concurrency": 36,
+  "http_errors": 0,
+  "elapsed_s": 10.399744996000663,
+  "responses": [
+    {
+      "index": 0,
+      "seconds": 9.953551826998591,
+      "completion_tokens": 128
+    },
+    {
+      "index": 1,
+      "seconds": 7.440898916000151,
+      "completion_tokens": 124
+    },
+    {
+      "index": 2,
+      "seconds": 9.825426862000313,
+      "completion_tokens": 128
+    },
+    {
+      "index": 3,
+      "seconds": 9.833930372005852,
+      "completion_tokens": 128
+    },
+    {
+      "index": 4,
+      "seconds": 9.846835459997237,
+      "completion_tokens": 128
+    },
+    {
+      "index": 5,
+      "seconds": 7.477568907001114,
+      "completion_tokens": 123
+    },
+    {
+      "index": 6,
+      "seconds": 9.853551861997403,
+      "completion_tokens": 128
+    },
+    {
+      "index": 7,
+      "seconds": 7.094376161003311,
+      "completion_tokens": 112
+    },
+    {
+      "index": 8,
+      "seconds": 7.410304928002006,
+      "completion_tokens": 122
+    },
+    {
+      "index": 9,
+      "seconds": 7.1011395739988075,
+      "completion_tokens": 112
+    },
+    {
+      "index": 10,
+      "seconds": 9.838995987993258,
+      "completion_tokens": 127
+    },
+    {
+      "index": 11,
+      "seconds": 7.4169232810018,
+      "completion_tokens": 122
+    },
+    {
+      "index": 12,
+      "seconds": 7.4228178250050405,
+      "completion_tokens": 122
+    },
+    {
+      "index": 13,
+      "seconds": 7.109590704996663,
+      "completion_tokens": 112
+    },
+    {
+      "index": 14,
+      "seconds": 7.114290700003039,
+      "completion_tokens": 112
+    },
+    {
+      "index": 15,
+      "seconds": 7.119767714000773,
+      "completion_tokens": 112
+    },
+    {
+      "index": 16,
+      "seconds": 9.86154763399827,
+      "completion_tokens": 128
+    },
+    {
+      "index": 17,
+      "seconds": 7.124798429002112,
+      "completion_tokens": 112
+    },
+    {
+      "index": 18,
+      "seconds": 9.868707865993201,
+      "completion_tokens": 128
+    },
+    {
+      "index": 19,
+      "seconds": 9.873749200996826,
+      "completion_tokens": 128
+    },
+    {
+      "index": 20,
+      "seconds": 9.878915856003005,
+      "completion_tokens": 128
+    },
+    {
+      "index": 21,
+      "seconds": 7.129080754995812,
+      "completion_tokens": 112
+    },
+    {
+      "index": 22,
+      "seconds": 7.134737109001435,
+      "completion_tokens": 112
+    },
+    {
+      "index": 23,
+      "seconds": 9.883906670002034,
+      "completion_tokens": 128
+    },
+    {
+      "index": 24,
+      "seconds": 9.889396724000107,
+      "completion_tokens": 128
+    },
+    {
+      "index": 25,
+      "seconds": 7.139868162994389,
+      "completion_tokens": 112
+    },
+    {
+      "index": 26,
+      "seconds": 9.894070309994277,
+      "completion_tokens": 128
+    },
+    {
+      "index": 27,
+      "seconds": 7.173791418004839,
+      "completion_tokens": 115
+    },
+    {
+      "index": 28,
+      "seconds": 9.901724882001872,
+      "completion_tokens": 128
+    },
+    {
+      "index": 29,
+      "seconds": 9.911263330999645,
+      "completion_tokens": 128
+    },
+    {
+      "index": 30,
+      "seconds": 9.91659671600064,
+      "completion_tokens": 128
+    },
+    {
+      "index": 31,
+      "seconds": 9.92221991999395,
+      "completion_tokens": 128
+    },
+    {
+      "index": 32,
+      "seconds": 9.928198683002847,
+      "completion_tokens": 128
+    },
+    {
+      "index": 33,
+      "seconds": 9.933891187996778,
+      "completion_tokens": 128
+    },
+    {
+      "index": 34,
+      "seconds": 9.939642662000551,
+      "completion_tokens": 128
+    },
+    {
+      "index": 35,
+      "seconds": 7.4781669069998316,
+      "completion_tokens": 124
+    }
+  ],
+  "engine_samples": [
+    {
+      "elapsed_s": 0.171747697997489,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 0.6862737659976119,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 1.2010213829998975,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 1.710988175997045,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 2.221891326997138,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 2.7359463649991085,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 3.2487224750002497,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 3.758674807002535,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 36.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 4.268356849999691,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 36.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 4.778243371998542,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 36.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 5.288277253996057,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 36.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 5.798747736000223,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 36.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 6.3095827479992295,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 36.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 6.81984396000189,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 36.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 7.331395360997703,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 26.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 7.8471765569993295,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 20.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 8.360889545001555,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 20.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 8.87309146500047,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 20.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 9.385354894999182,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 20.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    },
+    {
+      "elapsed_s": 9.89731179500086,
+      "lines": [
+        "vllm:num_requests_running{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 20.0",
+        "vllm:num_requests_waiting{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"capacity\"} 0.0",
+        "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\",reason=\"deferred\"} 0.0",
+        "vllm:num_preemptions_total{engine=\"0\",model_name=\"qwen35-2b-int8-thinking-prefix-v1\"} 0.0"
+      ]
+    }
+  ]
+}

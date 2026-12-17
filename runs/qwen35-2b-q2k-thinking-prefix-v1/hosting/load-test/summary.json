@@ -1,0 +1,167 @@
+{
+  "purpose": "Concurrent infrastructure load test; intentional 128-token limit, excluded from benchmark scores",
+  "requests": 20,
+  "target_concurrency": 20,
+  "http_errors": 0,
+  "elapsed_s": 4.520420861997991,
+  "responses": [
+    {
+      "index": 0,
+      "seconds": 3.7961698920044,
+      "completion_tokens": 82
+    },
+    {
+      "index": 1,
+      "seconds": 2.526800457002537,
+      "completion_tokens": 33
+    },
+    {
+      "index": 2,
+      "seconds": 3.294112507996033,
+      "completion_tokens": 57
+    },
+    {
+      "index": 3,
+      "seconds": 1.9624524890023167,
+      "completion_tokens": 17
+    },
+    {
+      "index": 4,
+      "seconds": 3.818439202994341,
+      "completion_tokens": 84
+    },
+    {
+      "index": 5,
+      "seconds": 4.049144964003062,
+      "completion_tokens": 103
+    },
+    {
+      "index": 6,
+      "seconds": 4.255775195000751,
+      "completion_tokens": 128
+    },
+    {
+      "index": 7,
+      "seconds": 2.7816080569973565,
+      "completion_tokens": 40
+    },
+    {
+      "index": 8,
+      "seconds": 3.6035983549954835,
+      "completion_tokens": 71
+    },
+    {
+      "index": 9,
+      "seconds": 3.023566073003167,
+      "completion_tokens": 47
+    },
+    {
+      "index": 10,
+      "seconds": 4.24919330800185,
+      "completion_tokens": 128
+    },
+    {
+      "index": 11,
+      "seconds": 3.0731573420052882,
+      "completion_tokens": 49
+    },
+    {
+      "index": 12,
+      "seconds": 3.053485719996388,
+      "completion_tokens": 48
+    },
+    {
+      "index": 13,
+      "seconds": 3.4249052410013974,
+      "completion_tokens": 62
+    },
+    {
+      "index": 14,
+      "seconds": 3.416146956005832,
+      "completion_tokens": 62
+    },
+    {
+      "index": 15,
+      "seconds": 3.0473040040014894,
+      "completion_tokens": 48
+    },
+    {
+      "index": 16,
+      "seconds": 3.400791151994781,
+      "completion_tokens": 61
+    },
+    {
+      "index": 17,
+      "seconds": 3.649445236005704,
+      "completion_tokens": 73
+    },
+    {
+      "index": 18,
+      "seconds": 3.7022586630046135,
+      "completion_tokens": 76
+    },
+    {
+      "index": 19,
+      "seconds": 4.2579987549979705,
+      "completion_tokens": 128
+    }
+  ],
+  "engine_samples": [
+    {
+      "elapsed_s": 0.12556002599740168,
+      "lines": [
+        "llamacpp:requests_processing 0",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 0.8443412280030316,
+      "lines": [
+        "llamacpp:requests_processing 1",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 1.4733242880029138,
+      "lines": [
+        "llamacpp:requests_processing 20",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 1.9780463420029264,
+      "lines": [
+        "llamacpp:requests_processing 20",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 2.501850526998169,
+      "lines": [
+        "llamacpp:requests_processing 19",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 3.0045340819997364,
+      "lines": [
+        "llamacpp:requests_processing 17",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 3.513794393002172,
+      "lines": [
+        "llamacpp:requests_processing 11",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 4.01931003700156,
+      "lines": [
+        "llamacpp:requests_processing 4",
+        "llamacpp:requests_deferred 0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "index": 1,
+  "request": {
+    "model": "qwen35-2b-q2k-thinking",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant."
+      },
+      {
+        "role": "user",
+        "content": "Calculate 4 plus 2. Give a short answer."
+      }
+    ],
+    "temperature": 1.0,
+    "max_tokens": 128,
+    "seed": 123,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 1.5,
+    "frequency_penalty": 0.0,
+    "repeat_penalty": 1.0,
+    "repeat_last_n": 16384,
+    "samplers": [
+      "penalties",
+      "temperature",
+      "top_k",
+      "top_p"
+    ],
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "cache_prompt": true,
+    "return_tokens": true,
+    "verbose": true,
+    "reasoning_format": "deepseek",
+    "reasoning_budget": -1
+  },
+  "http_status": 200,
+  "elapsed_s": 2.526800457002537,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "4 + 2 = 6",
+          "reasoning_content": "The user wants the sum of 4 and 2.\nI will provide the answer: 6."
+        }
+      }
+    ],
+    "created": 1796900404,
+    "model": "qwen35-2b-q2k-thinking",
+    "system_fingerprint": "b0-unknown",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 33,
+      "prompt_tokens": 33,
+      "total_tokens": 66,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-Lr6aqJykNeiw3NuH8E22e5gZ2NGuIMzN",
+    "__verbose": {
+      "index": 0,
+      "content": "The user wants the sum of 4 and 2.\nI will provide the answer: 6.\n</think>\n\n4 + 2 = 6",
+      "tokens": [
+        760,
+        1156,
+        6587,
+        279,
+        2542,
+        314,
+        220,
+        19,
+        321,
+        220,
+        17,
+        13,
+        198,
+        40,
+        668,
+        3300,
+        279,
+        4087,
+        25,
+        220,
+        21,
+        13,
+        198,
+        248069,
+        271,
+        19,
+        478,
+        220,
+        17,
+        283,
+        220,
+        21,
+        248046
+      ],
+      "id_slot": 4,
+      "stop": true,
+      "model": "qwen35-2b-q2k-thinking",
+      "tokens_predicted": 33,
+      "tokens_evaluated": 33,
+      "generation_settings": {
+        "seed": 123,
+        "temperature": 1.0,
+        "dynatemp_range": 0.0,
+        "dynatemp_exponent": 1.0,
+        "top_k": 20,
+        "top_p": 0.949999988079071,
+        "min_p": 0.0,
+        "top_n_sigma": -1.0,
+        "xtc_probability": 0.0,
+        "xtc_threshold": 0.10000000149011612,
+        "typical_p": 1.0,
+        "repeat_last_n": 16384,
+        "repeat_penalty": 1.0,
+        "presence_penalty": 1.5,
+        "frequency_penalty": 0.0,
+        "dry_multiplier": 0.0,
+        "dry_base": 1.75,
+        "dry_allowed_length": 2,
+        "dry_penalty_last_n": 64,
+        "dry_sequence_breakers": [
+          "\n",
+          ":",
+          "\"",
+          "*"
+        ],
+        "mirostat": 0,
+        "mirostat_tau": 5.0,
+        "mirostat_eta": 0.10000000149011612,
+        "adaptive_target": -1.0,
+        "adaptive_decay": 0.8999999761581421,
+        "stop": [],
+        "max_tokens": 128,
+        "n_predict": 128,
+        "n_keep": 0,
+        "n_discard": 0,
+        "ignore_eos": false,
+        "stream": false,
+        "logit_bias": [],
+        "n_probs": 0,
+        "min_keep": 0,
+        "grammar": "",
+        "grammar_lazy": false,
+        "grammar_triggers": [],
+        "preserved_tokens": [
+          248058,
+          248059,
+          248068,
+          248069
+        ],
+        "chat_format": "peg-native",
+        "reasoning_format": "deepseek",
+        "reasoning_in_content": false,
+        "generation_prompt": "<|im_start|>assistant\n<think>\n",
+        "samplers": [
+          "penalties",
+          "temperature",
+          "top_k",
+          "top_p"
+        ],
+        "speculative.types": "none",
+        "timings_per_token": false,
+        "post_sampling_probs": false,
+        "backend_sampling": false,
+        "lora": []
+      },
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nCalculate 4 plus 2. Give a short answer.<|im_end|>\n<|im_start|>assistant\n<think>\n",
+      "has_new_line": true,
+      "truncated": false,
+      "stop_type": "eos",
+      "stopping_word": "",
+      "tokens_cached": 65,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 33,
+        "prompt_ms": 650.992,
+        "prompt_per_token_ms": 19.7270303030303,
+        "prompt_per_second": 50.69186718116352,
+        "predicted_n": 33,
+        "predicted_ms": 1130.771,
+        "predicted_per_token_ms": 35.33659375,
+        "predicted_per_second": 28.299275450113242
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 33,
+      "prompt_ms": 650.992,
+      "prompt_per_token_ms": 19.7270303030303,
+      "prompt_per_second": 50.69186718116352,
+      "predicted_n": 33,
+      "predicted_ms": 1130.771,
+      "predicted_per_token_ms": 35.33659375,
+      "predicted_per_second": 28.299275450113242
+    }
+  }
+}

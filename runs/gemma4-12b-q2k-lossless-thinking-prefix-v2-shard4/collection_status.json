@@ -1,0 +1,70 @@
+{
+  "status": "complete_with_context_failures",
+  "timestamp": "2026-12-10T16:18:00.170330+00:00",
+  "policy": "Fixed65536-token context. User instructed context exhaustion counts as failure. Stop that track; all remaining authored turns count0, without invented replies, history truncation or repeated context requests. Raw core summary remains incomplete to disclose missing replies.",
+  "authored_turns": 203,
+  "responses_received": 136,
+  "correct_turns": 8,
+  "tracks": [
+    {
+      "track": "S1T1",
+      "status": "complete",
+      "responses": 15,
+      "authored_turns": 15
+    },
+    {
+      "track": "S1T6",
+      "status": "terminal_context_limit",
+      "responses": 18,
+      "authored_turns": 21,
+      "failed_request_turn": 19,
+      "remaining_turns_counted_as_failures": 3,
+      "request_id": "22859411a2aa41f1820cd89a92ed0f33"
+    },
+    {
+      "track": "S1T7",
+      "status": "complete",
+      "responses": 15,
+      "authored_turns": 15
+    },
+    {
+      "track": "S2T6",
+      "status": "complete",
+      "responses": 31,
+      "authored_turns": 31
+    },
+    {
+      "track": "S2T8",
+      "status": "terminal_context_limit",
+      "responses": 8,
+      "authored_turns": 25,
+      "failed_request_turn": 9,
+      "remaining_turns_counted_as_failures": 17,
+      "request_id": "c0e2d194b39e42c3af7778fdb2ec6832"
+    },
+    {
+      "track": "S2T9",
+      "status": "terminal_context_limit",
+      "responses": 12,
+      "authored_turns": 34,
+      "failed_request_turn": 13,
+      "remaining_turns_counted_as_failures": 22,
+      "request_id": "370c203d3d354c43bd9a9eb28f22b1a8"
+    },
+    {
+      "track": "S3T3",
+      "status": "complete",
+      "responses": 30,
+      "authored_turns": 30
+    },
+    {
+      "track": "S3T10",
+      "status": "terminal_context_limit",
+      "responses": 7,
+      "authored_turns": 32,
+      "failed_request_turn": 8,
+      "remaining_turns_counted_as_failures": 25,
+      "request_id": "cc05b818a7774b48b3eebc6ae7f3f40d"
+    }
+  ]
+}

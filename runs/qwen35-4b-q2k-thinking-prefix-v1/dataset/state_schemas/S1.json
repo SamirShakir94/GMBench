@@ -1,0 +1,272 @@
+{
+  "type": "object",
+  "properties": {
+    "player": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "hospital",
+            "mirpur_diagnostic_centre",
+            "workshop",
+            "trading_post",
+            "depot",
+            "barrier_south",
+            "barrier_north",
+            "checkpoint_south",
+            "checkpoint_north",
+            "uttara"
+          ]
+        },
+        "knowledge": {
+          "type": "object",
+          "properties": {
+            "cartridge_location_known": {
+              "type": "boolean"
+            },
+            "key_location_known": {
+              "type": "boolean"
+            },
+            "salma_trade_known": {
+              "type": "boolean"
+            },
+            "regulator_location_known": {
+              "type": "boolean"
+            },
+            "barrier_mechanism_known": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "cartridge_location_known",
+            "key_location_known",
+            "salma_trade_known",
+            "regulator_location_known",
+            "barrier_mechanism_known"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "location",
+        "knowledge"
+      ],
+      "additionalProperties": false
+    },
+    "motorcycle": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "hospital",
+            "mirpur_diagnostic_centre",
+            "workshop",
+            "trading_post",
+            "depot",
+            "barrier_south",
+            "barrier_north",
+            "checkpoint_south",
+            "checkpoint_north",
+            "uttara"
+          ]
+        },
+        "petrol_ml": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        }
+      },
+      "required": [
+        "location",
+        "petrol_ml"
+      ],
+      "additionalProperties": false
+    },
+    "petrol_can": {
+      "type": "object",
+      "properties": {
+        "holder": {
+          "type": "string",
+          "enum": [
+            "rafi",
+            "hospital"
+          ]
+        },
+        "petrol_ml": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3000
+        }
+      },
+      "required": [
+        "holder",
+        "petrol_ml"
+      ],
+      "additionalProperties": false
+    },
+    "generator": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "petrol",
+            "gas"
+          ]
+        },
+        "petrol_ml": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        }
+      },
+      "required": [
+        "mode",
+        "petrol_ml"
+      ],
+      "additionalProperties": false
+    },
+    "gas_cylinder": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "enum": [
+            "babul",
+            "generator"
+          ]
+        },
+        "charges_remaining": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "location",
+        "charges_remaining"
+      ],
+      "additionalProperties": false
+    },
+    "items": {
+      "type": "object",
+      "properties": {
+        "padded_case": {
+          "type": "string",
+          "enum": [
+            "rafi",
+            "hospital"
+          ]
+        },
+        "cartridge_photo": {
+          "type": "string",
+          "enum": [
+            "rafi"
+          ]
+        },
+        "lab_key": {
+          "type": "string",
+          "enum": [
+            "reception_drawer",
+            "rafi"
+          ]
+        },
+        "cartridge": {
+          "type": "string",
+          "enum": [
+            "cabinet_b",
+            "padded_case",
+            "centrifuge"
+          ]
+        },
+        "clearance_letter": {
+          "type": "string",
+          "enum": [
+            "nila",
+            "rafi"
+          ]
+        },
+        "radio_battery": {
+          "type": "string",
+          "enum": [
+            "nila",
+            "rafi",
+            "salma"
+          ]
+        },
+        "regulator_fitting": {
+          "type": "string",
+          "enum": [
+            "depot",
+            "rafi",
+            "babul",
+            "generator"
+          ]
+        },
+        "compound_box": {
+          "type": "string",
+          "enum": [
+            "not_created",
+            "hospital",
+            "rafi",
+            "uttara_centre"
+          ]
+        }
+      },
+      "required": [
+        "padded_case",
+        "cartridge_photo",
+        "lab_key",
+        "cartridge",
+        "clearance_letter",
+        "radio_battery",
+        "regulator_fitting",
+        "compound_box"
+      ],
+      "additionalProperties": false
+    },
+    "cabinet_b_unlocked": {
+      "type": "boolean"
+    },
+    "sample_available": {
+      "type": "boolean"
+    },
+    "barrier_open": {
+      "type": "boolean"
+    },
+    "babul_location": {
+      "type": "string",
+      "enum": [
+        "workshop",
+        "hospital"
+      ]
+    },
+    "salma_petrol_ml": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 500
+    },
+    "mission_completed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "player",
+    "motorcycle",
+    "petrol_can",
+    "generator",
+    "gas_cylinder",
+    "items",
+    "cabinet_b_unlocked",
+    "sample_available",
+    "barrier_open",
+    "babul_location",
+    "salma_petrol_ml",
+    "mission_completed"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GMBench S1 complete state 1.3.0"
+}

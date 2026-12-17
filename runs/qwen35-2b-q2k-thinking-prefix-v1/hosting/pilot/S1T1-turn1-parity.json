@@ -1,0 +1,8 @@
+{
+  "rendered_prompt_equal_after_native_bos": true,
+  "native_automatic_bos": false,
+  "exact_token_ids": true,
+  "tokens": 3758,
+  "prompt_sha256": "43eb485cdf5479e8a8dfad76113111553bb302d31d80e05a455676af75c501d3",
+  "server_prompt_sha256": "43eb485cdf5479e8a8dfad76113111553bb302d31d80e05a455676af75c501d3"
+}

@@ -1,0 +1,11 @@
+{
+  "model": "qwen35-2b-q2k-thinking-prefix-v1",
+  "checks": [
+    {
+      "script": "pilot_q2k.py",
+      "returncode": 1,
+      "elapsed_s": 213.45328831672668
+    }
+  ],
+  "all_complete": false
+}

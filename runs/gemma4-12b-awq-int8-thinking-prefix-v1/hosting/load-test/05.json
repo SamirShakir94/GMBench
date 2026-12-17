@@ -1,0 +1,154 @@
+{
+  "index": 5,
+  "request": {
+    "model": "gemma4-12b-awq-int8-thinking-prefix-v1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant."
+      },
+      {
+        "role": "user",
+        "content": "Calculate 8 plus 2. Give a short answer."
+      }
+    ],
+    "temperature": 1.0,
+    "max_tokens": 128,
+    "seed": 123,
+    "top_p": 0.95,
+    "top_k": 64,
+    "presence_penalty": 0.0,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "min_p": 0.0,
+    "repetition_penalty": 1.0,
+    "cache_salt": "gemma4-12b-awq-int8-thinking-prefix-v1-load-test",
+    "return_token_ids": true,
+    "return_prompt_text": true
+  },
+  "http_status": 200,
+  "elapsed_s": 2.2410401809975156,
+  "response": {
+    "id": "chatcmpl-ad2a44023f34171c",
+    "object": "chat.completion",
+    "created": 1796891559,
+    "model": "gemma4-12b-awq-int8-thinking-prefix-v1",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "10",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": "The user wants to know the result of 8 + 2.\nThe user requested a short answer.\n8 + 2 = 10."
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": 106,
+        "token_ids": [
+          100,
+          45518,
+          107,
+          818,
+          2430,
+          8150,
+          531,
+          1281,
+          506,
+          1354,
+          529,
+          236743,
+          236828,
+          900,
+          236743,
+          236778,
+          236761,
+          107,
+          818,
+          2430,
+          15633,
+          496,
+          2822,
+          3890,
+          236761,
+          107,
+          236828,
+          900,
+          236743,
+          236778,
+          578,
+          236743,
+          236770,
+          236771,
+          236761,
+          101,
+          236770,
+          236771,
+          106
+        ],
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.32.0-3c08893e",
+    "usage": {
+      "prompt_tokens": 35,
+      "total_tokens": 74,
+      "completion_tokens": 39,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "created_cache_tokens": 0,
+        "multimodal_tokens": null
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 34
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": [
+      2,
+      105,
+      9731,
+      107,
+      98,
+      107,
+      3048,
+      659,
+      496,
+      11045,
+      16326,
+      236761,
+      236743,
+      106,
+      107,
+      105,
+      2364,
+      107,
+      50702,
+      236743,
+      236828,
+      2915,
+      236743,
+      236778,
+      236761,
+      23097,
+      496,
+      2822,
+      3890,
+      236761,
+      106,
+      107,
+      105,
+      4368,
+      107
+    ],
+    "prompt_text": "<bos><|turn>system\n<|think|>\nYou are a helpful assistant. <turn|>\n<|turn>user\nCalculate 8 plus 2. Give a short answer.<turn|>\n<|turn>model\n",
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  }
+}

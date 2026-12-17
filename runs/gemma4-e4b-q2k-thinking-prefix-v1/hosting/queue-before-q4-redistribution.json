@@ -1,0 +1,24 @@
+[
+  {
+    "label": "gemma4-e4b-q2k-thinking-prefix-v1",
+    "model": "bartowski/google_gemma-4-E4B-it-GGUF",
+    "revision": "029e94146666900b08caf49a3b47b413dfa8ec66",
+    "base_model": "google/gemma-4-E4B-it",
+    "gguf": {
+      "name": "google_gemma-4-E4B-it-Q2_K.gguf",
+      "bytes": 4458093024,
+      "sha256": "f4346a0965c793a99afd787d5f1c88afe8f75e6235ffcc35f043ed546c9d7bf4"
+    },
+    "pod_id": "72hc4sfoksel6j",
+    "concurrency": 12,
+    "served_model": "gemma4-e4b-q2k-thinking",
+    "run": "runs/gemma4-e4b-q2k-thinking-prefix-v1",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 64,
+    "presence_penalty": 0.0,
+    "template_path": "/workspace/benchmark/deployments/gemma4-e4b-int8-thinking-prefix-v1/chat-template.txt",
+    "tokenizer_path": "/workspace/benchmark/deployments/gemma4-e4b-int8-thinking-prefix-v1/tokenizer",
+    "int8_label": "gemma4-e4b-int8-thinking-prefix-v1"
+  }
+]

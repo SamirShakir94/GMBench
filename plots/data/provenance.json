@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-10T21:05:33.165372+00:00",
+  "figures": [
+    "01_accuracy_8bit",
+    "02_accuracy_by_quantization",
+    "03_correct_prefix",
+    "04_qwen4b_accuracy_vs_context",
+    "05_accuracy_vs_context",
+    "06_output_tokens",
+    "07_accuracy_vs_work"
+  ],
+  "verified_conditions": 15,
+  "context_response_rows": 14304,
+  "accuracy_denominator_per_condition": 964,
+  "source_sha256": {
+    "experiments/gguf-q2k-prefix-thinking-v1.json": "17900b8526636f640574db23e7f232c9697e48047091e34af76dec26fc930e4a",
+    "experiments/five-model-int4-results.json": "1aa15544a95cbff644faab043c9bc6b0c4134ab95eaa480c07ee680e0101145b",
+    "experiments/int8-prefix-thinking-v1.json": "c689fe84e1fd3b88a0117ce1d0316e3e39aefe4699bb7eff7f39338484cea729",
+    "analysis/thinking-token-results.json": "20114a02d84eb659fd4d5f0aeb22fdcf07b81c1cfb4c524b554dd3a90d389b67",
+    "analysis/first-error-results.json": "0195d5b5752573597ea0b3d396f2f0e0a43e9f1668ac8b8c65091fa403b6ac5f",
+    "analysis/model-work-results.json": "f5ed3bc8ec9ddbff83e15dc34b1ca15dfbdfd69ca4930b8ce651616df316d318",
+    "analysis/qwen35-9b-tps-3090-v1-results.json": "58f04152f5959b244f6fcd4c0fe5eb46157143ea2e885171b03d92053fd8a63b"
+  },
+  "matplotlib_version": "3.11.2"
+}

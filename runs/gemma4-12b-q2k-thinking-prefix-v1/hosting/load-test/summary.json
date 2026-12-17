@@ -1,0 +1,84 @@
+{
+  "purpose": "Concurrent infrastructure load test; intentional 128-token limit, excluded from benchmark scores",
+  "requests": 9,
+  "target_concurrency": 9,
+  "http_errors": 0,
+  "elapsed_s": 2.041838237004413,
+  "responses": [
+    {
+      "index": 0,
+      "seconds": 2.0225800940024783,
+      "completion_tokens": 102
+    },
+    {
+      "index": 1,
+      "seconds": 1.8542289280012483,
+      "completion_tokens": 84
+    },
+    {
+      "index": 2,
+      "seconds": 1.6648947889989358,
+      "completion_tokens": 68
+    },
+    {
+      "index": 3,
+      "seconds": 1.7887014480002108,
+      "completion_tokens": 78
+    },
+    {
+      "index": 4,
+      "seconds": 1.5033784180050134,
+      "completion_tokens": 56
+    },
+    {
+      "index": 5,
+      "seconds": 1.5347926710019237,
+      "completion_tokens": 58
+    },
+    {
+      "index": 6,
+      "seconds": 1.7038431979963207,
+      "completion_tokens": 71
+    },
+    {
+      "index": 7,
+      "seconds": 1.8419856549953693,
+      "completion_tokens": 83
+    },
+    {
+      "index": 8,
+      "seconds": 2.011808691000624,
+      "completion_tokens": 101
+    }
+  ],
+  "engine_samples": [
+    {
+      "elapsed_s": 0.022089764002885204,
+      "lines": [
+        "llamacpp:requests_processing 0",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 0.5377177780028433,
+      "lines": [
+        "llamacpp:requests_processing 1",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 1.040038156999799,
+      "lines": [
+        "llamacpp:requests_processing 9",
+        "llamacpp:requests_deferred 0"
+      ]
+    },
+    {
+      "elapsed_s": 1.5416278150005382,
+      "lines": [
+        "llamacpp:requests_processing 8",
+        "llamacpp:requests_deferred 0"
+      ]
+    }
+  ]
+}

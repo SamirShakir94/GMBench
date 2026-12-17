@@ -1,0 +1,56 @@
+Run: /workspace/benchmark/repo/runs/gemma4-12b-q2k-thinking-prefix-v1
+Tracks: 36; maximum simultaneous requests: 9
+S1T9: 0/31 correct; 5 responses
+S1T8: 4/30 correct; 12 responses
+S1T7: 2/15 correct; 4 responses
+S1T6: 0/21 correct; 1 responses
+S1T5: 0/16 correct; 1 responses
+S1T4: 2/21 correct; 3 responses
+S1T3: 0/20 correct; 6 responses
+S1T2: 0/21 correct; 1 responses
+S1T1: 0/15 correct; 6 responses
+S1T10: 0/15 correct; 0 responses
+S1T11: 0/18 correct; 0 responses
+S1T12: 0/21 correct; 0 responses
+S2T1: 0/25 correct; 0 responses
+S2T2: 0/26 correct; 0 responses
+S2T3: 0/24 correct; 0 responses
+S2T4: 0/28 correct; 0 responses
+S2T5: 0/26 correct; 0 responses
+S2T6: 0/31 correct; 0 responses
+S2T7: 0/25 correct; 0 responses
+S2T8: 0/25 correct; 0 responses
+S2T9: 0/34 correct; 0 responses
+S2T10: 0/30 correct; 0 responses
+S2T11: 0/26 correct; 0 responses
+S2T12: 0/34 correct; 0 responses
+S3T1: 0/29 correct; 0 responses
+S3T2: 0/31 correct; 0 responses
+S3T3: 0/30 correct; 0 responses
+S3T4: 0/34 correct; 0 responses
+S3T5: 0/32 correct; 0 responses
+S3T6: 0/33 correct; 0 responses
+S3T7: 0/31 correct; 0 responses
+S3T8: 0/32 correct; 0 responses
+S3T9: 0/36 correct; 0 responses
+S3T10: 0/32 correct; 0 responses
+S3T11: 0/29 correct; 0 responses
+S3T12: 0/37 correct; 0 responses
+incomplete: 8/964 correct; story accuracy 1.0%; records: /workspace/benchmark/repo/runs/gemma4-12b-q2k-thinking-prefix-v1/summary.json
+Run: /workspace/benchmark/repo/runs/gemma4-12b-q2k-thinking-prefix-v1
+Tracks: 36; maximum simultaneous requests: 9
+S1T7: 2/15 correct; 15 responses
+S1T1: 0/15 correct; 15 responses
+S1T3: 0/20 correct; 20 responses
+S1T8: 4/30 correct; 30 responses
+S1T2: 0/21 correct; 3 responses
+S1T11: 0/18 correct; 18 responses
+S1T10: 0/15 correct; 15 responses
+S1T5: 0/16 correct; 16 responses
+S1T9: 0/31 correct; 31 responses
+S1T6: 0/21 correct; 21 responses
+S1T4: 2/21 correct; 13 responses
+S2T1: 9/25 correct; 25 responses
+S2T5: 0/26 correct; 4 responses
+S2T4: 1/28 correct; 28 responses
+Interrupted. Saved checkpoints can be resumed.

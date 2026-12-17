@@ -1,0 +1,5 @@
+--- common/sampling.cpp (upstream)
++++ common/sampling.cpp (GMBench)
+@@ common_sampler_accept @@
+-    llama_sampler_accept(gsmpl->chain, token);
++    if (is_generated) { llama_sampler_accept(gsmpl->chain, token); } // GMBench: output-only penalties, matching vLLM.

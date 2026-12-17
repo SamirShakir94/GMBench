@@ -1,0 +1,84 @@
+{
+  "label": "qwen35-9b-int8-thinking-prefix-v1",
+  "status": "ready_for_user_review",
+  "issues": [],
+  "checked_at": 1796892352.060949,
+  "real_input_pilot_turns": 6,
+  "correct_pilot_turns": 2,
+  "pilot_output_limit_hits": 0,
+  "concurrency_test_requests": 36,
+  "long_context_input_tokens": 23081,
+  "cached_tokens_in_real_pilot": 10560,
+  "rows": [
+    {
+      "track": "S1T1",
+      "turn": 1,
+      "status": "invalid_json",
+      "finish": "stop",
+      "seconds": 89.67844878000324,
+      "reasoning_tokens": 1482,
+      "output_tokens": 1853,
+      "cached_tokens": 0,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S1T1",
+      "turn": 2,
+      "status": "invalid_json",
+      "finish": "stop",
+      "seconds": 28.59582474200579,
+      "reasoning_tokens": 324,
+      "output_tokens": 641,
+      "cached_tokens": 3696,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S2T1",
+      "turn": 1,
+      "status": "correct",
+      "finish": "stop",
+      "seconds": 34.058231514005456,
+      "reasoning_tokens": 116,
+      "output_tokens": 633,
+      "cached_tokens": 0,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S2T1",
+      "turn": 2,
+      "status": "correct",
+      "finish": "stop",
+      "seconds": 36.56580534898967,
+      "reasoning_tokens": 246,
+      "output_tokens": 785,
+      "cached_tokens": 3696,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S3T1",
+      "turn": 1,
+      "status": "invalid_response",
+      "finish": "stop",
+      "seconds": 25.73232645301323,
+      "reasoning_tokens": 141,
+      "output_tokens": 455,
+      "cached_tokens": 0,
+      "reasoning_nonempty": true
+    },
+    {
+      "track": "S3T1",
+      "turn": 2,
+      "status": "invalid_response",
+      "finish": "stop",
+      "seconds": 23.633734664996155,
+      "reasoning_tokens": 216,
+      "output_tokens": 505,
+      "cached_tokens": 3168,
+      "reasoning_nonempty": true
+    }
+  ],
+  "full_benchmark_started": false,
+  "maximum_observed_engine_requests_running": 36.0,
+  "server_healthy": true,
+  "thinking_marker_in_all_prompts": true
+}

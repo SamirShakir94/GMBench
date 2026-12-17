@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "completed_at": "2026-12-10T17:29:15.379050+00:00",
+  "stages": [
+    {
+      "protocol": "int8-prefix-thinking-v1",
+      "models": 5,
+      "authored_turns": 4820,
+      "files_verified": 1484,
+      "bytes_verified": 897092593,
+      "manifest": "experiments/int8-prefix-thinking-v1.json",
+      "integrity_audit": "analysis/int8-prefix-thinking-v1-audit.json",
+      "results": "analysis/int8-prefix-thinking-v1-results.json",
+      "inventory": "analysis/int8-prefix-thinking-v1-files.sha256"
+    },
+    {
+      "protocol": "gguf-q2k-prefix-thinking-v1",
+      "models": 5,
+      "authored_turns": 4820,
+      "files_verified": 2865,
+      "bytes_verified": 1147448076,
+      "manifest": "experiments/gguf-q2k-prefix-thinking-v1.json",
+      "integrity_audit": "analysis/gguf-q2k-prefix-thinking-v1-audit.json",
+      "results": "analysis/gguf-q2k-prefix-thinking-v1-results.json",
+      "inventory": "analysis/gguf-q2k-prefix-thinking-v1-files.sha256"
+    }
+  ],
+  "prefix_caching_enabled_and_measured": true,
+  "max_context_tokens": 65536,
+  "max_output_tokens": 16384,
+  "gemma12_q2k_actual_replies": 808,
+  "gemma12_q2k_context_failure_turns": 156,
+  "gemma12_q2k_terminal_context_tracks": 9,
+  "canonical_context_field": "usage.prompt_tokens; do not use the known-bad auxiliary adapter prompt-count field",
+  "unused_storage_reclaimed_between_stages_bytes": 48821206528,
+  "gpu_pods_left_running": 5,
+  "pods_stopped_paused_or_deleted": 0,
+  "new_commit_or_push_performed": false,
+  "preserved_raw_inputs_outputs_reasoning_ids_and_usage": true
+}

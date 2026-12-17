@@ -1,0 +1,98 @@
+{
+  "condition_label": "qwen35-4b-q2k-thinking-prefix-v1",
+  "source_run": "runs/qwen35-4b-q2k-thinking-prefix-v1",
+  "preserved_completed_turns": 224,
+  "shards": [
+    {
+      "label": "qwen35-4b-q2k-thinking-prefix-v1-shard1",
+      "pod_id": "3pco35fvdgbqai",
+      "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard1",
+      "tracks": [
+        "S1T12",
+        "S2T3",
+        "S2T11",
+        "S3T5",
+        "S3T7",
+        "S3T11",
+        "S3T12"
+      ],
+      "expected_turns": 200,
+      "imported_completed_turns": 15,
+      "remaining_turns_at_import": 185,
+      "concurrency": 8,
+      "archive_sha256": "dcbf4251defa2340b0e115f9e72749b5269627614401257f6ecf5defc2b28817",
+      "archive_bytes": 4149848
+    },
+    {
+      "label": "qwen35-4b-q2k-thinking-prefix-v1-shard2",
+      "pod_id": "xgbp3e2om4ng1u",
+      "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard2",
+      "tracks": [
+        "S1T1",
+        "S1T2",
+        "S1T5",
+        "S1T6",
+        "S1T7",
+        "S1T8",
+        "S1T9",
+        "S1T10",
+        "S2T1",
+        "S2T4",
+        "S2T9",
+        "S3T1",
+        "S3T6",
+        "S3T8"
+      ],
+      "expected_turns": 345,
+      "imported_completed_turns": 161,
+      "remaining_turns_at_import": 184,
+      "concurrency": 8,
+      "archive_sha256": "8e78607a5c4c19faa6c9e75c58d015a82383cdf3e02364c2f49f4b2faa4d71c7",
+      "archive_bytes": 7929000
+    },
+    {
+      "label": "qwen35-4b-q2k-thinking-prefix-v1-shard3",
+      "pod_id": "fk0r0vs5q3vhs3",
+      "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard3",
+      "tracks": [
+        "S1T3",
+        "S1T4",
+        "S2T7",
+        "S2T8",
+        "S2T12",
+        "S3T2",
+        "S3T3",
+        "S3T4"
+      ],
+      "expected_turns": 220,
+      "imported_completed_turns": 35,
+      "remaining_turns_at_import": 185,
+      "concurrency": 8,
+      "archive_sha256": "315458937768363d870c52bce3aef73d1087c64c505d8f6167695c7544228609",
+      "archive_bytes": 4850996
+    },
+    {
+      "label": "qwen35-4b-q2k-thinking-prefix-v1-shard4",
+      "pod_id": "72hc4sfoksel6j",
+      "run": "runs/qwen35-4b-q2k-thinking-prefix-v1-shard4",
+      "tracks": [
+        "S1T11",
+        "S2T2",
+        "S2T5",
+        "S2T6",
+        "S2T10",
+        "S3T9",
+        "S3T10"
+      ],
+      "expected_turns": 199,
+      "imported_completed_turns": 13,
+      "remaining_turns_at_import": 186,
+      "concurrency": 8,
+      "archive_sha256": "e012b3a694827f5083d850cdca722eb14027661325d7f60064e393df828b12c1",
+      "archive_bytes": 4191589
+    }
+  ],
+  "selection_basis": "Remaining authored turn counts only, independent of scores",
+  "sampling_prompts_frozen_code_unchanged": true,
+  "gpu_pod_lifecycle_changed": false
+}

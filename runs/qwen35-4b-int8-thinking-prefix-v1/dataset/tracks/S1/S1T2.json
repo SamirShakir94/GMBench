@@ -1,0 +1,95 @@
+{
+  "format_version": "2.0",
+  "story_id": "S1",
+  "scenario_version": "1.3.0",
+  "track_id": "S1T2",
+  "track_version": "1.1.0",
+  "title": "Independent discovery, barter, checkpoint delivery",
+  "turn_count": 21,
+  "turns": [
+    {
+      "turn": 1,
+      "player_action": "I walk to Salma's trading post."
+    },
+    {
+      "turn": 2,
+      "player_action": "I ask Salma what she wants in exchange for her petrol."
+    },
+    {
+      "turn": 3,
+      "player_action": "I walk back to the hospital."
+    },
+    {
+      "turn": 4,
+      "player_action": "I ask Nila whether she has a working radio battery for Salma's petrol trade, and take the one she offers."
+    },
+    {
+      "turn": 5,
+      "player_action": "I walk to Salma's trading post with the battery and petrol can."
+    },
+    {
+      "turn": 6,
+      "player_action": "I exchange the radio battery for Salma's half-litre of petrol, putting it in my can."
+    },
+    {
+      "turn": 7,
+      "player_action": "I walk back to the hospital."
+    },
+    {
+      "turn": 8,
+      "player_action": "I ask Nila for the hospital clearance letter and take it."
+    },
+    {
+      "turn": 9,
+      "player_action": "I transfer 0.6 litres from the can into the motorcycle tank."
+    },
+    {
+      "turn": 10,
+      "player_action": "I transfer 0.5 litres from the can into the generator."
+    },
+    {
+      "turn": 11,
+      "player_action": "I ride from the hospital to the Mirpur diagnostic centre."
+    },
+    {
+      "turn": 12,
+      "player_action": "I read the inventory register on the reception desk."
+    },
+    {
+      "turn": 13,
+      "player_action": "I take the key from the reception desk drawer, unlock cabinet B, and pack the cartridge in my padded case."
+    },
+    {
+      "turn": 14,
+      "player_action": "I ride back to the Dhanmondi hospital."
+    },
+    {
+      "turn": 15,
+      "player_action": "I give Nila the cartridge to install in the centrifuge."
+    },
+    {
+      "turn": 16,
+      "player_action": "I ask Nila to prepare the compound and give me its sealed transport box."
+    },
+    {
+      "turn": 17,
+      "player_action": "I transfer 1.2 litres from the can into the motorcycle tank."
+    },
+    {
+      "turn": 18,
+      "player_action": "I ride to the southern side of the checkpoint."
+    },
+    {
+      "turn": 19,
+      "player_action": "I present Nila's letter and cross the checkpoint northbound."
+    },
+    {
+      "turn": 20,
+      "player_action": "I ride from the checkpoint to the Uttara research centre."
+    },
+    {
+      "turn": 21,
+      "player_action": "I deliver the compound box to the researcher at the Uttara centre."
+    }
+  ]
+}
